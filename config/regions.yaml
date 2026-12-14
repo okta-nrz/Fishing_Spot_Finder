@@ -1,0 +1,64 @@
+# Pilot region: Situbondo - Selat Madura
+# BMKG marine forecast areas and ports are referenced by their official codes.
+
+pilot:
+  id: situbondo_selat_madura
+  name: "Situbondo - Selat Madura"
+  # [west, south, east, north] WGS84
+  bbox: [112.3, -8.1, 114.6, -6.6]
+  subregions:
+    - id: situbondo
+      name: "Situbondo"
+      bmkg_areas: [P.O.24, P.O.25]
+    - id: selat_madura_barat
+      name: "Selat Madura Barat"
+      bmkg_areas: [P.O.06, P.O.07, P.O.14, P.O.15]
+    - id: selat_madura_timur
+      name: "Selat Madura Timur"
+      bmkg_areas: [P.O.08, P.O.09, P.O.10]
+
+  bmkg_areas:
+    - P.O.24
+    - P.O.25
+    - P.O.06
+    - P.O.07
+    - P.O.08
+    - P.O.09
+    - P.O.10
+    - P.O.14
+    - P.O.15
+
+  bmkg_ports:
+    - XO023   # Panarukan
+    - XO019   # Probolinggo
+    - XO007   # Tanjung Perak Surabaya
+    - XO008   # Kamal
+    - XO014   # Kalianget
+    - XO005   # Gresik
+
+  # Reference point used to probe satellite tile availability.
+  satellite_reference: {lat: -7.05, lon: 113.4}
+
+sources:
+  bmkg:
+    base: "https://dataweb.bmkg.go.id/maritim/fisp"
+  open_meteo:
+    marine: "https://marine-api.open-meteo.com/v1/marine"
+    forecast: "https://api.open-meteo.com/v1/forecast"
+  opentopodata:
+    gebco: "https://api.opentopodata.org/v1/gebco2020"
+  overpass:
+    endpoints:
+      - "https://overpass.kumi.systems/api/interpreter"
+      - "https://overpass.private.coffee/api/interpreter"
+      - "https://overpass-api.de/api/interpreter"
+  gibs:
+    wmts: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best"
+    chlorophyll_layer: "MODIS_Aqua_L2_Chlorophyll_A"
+    sst_layer: "GHRSST_L4_MUR_Sea_Surface_Temperature"
+  erddap:
+    # Nilai numerik klorofil-a untuk skor habitat (tanpa API key).
+    base: "https://oceanwatch.pifsc.noaa.gov/erddap"
+    chlorophyll_dataset: "esa-cci-chla-8d-v6-0"
+    chlorophyll_variable: "chlor_a"
+  gebco_wms: "https://wms.gebco.net/mapserv"

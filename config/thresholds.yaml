@@ -1,0 +1,63 @@
+# Operational limits and scoring parameters (defaults are conservative).
+
+limits:
+  wave_max_m: 1.25
+  wind_max_kn: 15
+  gust_max_kn: 20
+  # Above the limit but below limit * waspada_multiplier -> WASPADA
+  waspada_multiplier: 1.5
+
+weights:
+  safety: 0.4
+  habitat: 0.5
+  access: 0.1
+
+habitat:
+  # Bobot komponen habitat (total 100), sintesis studi HSI/ZPPI: SST dan
+  # klorofil-a paling dominan untuk daerah penangkapan, struktur/depth sebagai
+  # pembatas lokal.
+  weights:
+    depth: 20
+    rise: 10
+    reef: 15
+    chlorophyll: 25
+    sst: 30
+  depth_target_min_m: 10
+  depth_target_max_m: 80
+  reef_proximity_deg: 0.05
+  # Kurva klorofil-a (mg/m3): naik 0.05 -> 0.3, dataran 0.3-2.5, lalu turun
+  # 2.5 -> 5.0. Mengikuti klasifikasi DPI Indonesia (Prayitno et al.) dan
+  # rentang HSI pelagis (mackerel 0.15-0.50).
+  chlorophyll_min_mg_m3: 0.05
+  chlorophyll_good_min_mg_m3: 0.3
+  chlorophyll_good_max_mg_m3: 2.5
+  chlorophyll_max_mg_m3: 5.0
+  chlorophyll_max_distance_deg: 0.15
+  # SST optimal 28-31 C: gabungan studi Laut Jawa (28-30) dan ikan karang
+  # Maluku (29.7-31.0). Turun linear 3 C di luar rentang (nol di 25 / 34 C).
+  sst_optimal_min_c: 28
+  sst_optimal_max_c: 31
+  sst_edge_c: 3
+
+access:
+  max_port_distance_km: 80
+
+staleness:
+  weather_minutes: 30
+  full_hours: 24
+
+candidates:
+  grid_spacing_deg: 0.03
+  max_spots: 150
+  min_spot_distance_deg: 0.015
+  min_depth_m: 5
+  max_depth_m: 120
+  min_relative_rise_m: 3.0
+  max_slope_m: 25.0
+
+contours:
+  levels_m: [-10, -25, -50, -100, -200]
+
+refresh:
+  full_hour_wib: 7
+  full_minute_wib: 15
