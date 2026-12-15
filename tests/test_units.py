@@ -1,5 +1,5 @@
 """Unit tests for geometry and scoring."""
-from src.map_mapper import scoring
+from src.map_mapper import fish_guess, scoring
 from src.util import bbox_contains, haversine_km, point_in_polygon
 
 LIMIT = {"wave_max_m": 1.25, "wind_max_kn": 15, "gust_max_kn": 20, "waspada_multiplier": 1.5}
@@ -128,3 +128,107 @@ def test_ocean_color_fetch_parses(monkeypatch):
     assert len(grid["points"]) == 1
     assert grid["points"][0]["chlorophyll"] == 0.5
     assert grid["missing_fields"] == []
+
+
+# ------------------------------------------------------------- fish guess
+def _fish_species(**overrides):
+    species = {
+        "id": "uji",
+        "name": "Ikan Uji",
+        "latin": "Testus testus",
+        "badge": "common",
+        "base_probability": 0.8,
+        "habitat": "Pelagis Kecil",
+        "depth_min_m": 10,
+        "depth_max_m": 40,
+        "months": list(range(1, 13)),
+        "technique": "Pancing",
+    }
+    species.update(overrides)
+    return species
+
+
+FISH_SPOT = {
+    "kind": "morfologi",
+    "depth_m": 20,
+    "relative_rise_m": 4,
+    "chlorophyll_mg_m3": 1.0,
+    "sst_c": 29,
+}
+
+
+def test_fish_season_label():
+    assert fish_guess.season_label(list(range(1, 13))) == "Sepanjang tahun"
+    assert fish_guess.season_label([4, 5, 6, 7, 8, 9]) == "Apr–Sep"
+    assert fish_guess.season_label([10, 11, 12, 1, 2, 3]) == "Okt–Mar"
+
+
+def test_fish_depth_match_prefers_inside_range():
+    species = [_fish_species(depth_min_m=10, depth_max_m=30)]
+    inside = fish_guess.likely_fish(FISH_SPOT, species, HCFG, month=1)[0]["likelihood"]
+    outside = fish_guess.likely_fish(
+        {**FISH_SPOT, "depth_m": 90}, species, HCFG, month=1
+    )[0]["likelihood"]
+    assert inside > outside
+
+
+def test_fish_depth_mismatch_suppresses_strongly():
+    species = [_fish_species(depth_min_m=5, depth_max_m=20, base_probability=0.9)]
+    near = fish_guess.likely_fish(
+        {**FISH_SPOT, "depth_m": 15}, species, HCFG, month=1
+    )[0]["likelihood"]
+    far = fish_guess.likely_fish(
+        {**FISH_SPOT, "depth_m": 120}, species, HCFG, month=1
+    )[0]["likelihood"]
+    assert far < near / 3
+
+
+def test_fish_season_changes_likelihood():
+    species = [_fish_species(months=[1, 2, 3])]
+    in_season = fish_guess.likely_fish(FISH_SPOT, species, HCFG, month=2)[0]["likelihood"]
+    off_season = fish_guess.likely_fish(FISH_SPOT, species, HCFG, month=8)[0]["likelihood"]
+    assert in_season > off_season
+
+
+def test_fish_reef_species_prefers_structure():
+    species = [_fish_species(habitat="Demersal Karang")]
+    base = {"depth_m": 25, "chlorophyll_mg_m3": 1.0, "sst_c": 29}
+    on_reef = fish_guess.likely_fish(
+        {**base, "kind": "reef", "relative_rise_m": 8}, species, HCFG, month=1
+    )[0]["likelihood"]
+    flat = fish_guess.likely_fish(
+        {**base, "kind": "morfologi", "relative_rise_m": 0}, species, HCFG, month=1
+    )[0]["likelihood"]
+    assert on_reef > flat
+
+
+def test_fish_uses_habitat_weights():
+    species = [_fish_species()]  # pelagis: komponen rise/reef tidak dipakai
+    good = {**FISH_SPOT, "chlorophyll_mg_m3": 1.0, "sst_c": 29}
+    poor = {**FISH_SPOT, "chlorophyll_mg_m3": 0.01, "sst_c": 34}
+    good_score = fish_guess.likely_fish(good, species, HCFG, month=1)[0]["likelihood"]
+    poor_score = fish_guess.likely_fish(poor, species, HCFG, month=1)[0]["likelihood"]
+    assert good_score > poor_score
+
+
+def test_fish_catch_prior_scales_with_landings():
+    assert fish_guess._catch_prior({"catch_ton_2022": 250.0}, 1000.0) == 0.45
+    # Tanpa data tangkapan, prior riset tetap dipakai.
+    assert fish_guess._catch_prior({"base_probability": 0.8}, 1000.0) == 0.8
+
+
+def test_fish_landed_species_outranks_rare_one():
+    common = _fish_species(id="umum", catch_ton_2022=1000.0, base_probability=0.1)
+    bycatch = _fish_species(id="sampingan", catch_ton_2022=5.0, base_probability=0.9)
+    result = fish_guess.likely_fish(FISH_SPOT, [common, bycatch], HCFG, month=1)
+    assert result[0]["id"] == "umum"
+
+
+def test_fish_returns_sorted_top_limit():
+    species = [
+        _fish_species(id=f"sp{i}", base_probability=i / 10) for i in range(1, 8)
+    ]
+    result = fish_guess.likely_fish(FISH_SPOT, species, HCFG, month=1, limit=5)
+    assert len(result) == 5
+    scores = [item["likelihood"] for item in result]
+    assert scores == sorted(scores, reverse=True)

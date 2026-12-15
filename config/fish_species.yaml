@@ -1,0 +1,204 @@
+# Data riset spesies ikan perairan Situbondo - Selat Madura.
+# Sumber tabel: fish-finder-situbondo.html (footer: BMKG · KKP · LIPI · PUSHIDROSAL).
+# Probabilitas dasar dipakai src/map_mapper/fish_guess.py lalu disesuaikan dengan
+# bobot habitat (config/thresholds.yaml -> habitat.weights) dan kondisi tiap spot:
+# kedalaman, relief dasar, karang, klorofil, SST, serta musim berjalan.
+# months: daftar bulan (1-12) musim utama menurut data riset.
+# catch_ton_2022: produksi perikanan tangkap Kab. Situbondo tahun 2022 per jenis
+#   (Dinas Peternakan dan Perikanan Kab. Situbondo via Statistik Sektoral 2023).
+#   Dipakai fish_guess.py sebagai indeks kelimpahan relatif:
+#   prior = 0.9 * sqrt(catch_ton_2022 / catch_ton_2022_maks).
+#   Spesies tanpa padanan kategori statistik tetap memakai base_probability riset.
+
+species:
+  - id: tongkol_komo
+    name: "Tongkol Komo"
+    latin: "Euthynnus affinis"
+    badge: common
+    base_probability: 0.92
+    catch_ton_2022: 2057.18  # Tongkol
+    habitat: "Pelagis Dangkal"
+    depth_min_m: 5
+    depth_max_m: 40
+    temp_min_c: 26
+    temp_max_c: 30
+    months: [4, 5, 6, 7, 8, 9]
+    technique: "Trolling / Pole & Line"
+    weight_range: "2–5 kg"
+    note: "Ikan pelagis paling banyak ditangkap nelayan Situbondo. Suka area arus kuat dan suhu 26–30°C."
+
+  - id: cumi_cumi
+    name: "Cumi-cumi"
+    latin: "Loligo spp."
+    badge: common
+    base_probability: 0.87
+    catch_ton_2022: 802.68  # Cumi-cumi
+    habitat: "Demersal"
+    depth_min_m: 10
+    depth_max_m: 60
+    months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    technique: "Squid Jigging"
+    weight_range: "0.2–0.8 kg"
+    note: "Target utama malam hari, berkumpul di sekitar cahaya lampu kapal. Puncak musim Maret–Agustus."
+
+  - id: kerapu_sunu
+    name: "Kerapu Sunu"
+    latin: "Plectropomus leopardus"
+    badge: rare
+    base_probability: 0.34
+    catch_ton_2022: 533.65  # Kerapu
+    habitat: "Demersal Karang"
+    depth_min_m: 10
+    depth_max_m: 100
+    months: [4, 5, 6]
+    technique: "Handline / Pancing"
+    weight_range: "1–6 kg"
+    note: "Nilai ekspor tinggi, ditemukan di sekitar karang perairan dalam."
+
+  - id: cakalang
+    name: "Cakalang"
+    latin: "Katsuwonus pelamis"
+    badge: seasonal
+    base_probability: 0.71
+    habitat: "Pelagis Oseanik"
+    depth_min_m: 0
+    depth_max_m: 50
+    months: [5, 6, 7, 8, 9]
+    technique: "Pole & Line"
+    weight_range: "2–8 kg"
+    note: "Membentuk gerombolan besar saat musim angin timur; ikuti gerombolan burung laut sebagai penanda."
+
+  - id: udang_jerbung
+    name: "Udang Jerbung"
+    latin: "Penaeus merguiensis"
+    badge: common
+    base_probability: 0.78
+    catch_ton_2022: 395.56  # Udang lainnya
+    habitat: "Demersal Pantai"
+    depth_min_m: 5
+    depth_max_m: 30
+    months: [10, 11, 12, 1, 2, 3]
+    technique: "Jaring Insang"
+    weight_range: "20–80 gr"
+    note: "Hidup di dasar berlumpur dekat pantai, aktif malam saat air surut. Zona muara sungai."
+
+  - id: layang_deles
+    name: "Layang Deles"
+    latin: "Decapterus macrosoma"
+    badge: common
+    base_probability: 0.85
+    catch_ton_2022: 2120.15  # Layang
+    habitat: "Pelagis Kecil"
+    depth_min_m: 10
+    depth_max_m: 80
+    months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    technique: "Purse Seine"
+    weight_range: "0.1–0.3 kg"
+    note: "Ikan pelagis kecil paling produktif; target utama purse seine nelayan Besuki & Situbondo."
+
+  - id: hiu_botol
+    name: "Hiu Botol"
+    latin: "Carcharhinus brevipinna"
+    badge: rare
+    base_probability: 0.22
+    catch_ton_2022: 7.3  # Cucut
+    habitat: "Pelagis Dalam"
+    depth_min_m: 20
+    depth_max_m: 150
+    months: [6, 7, 8]
+    technique: "Rawai"
+    weight_range: "15–60 kg"
+    note: "Tangkapan sampingan di perairan dalam. Sebagian dilindungi - patuhi regulasi KKP."
+
+  - id: gurita
+    name: "Gurita"
+    latin: "Octopus vulgaris"
+    badge: seasonal
+    base_probability: 0.58
+    habitat: "Benthik Karang"
+    depth_min_m: 2
+    depth_max_m: 20
+    months: [4, 5, 6, 7, 8]
+    technique: "Pancing Dasar"
+    weight_range: "0.5–3 kg"
+    note: "Bersembunyi di sela batu karang dangkal, aktif pagi & sore, mudah ditangkap saat air surut."
+
+  - id: tuna_sirip_kuning
+    name: "Tuna Sirip Kuning"
+    latin: "Thunnus albacares"
+    badge: seasonal
+    base_probability: 0.45
+    habitat: "Oseanik Dalam"
+    depth_min_m: 30
+    depth_max_m: 150
+    months: [7, 8, 9]
+    technique: "Trolling Jig"
+    weight_range: "5–60 kg"
+    note: "Bermigrasi melintasi Selat Madura; tangkap di atas thermocline 50–80 m."
+
+  - id: rajungan
+    name: "Rajungan"
+    latin: "Portunus pelagicus"
+    badge: common
+    base_probability: 0.80
+    catch_ton_2022: 144.23  # Rajungan
+    habitat: "Demersal Pantai"
+    depth_min_m: 1
+    depth_max_m: 15
+    months: [9, 10, 11, 12, 1, 2]
+    technique: "Bubu / Trap"
+    weight_range: "0.1–0.5 kg"
+    note: "Sumber pendapatan nelayan kecil Situbondo; berlimpah di padang lamun dan dasar berpasir dangkal."
+
+  - id: lemuru
+    name: "Lemuru"
+    latin: "Sardinella lemuru"
+    badge: seasonal
+    base_probability: 0.63
+    catch_ton_2022: 1138.88  # Lemuru
+    habitat: "Pelagis Kecil"
+    depth_min_m: 10
+    depth_max_m: 60
+    months: [11, 12, 1, 2, 3]
+    technique: "Purse Seine"
+    weight_range: "0.05–0.15 kg"
+    note: "Populasi besar musim barat di Selat Bali; kadang masuk perairan Situbondo bagian timur."
+
+  - id: kakap_merah
+    name: "Kakap Merah"
+    latin: "Lutjanus campechanus"
+    badge: rare
+    base_probability: 0.28
+    catch_ton_2022: 645.62  # Kakap
+    habitat: "Demersal Karang"
+    depth_min_m: 15
+    depth_max_m: 80
+    months: [10, 11, 12, 1]
+    technique: "Handline Dalam"
+    weight_range: "1–8 kg"
+    note: "Bernilai tinggi; hidup di sekitar struktur bawah laut, karang, dan bangkai kapal tenggelam."
+
+  # GT (Giant Trevally / bubara / kuwe) - referensi:
+  # - FishBase & IUCN Red List 2016: kedalaman 10-188 m, reef-associated;
+  #   dewasa di laguna/terumbu luar, juvenil di muara.
+  # - Papastamatiou et al. 2023 (PSAT, South China Sea): suhu 21.5-35.4 C.
+  # - Risconie et al. 2024 (Muara Kintap, Kalimantan Selatan): puncak tangkapan
+  #   Mei-Jun, Agu-Sep, Nov; tetap ditulis "Sepanjang tahun" karena beberapa
+  #   studi lain menyebut penangkapan kuwe berlangsung sepanjang tahun.
+  # - UPI 2026 (Teluk Banten): ZPPI kuwe memakai SPL, klorofil-a, salinitas,
+  #   arus, dan batimetri -> sejalan dengan bobot habitat aplikasi.
+  # base_probability: estimasi konservatif; belum ada CPUE per spot lokal.
+  - id: gt_giant_trevally
+    name: "GT (Bubara)"
+    latin: "Caranx ignobilis"
+    badge: common
+    base_probability: 0.35
+    habitat: "Pelagis Karang"
+    depth_min_m: 10
+    depth_max_m: 188
+    temp_min_c: 21.5
+    temp_max_c: 35.4
+    months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    technique: "Popping / Trolling / Pancing Ulur"
+    weight_range: "s.d. 80 kg"
+    note: "Predator karang bernilai tinggi. Dewasa di terumbu dan laguna jernih, juvenil di muara. Maksimum ~1,7 m / 80 kg (FishBase)."

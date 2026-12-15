@@ -7,7 +7,7 @@
   <title>Spot Mancing - Situbondo &amp; Selat Madura</title>
   <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/app.css?v=20261212e">
+  <link rel="stylesheet" href="css/app.css?v=20261215a">
 </head>
 <body>
   <header id="topbar">
@@ -69,6 +69,7 @@
         <button id="detail-nav" class="nav-btn">➤ Arahkan dari lokasi saya</button>
         <div class="chart-wrap"><canvas id="detail-chart"></canvas></div>
         <dl id="detail-list"></dl>
+        <div id="detail-fish"></div>
         <p id="detail-note"></p>
       </div>
     </div>
@@ -77,6 +78,10 @@
       <div class="field">
         <label for="f-region">Wilayah</label>
         <select id="f-region"><option value="">Semua wilayah</option></select>
+      </div>
+      <div class="field">
+        <label for="f-fish">Jenis ikan</label>
+        <select id="f-fish"><option value="">Semua ikan</option></select>
       </div>
       <div class="field">
         <label>Status</label>
@@ -120,6 +125,6 @@
 
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="vendor/chart.umd.min.js"></script>
-  <script src="js/app.js?v=20261214c"></script>
+  <script src="js/app.js?v=20261215b"></script>
 </body>
 </html>

@@ -20,6 +20,7 @@
     activeSpot: null,
     filters: {
       region: "",
+      fish: "",
       statuses: new Set(Object.keys(STATUS_COLORS)),
       wave: 1.8,
       wind: 25,
@@ -272,6 +273,7 @@
     const f = state.filters;
     if (!f.statuses.has(spot.status)) return false;
     if (spot.score < f.score) return false;
+    if (f.fish && !(spot.likely_fish || []).some((fish) => fish.id === f.fish)) return false;
     const win = spot.window || {};
     if (win.max_wave_m != null && win.max_wave_m > f.wave) return false;
     if (win.max_wind_kn != null && win.max_wind_kn > f.wind) return false;
@@ -589,6 +591,12 @@
     }
   }
 
+  function selectedFishText(spot) {
+    if (!state.filters.fish) return "";
+    const fish = (spot.likely_fish || []).find((item) => item.id === state.filters.fish);
+    return fish ? ` · ${fish.name} ${fish.likelihood}%` : "";
+  }
+
   function renderSpotList() {
     const list = $("#spot-list");
     const spots = (state.app.spots || []).filter(spotMatches);
@@ -603,7 +611,7 @@
         <div>
           <h3>${spot.name}</h3>
           <p>${statusBadge(spot.status)} ${spot.bmkg_area ? spot.bmkg_area.name : "–"}</p>
-          <p>Gel ${fmt((spot.window || {}).max_wave_m, "m", 2)} · Angin ${fmt((spot.window || {}).max_wind_kn, "kn", 0)} · ${fmt(spot.depth_m, "m", 0)}</p>
+          <p>Gel ${fmt((spot.window || {}).max_wave_m, "m", 2)} · Angin ${fmt((spot.window || {}).max_wind_kn, "kn", 0)} · ${fmt(spot.depth_m, "m", 0)}${selectedFishText(spot)}</p>
         </div>
         <div class="score" style="color:${STATUS_COLORS[spot.status] || "#6b7280"}">${spot.score}</div>
       </button>`
@@ -615,6 +623,53 @@
         if (spot) openDetail(spot);
       });
     });
+  }
+
+  function escapeHtml(value) {
+    return String(value ?? "").replace(
+      /[&<>"']/g,
+      (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]
+    );
+  }
+
+  const FISH_BADGES = {
+    common: "Umum",
+    seasonal: "Musiman",
+    rare: "Langka",
+  };
+
+  function renderLikelyFish(spot) {
+    const box = $("#detail-fish");
+    const items = Array.isArray(spot.likely_fish) ? spot.likely_fish.slice(0, 5) : [];
+    if (!items.length) {
+      box.innerHTML = "";
+      return;
+    }
+    box.innerHTML = `
+      <h3 class="fish-title">🐟 Kemungkinan ikan di spot</h3>
+      <div class="fish-list">
+        ${items
+          .map(
+            (f) => `
+          <div class="fish-item">
+            <div class="fish-head">
+              <span class="fish-name">${escapeHtml(f.name)}
+                <small class="fish-badge ${escapeHtml(f.badge)}">${FISH_BADGES[f.badge] || escapeHtml(f.badge)}</small>
+              </span>
+              <span class="fish-pct">${Math.round(Number(f.likelihood) || 0)}%</span>
+            </div>
+            <div class="fish-latin">${escapeHtml(f.latin)}${f.habitat ? ` · ${escapeHtml(f.habitat)}` : ""}</div>
+            <div class="fish-bar"><i style="width:${Math.max(4, Math.min(100, Number(f.likelihood) || 0))}%"></i></div>
+            <div class="fish-tags">
+              <span>📏 ${escapeHtml(f.depth)}</span>
+              <span>📅 ${escapeHtml(f.season)}</span>
+              ${f.technique ? `<span>🪝 ${escapeHtml(f.technique)}</span>` : ""}
+            </div>
+          </div>`
+          )
+          .join("")}
+      </div>
+      <p class="fish-note">Perkiraan dari bobot habitat (kedalaman, relief, karang, klorofil, SST) dan data riset spesies. Bukan jaminan tangkapan.</p>`;
   }
 
   function openDetail(spot) {
@@ -643,6 +698,7 @@
       ["SST rata-rata 24j", fmt(spot.sst_c, "°C", 1)],
     ];
     $("#detail-list").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+    renderLikelyFish(spot);
     $("#detail-note").textContent =
       "Spot otomatis adalah kandidat morfologi/OSM, bukan jaminan lokasi ikan. Prakiraan indikatif, bukan untuk navigasi.";
     renderChart(spot);
@@ -794,6 +850,9 @@
       "<p><b>Satelit klorofil</b> – sebaran klorofil-a (plankton). Area subur umumnya jadi tempat berkumpulnya ikan kecil dan pemangsanya. Nilai titiknya ikut menaikkan skor habitat.</p>",
       "<p><b>Satelit SST</b> – suhu permukaan laut. Membantu melihat batas massa air dan area hangat/dingin yang disukai ikan. SST di sekitar interval optimal ikut menaikkan skor habitat.</p>",
       "<p><small>Layer GEBCO hanya overlay visual; klorofil &amp; SST juga dipakai di skor habitat. Untuk keputusan memancing tetap pakai tab Spot.</small></p>",
+      "<h3>Kemungkinan ikan</h3>",
+      "<p>Di tiap detail spot ada perkiraan spesies yang mungkin ada. Nilainya menggabungkan bobot habitat yang dipakai penilaian spot (kedalaman, kenaikan dasar, karang, klorofil, SST) dengan tabel riset spesies (BMKG · KKP · LIPI · PUSHIDROSAL), lalu disesuaikan dengan musim berjalan.</p>",
+      "<p><small>Angka % adalah kecenderungan, bukan jaminan tangkapan. Patuhi aturan KKP, terutama untuk jenis yang dilindungi.</small></p>",
       "<h3>Navigasi &amp; GPS</h3>",
       "<p>Tekan tombol 📍 untuk menampilkan posisi HP (titik biru + lingkaran akurasi). Tombol <b>Arahkan</b> di detail spot menggambar garis lurus, jarak, arah kompas, dan ETA berdasarkan kecepatan kapal (default 10 knot).</p>",
       "<p><b>Garis lurus bukan rute aman</b> — tidak menghindari karang, area dangkal, atau arus. Gunakan bersama kontur GEBCO, reef OSM, dan prakiraan cuaca.</p>",
@@ -836,6 +895,27 @@
     }
     region.addEventListener("change", (e) => {
       state.filters.region = e.target.value;
+      drawSpots();
+      renderSpotList();
+    });
+
+    const fishSelect = $("#f-fish");
+    const fishNames = new Map();
+    for (const spot of state.app.spots || []) {
+      for (const fish of spot.likely_fish || []) {
+        if (fish.id && !fishNames.has(fish.id)) fishNames.set(fish.id, fish.name);
+      }
+    }
+    [...fishNames.entries()]
+      .sort((a, b) => a[1].localeCompare(b[1], "id"))
+      .forEach(([id, name]) => {
+        const opt = document.createElement("option");
+        opt.value = id;
+        opt.textContent = name;
+        fishSelect.appendChild(opt);
+      });
+    fishSelect.addEventListener("change", (e) => {
+      state.filters.fish = e.target.value;
       drawSpots();
       renderSpotList();
     });

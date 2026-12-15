@@ -33,6 +33,10 @@ def thresholds() -> dict:
     return load_yaml("thresholds.yaml")
 
 
+def fish_species() -> dict:
+    return load_yaml("fish_species.yaml")
+
+
 def ensure_dirs() -> None:
     for path in (CACHE_DIR, DATA_DIR, RUNS_DIR, WEB_DATA_DIR, DATA_DIR / "gpx"):
         path.mkdir(parents=True, exist_ok=True)

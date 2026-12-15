@@ -73,3 +73,14 @@ def test_layers_exist():
         assert path.exists(), f"layer {name} tidak ada"
         payload = json.loads(path.read_text(encoding="utf-8"))
         assert payload["type"] == "FeatureCollection"
+
+
+@requires_data
+def test_spots_have_likely_fish():
+    app_data = json.loads((DATA / "app_data.json").read_text(encoding="utf-8"))
+    for spot in app_data["spots"]:
+        fish = spot.get("likely_fish") or []
+        assert fish, f"{spot['id']} tanpa likely_fish"
+        scores = [item["likelihood"] for item in fish]
+        assert scores == sorted(scores, reverse=True)
+        assert all(0 <= score <= 95 for score in scores)

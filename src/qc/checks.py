@@ -51,6 +51,14 @@ def check_schema(app_data: dict, weather: dict) -> list[dict]:
     findings.append(
         _finding("schema", not mismatched, f"panjang seri tidak konsisten: {mismatched[:5]}")
     )
+    bad_fish = [
+        s.get("id")
+        for s in spots
+        if not isinstance(s.get("likely_fish"), list) or not s.get("likely_fish")
+    ]
+    findings.append(
+        _finding("schema", not bad_fish, f"likely_fish kurang: {bad_fish[:5]}")
+    )
     return findings
 
 

@@ -21,12 +21,13 @@ from src.data_fetcher import (
     satellite,
 )
 from src.map_mapper import candidates as candidate_mod
-from src.map_mapper import export, scoring, validation
+from src.map_mapper import export, fish_guess, scoring, validation
 from src.qc import checks
 from src.util import (
     RUNS_DIR,
     WEB_DATA_DIR,
     ensure_dirs,
+    fish_species,
     iso_utc,
     read_json,
     regions,
@@ -116,6 +117,7 @@ def _match_openmeteo(points: list[dict], lon: float, lat: float) -> dict | None:
 def full_pipeline(attempt: int, run_id: str) -> dict:
     cfg = regions()
     th = thresholds()
+    species_cfg = fish_species()["species"]
     pilot = cfg["pilot"]
     bbox = pilot["bbox"]
     notes = []
@@ -208,6 +210,18 @@ def full_pipeline(attempt: int, run_id: str) -> dict:
             chlorophyll=chlorophyll,
             sst=sst,
         )
+        likely_fish = fish_guess.likely_fish(
+            {
+                "kind": spot["kind"],
+                "depth_m": spot.get("depth_m"),
+                "relative_rise_m": spot.get("relative_rise_m"),
+                "chlorophyll_mg_m3": chlorophyll,
+                "sst_c": sst,
+            },
+            species_cfg,
+            th["habitat"],
+            limit=len(species_cfg),
+        )
         spots.append(
             {
                 "id": spot["id"],
@@ -228,6 +242,7 @@ def full_pipeline(attempt: int, run_id: str) -> dict:
                 "access_score": scored["access_score"],
                 "chlorophyll_mg_m3": chlorophyll,
                 "sst_c": sst,
+                "likely_fish": likely_fish,
                 "window": window,
                 "window_openmeteo": window_openmeteo,
                 "window_bmkg": window_bmkg,
