@@ -1,14 +1,16 @@
 """BMKG marine forecast fetcher (FISP multi-api, no auth)."""
 from __future__ import annotations
 
-from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
 
+from src import region_catalog
 from src.util import (
     CACHE_DIR,
     http_json,
     iso_utc,
     parse_bmkg_time,
     regions,
+    thresholds,
 )
 
 CACHE_TTL = 30 * 60  # BMKG publishes a few cycles per day
@@ -91,12 +93,55 @@ def fetch_warnings() -> dict:
     }
 
 
-def fetch_all() -> dict:
+def fetch_areas(codes: list[str]) -> list[dict]:
+    """Prakiraan tambahan untuk area yang dipakai spot tapi di luar daftar awal."""
+    base = regions()["sources"]["bmkg"]["base"]
+    out = []
+    for code in codes:
+        try:
+            out.append(_forecast(base, "perairan", code))
+        except RuntimeError:
+            continue  # area tanpa prakiraan: lewati, spot tetap tampil tanpa info cuaca
+    return out
+
+
+def _fetch_many(base: str, kind: str, codes: list[str], workers: int) -> tuple[list[dict], list[str]]:
+    """Ambil prakiraan banyak kode secara paralel; kode gagal dicatat, tidak crash."""
+    results: list[dict] = []
+    missing: list[str] = []
+
+    def one(code: str):
+        try:
+            return _forecast(base, kind, code), None
+        except RuntimeError:
+            return None, code
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        for result, failed in pool.map(one, codes):
+            if result is not None:
+                results.append(result)
+            if failed:
+                missing.append(failed)
+    return results, missing
+
+
+def fetch_all(
+    area_codes: list[str] | None = None, port_codes: list[str] | None = None
+) -> dict:
+    """Prakiraan seluruh area/pelabuhan BMKG untuk wilayah yang dipilih.
+
+    Tanpa argumen: semua area perairan/samudra dan pelabuhan dalam katalog BMKG
+    nasional (config/bmkg_catalog.json).
+    """
     cfg = regions()
-    pilot = cfg["pilot"]
     base = cfg["sources"]["bmkg"]["base"]
-    areas = [_forecast(base, "perairan", code) for code in pilot["bmkg_areas"]]
-    ports = [_forecast(base, "pelabuhan", code) for code in pilot["bmkg_ports"]]
+    workers = int((thresholds().get("regions") or {}).get("bmkg_workers", 4))
+    if area_codes is None:
+        area_codes = region_catalog.area_codes(region_catalog.groups())
+    if port_codes is None:
+        port_codes = region_catalog.port_codes(region_catalog.groups())
+    areas, missing_areas = _fetch_many(base, "perairan", area_codes, workers)
+    ports, missing_ports = _fetch_many(base, "pelabuhan", port_codes, workers)
     return {
         "areas": areas,
         "ports": ports,
@@ -104,5 +149,6 @@ def fetch_all() -> dict:
         "geojson": fetch_geojson(),
         "source": "MCP BMKG (fallback: dataweb.bmkg.go.id FISP multi-api)",
         "retrieved_at": iso_utc(),
-        "missing_fields": [],
+        "missing_fields": [f"bmkg_area_{code}" for code in missing_areas]
+        + [f"bmkg_port_{code}" for code in missing_ports],
     }

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.J.06-1",
+  "name": "Rekomendasi Perairan Indramayu #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.3234,
+  "lat": -6.104,
+  "depth_m": 20.0,
+  "relative_rise_m": 15.5,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 22.4
+  },
+  "status": "WASPADA",
+  "score": 77.1,
+  "safety_score": 22.5,
+  "habitat_score": 93.4,
+  "access_score": 72.0,
+  "chlorophyll_mg_m3": 0.4168,
+  "sst_c": 31.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 313.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 139.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-2",
+  "name": "Rekomendasi Perairan Indramayu #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.4192,
+  "lat": -6.1998,
+  "depth_m": 31.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 10.3
+  },
+  "status": "WASPADA",
+  "score": 76.8,
+  "safety_score": 22.5,
+  "habitat_score": 90.8,
+  "access_score": 87.1,
+  "chlorophyll_mg_m3": 0.4804,
+  "sst_c": 31.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 88.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 91.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-3",
+  "name": "Rekomendasi Perairan Indramayu #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.4192,
+  "lat": -6.1519,
+  "depth_m": 31.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 15.6
+  },
+  "status": "WASPADA",
+  "score": 76.6,
+  "safety_score": 22.5,
+  "habitat_score": 91.5,
+  "access_score": 80.5,
+  "chlorophyll_mg_m3": 0.2816,
+  "sst_c": 31.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 303.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 92.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-4",
+  "name": "Rekomendasi Perairan Indramayu #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 107.9881,
+  "lat": -6.0561,
+  "depth_m": 36.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 15.1
+  },
+  "status": "WASPADA",
+  "score": 76.6,
+  "safety_score": 22.5,
+  "habitat_score": 91.4,
+  "access_score": 81.1,
+  "chlorophyll_mg_m3": 0.3236,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 17.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 96.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-5",
+  "name": "Rekomendasi Perairan Indramayu #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.0839,
+  "lat": -6.104,
+  "depth_m": 31.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 17.1
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 22.5,
+  "habitat_score": 91.7,
+  "access_score": 78.6,
+  "chlorophyll_mg_m3": 0.3942,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 344.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 88.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-6",
+  "name": "Rekomendasi Perairan Indramayu #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.036,
+  "lat": -6.0561,
+  "depth_m": 33.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 17.2
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 22.5,
+  "habitat_score": 91.6,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.2702,
+  "sst_c": 31.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 17.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 96.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-7",
+  "name": "Rekomendasi Perairan Indramayu #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 107.9402,
+  "lat": -6.0561,
+  "depth_m": 31.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 14.8
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 22.5,
+  "habitat_score": 91.2,
+  "access_score": 81.5,
+  "chlorophyll_mg_m3": 0.3515,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 359.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 89.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-8",
+  "name": "Rekomendasi Perairan Indramayu #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.4671,
+  "lat": -6.2477,
+  "depth_m": 26.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 8.8
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 22.5,
+  "habitat_score": 90.2,
+  "access_score": 89.0,
+  "chlorophyll_mg_m3": 0.5069,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 92.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 139.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-9",
+  "name": "Rekomendasi Perairan Indramayu #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.1318,
+  "lat": -6.104,
+  "depth_m": 32.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 19.6
+  },
+  "status": "WASPADA",
+  "score": 76.4,
+  "safety_score": 22.5,
+  "habitat_score": 91.9,
+  "access_score": 75.5,
+  "chlorophyll_mg_m3": 0.4267,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 84.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-10",
+  "name": "Rekomendasi Perairan Indramayu #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.515,
+  "lat": -6.2477,
+  "depth_m": 25.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 13.6
+  },
+  "status": "WASPADA",
+  "score": 76.4,
+  "safety_score": 22.5,
+  "habitat_score": 90.8,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 0.3966,
+  "sst_c": 31.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 92.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 139.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-11",
+  "name": "Rekomendasi Perairan Indramayu #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.036,
+  "lat": -6.104,
+  "depth_m": 30.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 13.0
+  },
+  "status": "WASPADA",
+  "score": 76.4,
+  "safety_score": 22.5,
+  "habitat_score": 90.8,
+  "access_score": 83.8,
+  "chlorophyll_mg_m3": 0.5197,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 350.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 86.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-12",
+  "name": "Rekomendasi Perairan Indramayu #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.4671,
+  "lat": -6.1998,
+  "depth_m": 34.0,
+  "relative_rise_m": -6.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 12.5
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 22.5,
+  "habitat_score": 90.5,
+  "access_score": 84.4,
+  "chlorophyll_mg_m3": 0.35,
+  "sst_c": 31.22,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 119.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-13",
+  "name": "Rekomendasi Perairan Indramayu #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.1797,
+  "lat": -6.104,
+  "depth_m": 34.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 21.6
+  },
+  "status": "WASPADA",
+  "score": 76.2,
+  "safety_score": 22.5,
+  "habitat_score": 92.0,
+  "access_score": 73.0,
+  "chlorophyll_mg_m3": 0.4077,
+  "sst_c": 31.02,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 84.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-14",
+  "name": "Rekomendasi Perairan Indramayu #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.0839,
+  "lat": -6.0561,
+  "depth_m": 35.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 20.5
+  },
+  "status": "WASPADA",
+  "score": 76.1,
+  "safety_score": 22.5,
+  "habitat_score": 91.6,
+  "access_score": 74.4,
+  "chlorophyll_mg_m3": 0.228,
+  "sst_c": 31.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 21.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 95.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-15",
+  "name": "Rekomendasi Perairan Indramayu #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 107.9402,
+  "lat": -6.0082,
+  "depth_m": 41.0,
+  "relative_rise_m": -6.5,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 20.1
+  },
+  "status": "WASPADA",
+  "score": 75.9,
+  "safety_score": 22.5,
+  "habitat_score": 91.3,
+  "access_score": 74.9,
+  "chlorophyll_mg_m3": 0.2565,
+  "sst_c": 31.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 3.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 92.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-16",
+  "name": "Rekomendasi Perairan Indramayu #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.4671,
+  "lat": -6.1519,
+  "depth_m": 31.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 17.1
+  },
+  "status": "WASPADA",
+  "score": 75.9,
+  "safety_score": 22.5,
+  "habitat_score": 90.8,
+  "access_score": 78.6,
+  "chlorophyll_mg_m3": 0.3078,
+  "sst_c": 31.22,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.08,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 90.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-17",
+  "name": "Rekomendasi Perairan Indramayu #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.2276,
+  "lat": -6.104,
+  "depth_m": 39.0,
+  "relative_rise_m": -4.5,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 24.5
+  },
+  "status": "WASPADA",
+  "score": 75.7,
+  "safety_score": 22.5,
+  "habitat_score": 91.8,
+  "access_score": 69.4,
+  "chlorophyll_mg_m3": 0.3898,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 321.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 94.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-18",
+  "name": "Rekomendasi Perairan Indramayu #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.1318,
+  "lat": -6.0561,
+  "depth_m": 36.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 24.5
+  },
+  "status": "WASPADA",
+  "score": 75.7,
+  "safety_score": 22.5,
+  "habitat_score": 91.8,
+  "access_score": 69.4,
+  "chlorophyll_mg_m3": 0.2653,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 95.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-19",
+  "name": "Rekomendasi Perairan Indramayu #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.3713,
+  "lat": -6.104,
+  "depth_m": 38.0,
+  "relative_rise_m": -4.5,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 21.0
+  },
+  "status": "WASPADA",
+  "score": 75.7,
+  "safety_score": 22.5,
+  "habitat_score": 91.2,
+  "access_score": 73.8,
+  "chlorophyll_mg_m3": 0.3178,
+  "sst_c": 31.12,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 300.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 104.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-20",
+  "name": "Rekomendasi Perairan Indramayu #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.515,
+  "lat": -6.1998,
+  "depth_m": 30.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 16.2
+  },
+  "status": "WASPADA",
+  "score": 75.7,
+  "safety_score": 22.5,
+  "habitat_score": 90.3,
+  "access_score": 79.8,
+  "chlorophyll_mg_m3": 0.3635,
+  "sst_c": 31.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 119.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-21",
+  "name": "Rekomendasi Perairan Indramayu #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.1797,
+  "lat": -6.0561,
+  "depth_m": 36.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 26.4
+  },
+  "status": "WASPADA",
+  "score": 75.5,
+  "safety_score": 22.5,
+  "habitat_score": 91.8,
+  "access_score": 67.0,
+  "chlorophyll_mg_m3": 0.2834,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 95.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-22",
+  "name": "Rekomendasi Perairan Indramayu #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.2755,
+  "lat": -6.104,
+  "depth_m": 36.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 16.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 24.9
+  },
+  "status": "WASPADA",
+  "score": 75.5,
+  "safety_score": 22.5,
+  "habitat_score": 91.6,
+  "access_score": 68.9,
+  "chlorophyll_mg_m3": 0.3697,
+  "sst_c": 31.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 321.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 94.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-23",
+  "name": "Rekomendasi Perairan Indramayu #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.4192,
+  "lat": -6.104,
+  "depth_m": 37.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 75.5,
+  "safety_score": 22.5,
+  "habitat_score": 90.9,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.2808,
+  "sst_c": 31.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 300.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 104.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-24",
+  "name": "Rekomendasi Perairan Indramayu #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.2276,
+  "lat": -6.0561,
+  "depth_m": 35.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 28.8
+  },
+  "status": "WASPADA",
+  "score": 75.3,
+  "safety_score": 22.5,
+  "habitat_score": 92.0,
+  "access_score": 64.0,
+  "chlorophyll_mg_m3": 0.2728,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 4.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 107.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-25",
+  "name": "Rekomendasi Perairan Indramayu #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.5629,
+  "lat": -6.2477,
+  "depth_m": 30.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 18.6
+  },
+  "status": "WASPADA",
+  "score": 75.2,
+  "safety_score": 22.5,
+  "habitat_score": 90.1,
+  "access_score": 76.8,
+  "chlorophyll_mg_m3": 0.3828,
+  "sst_c": 31.28,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.08,
+    "dir_deg": 13.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 116.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-26",
+  "name": "Rekomendasi Perairan Indramayu #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.2755,
+  "lat": -6.0561,
+  "depth_m": 37.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ022",
+   "name": "Pelabuhan Karangsong (Indramayu)",
+   "lon": 108.40021291094,
+   "lat": -6.29063594559,
+   "distance_km": 29.5
+  },
+  "status": "WASPADA",
+  "score": 74.9,
+  "safety_score": 22.5,
+  "habitat_score": 91.6,
+  "access_score": 63.1,
+  "chlorophyll_mg_m3": 0.2607,
+  "sst_c": 31.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 4.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 107.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-27",
+  "name": "Rekomendasi Perairan Indramayu #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.1797,
+  "lat": -6.1519,
+  "depth_m": 20.0,
+  "relative_rise_m": 9.5,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 17.1
+  },
+  "status": "WASPADA",
+  "score": 74.0,
+  "safety_score": 22.5,
+  "habitat_score": 88.1,
+  "access_score": 78.6,
+  "chlorophyll_mg_m3": 0.6477,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 326.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 79.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-28",
+  "name": "Rekomendasi Perairan Indramayu #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.0839,
+  "lat": -6.1519,
+  "depth_m": 30.0,
+  "relative_rise_m": -4.5,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 13.7
+  },
+  "status": "WASPADA",
+  "score": 73.4,
+  "safety_score": 22.5,
+  "habitat_score": 86.6,
+  "access_score": 82.9,
+  "chlorophyll_mg_m3": 0.6299,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 335.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 81.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-29",
+  "name": "Rekomendasi Perairan Indramayu #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 107.9881,
+  "lat": -6.104,
+  "depth_m": 27.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ020",
+   "name": "Pelabuhan Patimban (Subang)",
+   "lon": 107.95494248255,
+   "lat": -6.18825339103,
+   "distance_km": 10.1
+  },
+  "status": "WASPADA",
+  "score": 73.3,
+  "safety_score": 22.5,
+  "habitat_score": 85.8,
+  "access_score": 87.4,
+  "chlorophyll_mg_m3": 0.6563,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 350.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 86.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.06-30",
+  "name": "Rekomendasi Perairan Indramayu #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.1318,
+  "lat": -6.1519,
+  "depth_m": 27.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.J.06",
+   "name": "Perairan Indramayu",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ021",
+   "name": "Pelabuhan Perikanan Pantai Eretan (Indramayu)",
+   "lon": 108.08750303878,
+   "lat": -6.27495109011,
+   "distance_km": 14.5
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 22.5,
+  "habitat_score": 85.9,
+  "access_score": 81.9,
+  "chlorophyll_mg_m3": 0.6565,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9205128205128205,
+   "max_wind_kn": 12,
+   "max_gust_kn": 26,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 326.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 88.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

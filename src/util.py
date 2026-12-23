@@ -20,6 +20,24 @@ WEB_DATA_DIR = ROOT / "web" / "data"
 WIB = timezone(timedelta(hours=7), name="WIB")
 
 
+class RateLimited(RuntimeError):
+    """Batas laju API (HTTP 429); `retry_after` detik bila dikirim server."""
+
+    def __init__(self, message: str, retry_after: int | None = None):
+        super().__init__(message)
+        self.retry_after = retry_after
+
+
+def _retry_after_seconds(resp) -> int | None:
+    value = resp.headers.get("Retry-After")
+    if not value:
+        return None
+    try:
+        return max(0, int(float(value)))
+    except ValueError:
+        return None
+
+
 def load_yaml(name: str) -> dict:
     with open(CONFIG_DIR / name, "r", encoding="utf-8") as fh:
         return yaml.safe_load(fh)
@@ -121,6 +139,15 @@ def http_json(
                     "cached": False,
                 }
             last_error = f"HTTP {resp.status_code}"
+            if resp.status_code == 429:
+                wait = _retry_after_seconds(resp)
+                if wait is not None and wait <= 120:
+                    time.sleep(wait)
+                    continue
+                raise RateLimited(
+                    f"Gagal mengambil {url}: batas laju API (HTTP 429)",
+                    retry_after=wait,
+                )
         except (requests.RequestException, ValueError) as exc:
             last_error = str(exc)
         time.sleep(2**attempt)
@@ -193,3 +220,38 @@ def slugify(text: str) -> str:
 def bbox_contains(bbox: list, lon: float, lat: float) -> bool:
     west, south, east, north = bbox
     return west <= lon <= east and south <= lat <= north
+
+
+# ------------------------------------------------- titik terdekat (indeks)
+def build_point_index(points: list[dict], value_key: str, cell: float = 0.2) -> dict:
+    """Indeks grid per sel supaya pencarian nilai terdekat cepat untuk ribuan titik."""
+    buckets: dict[tuple[int, int], list[tuple[float, float, float]]] = {}
+    for point in points or []:
+        value = point.get(value_key)
+        if value is None:
+            continue
+        lon, lat = point.get("lon"), point.get("lat")
+        if lon is None or lat is None:
+            continue
+        buckets.setdefault((int(lon // cell), int(lat // cell)), []).append(
+            (lon, lat, value)
+        )
+    return {"cell": cell, "buckets": buckets}
+
+
+def lookup_point_index(
+    index: dict, lon: float, lat: float, max_deg: float = 0.15
+) -> float | None:
+    """Nilai terdekat dari indeks; None jika di luar radius max_deg."""
+    if not index or not index.get("buckets"):
+        return None
+    cell = index["cell"]
+    best, best_d = None, max_deg * max_deg
+    cx, cy = int(lon // cell), int(lat // cell)
+    for dx in (-1, 0, 1):
+        for dy in (-1, 0, 1):
+            for plon, plat, value in index["buckets"].get((cx + dx, cy + dy), ()):
+                d = (plon - lon) ** 2 + (plat - lat) ** 2
+                if d <= best_d:
+                    best, best_d = value, d
+    return best

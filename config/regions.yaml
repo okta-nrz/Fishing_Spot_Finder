@@ -1,43 +1,17 @@
-# Pilot region: Situbondo - Selat Madura
-# BMKG marine forecast areas and ports are referenced by their official codes.
+# Cakupan nasional: seluruh perairan Indonesia (95° BT–141° BT, 11° LS–6° LU).
+# Pembagian wilayah mengikuti katalog resmi BMKG (dataweb.bmkg.go.id/maritim/fisp):
+# 379 area prakiraan perairan (P.*) & samudra (M.*) serta 676 pelabuhan.
+# Perbarui katalog dengan: py -3.12 scripts/build_bmkg_catalog.py
 
-pilot:
-  id: situbondo_selat_madura
-  name: "Situbondo - Selat Madura"
+region:
+  id: indonesia
+  name: "Indonesia"
   # [west, south, east, north] WGS84
-  bbox: [112.3, -8.1, 114.6, -6.6]
-  subregions:
-    - id: situbondo
-      name: "Situbondo"
-      bmkg_areas: [P.O.24, P.O.25]
-    - id: selat_madura_barat
-      name: "Selat Madura Barat"
-      bmkg_areas: [P.O.06, P.O.07, P.O.14, P.O.15]
-    - id: selat_madura_timur
-      name: "Selat Madura Timur"
-      bmkg_areas: [P.O.08, P.O.09, P.O.10]
-
-  bmkg_areas:
-    - P.O.24
-    - P.O.25
-    - P.O.06
-    - P.O.07
-    - P.O.08
-    - P.O.09
-    - P.O.10
-    - P.O.14
-    - P.O.15
-
-  bmkg_ports:
-    - XO023   # Panarukan
-    - XO019   # Probolinggo
-    - XO007   # Tanjung Perak Surabaya
-    - XO008   # Kamal
-    - XO014   # Kalianget
-    - XO005   # Gresik
-
-  # Reference point used to probe satellite tile availability.
-  satellite_reference: {lat: -7.05, lon: 113.4}
+  bbox: [95.0, -11.0, 141.0, 6.0]
+  catalog: bmkg_catalog.json
+  # Kelompok samudra/laut lepas: cukup titik referensi area BMKG tanpa
+  # batimetri/OSM karena skalanya terlalu luas untuk pencarian morfologi.
+  reference_only_groups: [m, m-tl]
 
 sources:
   bmkg:
@@ -54,11 +28,22 @@ sources:
       - "https://overpass-api.de/api/interpreter"
   gibs:
     wmts: "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best"
-    chlorophyll_layer: "MODIS_Aqua_L2_Chlorophyll_A"
+    # Klorofil: PACE paling rapat, lalu VIIRS, lalu MODIS.
+    chlorophyll_layers:
+      - OCI_PACE_Chlorophyll_a
+      - VIIRS_NOAA20_Chlorophyll_a
+      - MODIS_Aqua_L2_Chlorophyll_A
     sst_layer: "GHRSST_L4_MUR_Sea_Surface_Temperature"
   erddap:
-    # Nilai numerik klorofil-a untuk skor habitat (tanpa API key).
+    # Nilai numerik klorofil-a & SST untuk skor habitat (tanpa API key).
     base: "https://oceanwatch.pifsc.noaa.gov/erddap"
     chlorophyll_dataset: "esa-cci-chla-8d-v6-0"
     chlorophyll_variable: "chlor_a"
+    sst_dataset: "CRW_sst_v3_1"
+    sst_variable: "analysed_sst"
+  hycom:
+    # Arus atas (permukaan) & arus bawah per kedalaman dari US Navy ESPC
+    # Global 1/12° via THREDDS/OPeNDAP publik (tanpa API key).
+    base: "https://tds.hycom.org/thredds"
+    dataset: "FMRC_ESPC-D-V02"
   gebco_wms: "https://wms.gebco.net/mapserv"

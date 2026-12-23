@@ -22,13 +22,11 @@ def _depth_at(values: dict, lon: float, lat: float) -> float | None:
     return best if best_d < 1e-6 else None
 
 
-def _morphology(values: dict, spacing: float, cfg: dict) -> list[dict]:
-    points = []
+def relief_metrics(values: dict, spacing: float) -> dict[str, dict]:
+    """Metrik relief per titik grid: kenaikan relatif vs median tetangga & kemiringan."""
+    out = {}
     for key, elev in values.items():
-        if elev is None or elev >= 0:
-            continue
-        depth = -elev
-        if depth < cfg["min_depth_m"] or depth > cfg["max_depth_m"]:
+        if elev is None:
             continue
         lon, lat = map(float, key.split(","))
         neighbours = []
@@ -42,16 +40,34 @@ def _morphology(values: dict, spacing: float, cfg: dict) -> list[dict]:
         if len(neighbours) < 4:
             continue
         median = statistics.median(neighbours)
-        relative_rise = elev - median
-        slope = max(abs(elev - n) for n in neighbours)
-        if relative_rise >= cfg["min_relative_rise_m"] and slope <= cfg["max_slope_m"]:
+        out[key] = {
+            "relative_rise_m": round(elev - median, 2),
+            "slope_m": round(max(abs(elev - n) for n in neighbours), 2),
+        }
+    return out
+
+
+def morphology(values: dict, spacing: float, cfg: dict) -> list[dict]:
+    points = []
+    metrics = relief_metrics(values, spacing)
+    for key, elev in values.items():
+        if elev is None or elev >= 0:
+            continue
+        depth = -elev
+        if depth < cfg["min_depth_m"] or depth > cfg["max_depth_m"]:
+            continue
+        m = metrics.get(key)
+        if not m:
+            continue
+        if m["relative_rise_m"] >= cfg["min_relative_rise_m"] and m["slope_m"] <= cfg["max_slope_m"]:
+            lon, lat = map(float, key.split(","))
             points.append(
                 {
                     "lon": lon,
                     "lat": lat,
                     "depth_m": depth,
-                    "relative_rise_m": round(relative_rise, 2),
-                    "slope_m": round(slope, 2),
+                    "relative_rise_m": m["relative_rise_m"],
+                    "slope_m": m["slope_m"],
                 }
             )
     points.sort(key=lambda p: p["relative_rise_m"], reverse=True)
@@ -98,7 +114,7 @@ def build(
                 "slope_m": None,
             }
         )
-    for point in _morphology(bathy_values, grid_spacing, cfg):
+    for point in morphology(bathy_values, grid_spacing, cfg):
         candidates.append(
             {
                 "id": f"gebco-{point['lon']:.3f}-{point['lat']:.3f}",

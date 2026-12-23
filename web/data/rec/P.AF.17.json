@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AF.17-1",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.9754,
+  "lat": -5.7855,
+  "depth_m": 15.0,
+  "relative_rise_m": 152.5,
+  "slope_m": 492.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF035",
+   "name": "Pelabuhan Tomia",
+   "lon": 123.904204707,
+   "lat": -5.719356698,
+   "distance_km": 10.8
+  },
+  "status": "WASPADA",
+  "score": 78.4,
+  "safety_score": 23.2,
+  "habitat_score": 93.0,
+  "access_score": 86.5,
+  "chlorophyll_mg_m3": 0.522,
+  "sst_c": 30.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 163.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 167.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-2",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.6669,
+  "lat": -5.2919,
+  "depth_m": 80.0,
+  "relative_rise_m": 188.5,
+  "slope_m": 1480.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 16.9
+  },
+  "status": "WASPADA",
+  "score": 78.3,
+  "safety_score": 23.2,
+  "habitat_score": 94.0,
+  "access_score": 78.9,
+  "chlorophyll_mg_m3": 0.378,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 46.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 4.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-3",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.2222,
+  "lat": -5.7855,
+  "depth_m": 14.0,
+  "relative_rise_m": 304.0,
+  "slope_m": 659.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 24.6
+  },
+  "status": "WASPADA",
+  "score": 77.4,
+  "safety_score": 23.2,
+  "habitat_score": 94.0,
+  "access_score": 69.2,
+  "chlorophyll_mg_m3": 0.4569,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.02,
+    "dir_deg": 144.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.77,
+    "dir_deg": 145.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-4",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.7903,
+  "lat": -5.477,
+  "depth_m": 32.0,
+  "relative_rise_m": 140.0,
+  "slope_m": 1620.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF034",
+   "name": "Pelabuhan Kaledupa",
+   "lon": 123.770443098,
+   "lat": -5.508965977,
+   "distance_km": 4.2
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 23.2,
+  "habitat_score": 83.9,
+  "access_score": 94.8,
+  "chlorophyll_mg_m3": 0.7854,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-5",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.7286,
+  "lat": -5.477,
+  "depth_m": 8.0,
+  "relative_rise_m": 132.0,
+  "slope_m": 672.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF034",
+   "name": "Pelabuhan Kaledupa",
+   "lon": 123.770443098,
+   "lat": -5.508965977,
+   "distance_km": 5.8
+  },
+  "status": "WASPADA",
+  "score": 72.5,
+  "safety_score": 23.2,
+  "habitat_score": 83.7,
+  "access_score": 92.8,
+  "chlorophyll_mg_m3": 0.3332,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 86.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-6",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0371,
+  "lat": -5.6621,
+  "depth_m": 63.0,
+  "relative_rise_m": 397.0,
+  "slope_m": 903.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF035",
+   "name": "Pelabuhan Tomia",
+   "lon": 123.904204707,
+   "lat": -5.719356698,
+   "distance_km": 16.0
+  },
+  "status": "WASPADA",
+  "score": 67.8,
+  "safety_score": 23.2,
+  "habitat_score": 78.8,
+  "access_score": 80.0,
+  "chlorophyll_mg_m3": 0.9874,
+  "sst_c": 30.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 82,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 44,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.61,
+    "dir_deg": 116.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-7",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.852,
+  "lat": -5.6004,
+  "depth_m": 8.0,
+  "relative_rise_m": 246.5,
+  "slope_m": 371.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF034",
+   "name": "Pelabuhan Kaledupa",
+   "lon": 123.770443098,
+   "lat": -5.508965977,
+   "distance_km": 13.6
+  },
+  "status": "WASPADA",
+  "score": 67.4,
+  "safety_score": 23.2,
+  "habitat_score": 77.8,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 0.6501,
+  "sst_c": 30.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.38,
+    "dir_deg": 94.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 76.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-8",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.9754,
+  "lat": -5.7238,
+  "depth_m": 121.0,
+  "relative_rise_m": 23.5,
+  "slope_m": 386.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF035",
+   "name": "Pelabuhan Tomia",
+   "lon": 123.904204707,
+   "lat": -5.719356698,
+   "distance_km": 7.9
+  },
+  "status": "WASPADA",
+  "score": 66.3,
+  "safety_score": 23.2,
+  "habitat_score": 75.2,
+  "access_score": 90.1,
+  "chlorophyll_mg_m3": 0.3929,
+  "sst_c": 30.55,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 119.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-9",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.5435,
+  "lat": -5.2302,
+  "depth_m": 208.0,
+  "relative_rise_m": 425.5,
+  "slope_m": 1145.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 11.4
+  },
+  "status": "WASPADA",
+  "score": 61.5,
+  "safety_score": 23.2,
+  "habitat_score": 69.0,
+  "access_score": 85.8,
+  "chlorophyll_mg_m3": 0.3823,
+  "sst_c": 30.75,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 18,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 286.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-10",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.6052,
+  "lat": -5.2302,
+  "depth_m": 218.0,
+  "relative_rise_m": 252.0,
+  "slope_m": 1907.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 14.6
+  },
+  "status": "WASPADA",
+  "score": 61.1,
+  "safety_score": 23.2,
+  "habitat_score": 69.0,
+  "access_score": 81.8,
+  "chlorophyll_mg_m3": 0.3666,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 11,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.4,
+    "dir_deg": 87.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 274.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-11",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.6669,
+  "lat": -5.3536,
+  "depth_m": 143.0,
+  "relative_rise_m": -90.0,
+  "slope_m": 554.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 16.5
+  },
+  "status": "WASPADA",
+  "score": 60.6,
+  "safety_score": 23.2,
+  "habitat_score": 68.6,
+  "access_score": 79.4,
+  "chlorophyll_mg_m3": 0.3837,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 8.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 237.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-12",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0988,
+  "lat": -5.9706,
+  "depth_m": 159.0,
+  "relative_rise_m": 255.5,
+  "slope_m": 441.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 10.2
+  },
+  "status": "WASPADA",
+  "score": 60.5,
+  "safety_score": 23.2,
+  "habitat_score": 67.3,
+  "access_score": 87.2,
+  "chlorophyll_mg_m3": 0.4597,
+  "sst_c": 30.7,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 23,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 207.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-13",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.9137,
+  "lat": -5.6621,
+  "depth_m": 169.0,
+  "relative_rise_m": 149.0,
+  "slope_m": 244.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF035",
+   "name": "Pelabuhan Tomia",
+   "lon": 123.904204707,
+   "lat": -5.719356698,
+   "distance_km": 6.5
+  },
+  "status": "WASPADA",
+  "score": 59.5,
+  "safety_score": 23.2,
+  "habitat_score": 65.3,
+  "access_score": 91.9,
+  "chlorophyll_mg_m3": 0.3447,
+  "sst_c": 30.56,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 12,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 63.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 248.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-14",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0371,
+  "lat": -5.8472,
+  "depth_m": 214.0,
+  "relative_rise_m": 138.0,
+  "slope_m": 328.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 6.4
+  },
+  "status": "WASPADA",
+  "score": 57.9,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 92.0,
+  "chlorophyll_mg_m3": 0.4295,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 14,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 140.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 272.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-15",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0371,
+  "lat": -5.7855,
+  "depth_m": 288.0,
+  "relative_rise_m": 152.5,
+  "slope_m": 306.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 13.3
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 83.4,
+  "chlorophyll_mg_m3": 0.4458,
+  "sst_c": 30.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 163.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 45.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-16",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.1605,
+  "lat": -5.9089,
+  "depth_m": 538.0,
+  "relative_rise_m": 65.0,
+  "slope_m": 396.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 13.9
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 82.6,
+  "chlorophyll_mg_m3": 0.4146,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.73,
+    "dir_deg": 140.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 331.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-17",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0988,
+  "lat": -6.0323,
+  "depth_m": 384.0,
+  "relative_rise_m": 186.0,
+  "slope_m": 879.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 15.8
+  },
+  "status": "WASPADA",
+  "score": 56.8,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 80.2,
+  "chlorophyll_mg_m3": 0.455,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 185.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 78.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-18",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.7903,
+  "lat": -5.3536,
+  "depth_m": 944.0,
+  "relative_rise_m": 230.5,
+  "slope_m": 1650.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF034",
+   "name": "Pelabuhan Kaledupa",
+   "lon": 123.770443098,
+   "lat": -5.508965977,
+   "distance_km": 17.4
+  },
+  "status": "WASPADA",
+  "score": 56.6,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 78.2,
+  "chlorophyll_mg_m3": 0.3757,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 35.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 236.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-19",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.7286,
+  "lat": -5.3536,
+  "depth_m": 319.0,
+  "relative_rise_m": 166.5,
+  "slope_m": 1582.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF034",
+   "name": "Pelabuhan Kaledupa",
+   "lon": 123.770443098,
+   "lat": -5.508965977,
+   "distance_km": 17.9
+  },
+  "status": "WASPADA",
+  "score": 56.5,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 77.6,
+  "chlorophyll_mg_m3": 0.3726,
+  "sst_c": 30.67,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 35.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 236.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-20",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.5435,
+  "lat": -5.1685,
+  "depth_m": 852.0,
+  "relative_rise_m": 268.5,
+  "slope_m": 1703.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 18.2
+  },
+  "status": "WASPADA",
+  "score": 56.5,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 77.2,
+  "chlorophyll_mg_m3": 0.3522,
+  "sst_c": 30.75,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.06,
+    "dir_deg": 45.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 315.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-21",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.4818,
+  "lat": -5.1685,
+  "depth_m": 1353.0,
+  "relative_rise_m": 121.0,
+  "slope_m": 1145.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 18.4
+  },
+  "status": "WASPADA",
+  "score": 56.4,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 77.0,
+  "chlorophyll_mg_m3": 0.347,
+  "sst_c": 30.79,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.06,
+    "dir_deg": 45.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 315.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-22",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.1605,
+  "lat": -6.0323,
+  "depth_m": 540.0,
+  "relative_rise_m": 399.0,
+  "slope_m": 1185.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 19.8
+  },
+  "status": "WASPADA",
+  "score": 56.3,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 75.2,
+  "chlorophyll_mg_m3": 0.4253,
+  "sst_c": 30.73,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 151.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 34.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-23",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0371,
+  "lat": -5.6004,
+  "depth_m": 330.0,
+  "relative_rise_m": 84.5,
+  "slope_m": 636.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF035",
+   "name": "Pelabuhan Tomia",
+   "lon": 123.904204707,
+   "lat": -5.719356698,
+   "distance_km": 19.8
+  },
+  "status": "WASPADA",
+  "score": 56.3,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 75.2,
+  "chlorophyll_mg_m3": 0.3941,
+  "sst_c": 30.56,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.63,
+    "dir_deg": 126.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 149.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-24",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.6669,
+  "lat": -5.2302,
+  "depth_m": 732.0,
+  "relative_rise_m": 60.5,
+  "slope_m": 1852.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 19.7
+  },
+  "status": "WASPADA",
+  "score": 56.3,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 75.4,
+  "chlorophyll_mg_m3": 0.3413,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 73.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 306.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-25",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.6052,
+  "lat": -5.1685,
+  "depth_m": 888.0,
+  "relative_rise_m": 382.0,
+  "slope_m": 2180.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 20.3
+  },
+  "status": "WASPADA",
+  "score": 56.2,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 74.6,
+  "chlorophyll_mg_m3": 0.3532,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.63,
+    "dir_deg": 68.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.41,
+    "dir_deg": 299.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-26",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.0988,
+  "lat": -6.094,
+  "depth_m": 1000.0,
+  "relative_rise_m": 90.0,
+  "slope_m": 1395.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 22.2
+  },
+  "status": "WASPADA",
+  "score": 56.0,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 72.2,
+  "chlorophyll_mg_m3": 0.4053,
+  "sst_c": 30.74,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.64,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 273.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-27",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.9754,
+  "lat": -5.5387,
+  "depth_m": 416.0,
+  "relative_rise_m": 65.0,
+  "slope_m": 440.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF035",
+   "name": "Pelabuhan Tomia",
+   "lon": 123.904204707,
+   "lat": -5.719356698,
+   "distance_km": 21.6
+  },
+  "status": "WASPADA",
+  "score": 56.0,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 73.0,
+  "chlorophyll_mg_m3": 0.3564,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.45,
+    "dir_deg": 133.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 142.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-28",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.9754,
+  "lat": -5.477,
+  "depth_m": 593.0,
+  "relative_rise_m": 115.0,
+  "slope_m": 1146.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF034",
+   "name": "Pelabuhan Kaledupa",
+   "lon": 123.770443098,
+   "lat": -5.508965977,
+   "distance_km": 23.0
+  },
+  "status": "WASPADA",
+  "score": 55.9,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 71.2,
+  "chlorophyll_mg_m3": 0.3588,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 158.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.36,
+    "dir_deg": 138.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-29",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 123.7286,
+  "lat": -5.2919,
+  "depth_m": 697.0,
+  "relative_rise_m": 141.0,
+  "slope_m": 2090.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF033",
+   "name": "Pelabuhan Wanci",
+   "lon": 123.519323,
+   "lat": -5.329944,
+   "distance_km": 23.6
+  },
+  "status": "WASPADA",
+  "score": 55.8,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 70.5,
+  "chlorophyll_mg_m3": 0.3665,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 14.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 209.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AF.17-30",
+  "name": "Rekomendasi Perairan Wakatobi Bagian Timur #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-af",
+  "region_name": "Sulawesi Tenggara",
+  "lon": 124.1605,
+  "lat": -6.094,
+  "depth_m": 944.0,
+  "relative_rise_m": 308.5,
+  "slope_m": 781.0,
+  "bmkg_area": {
+   "code": "P.AF.17",
+   "name": "Perairan Wakatobi Bagian Timur",
+   "slug": null
+  },
+  "port": {
+   "code": "AF036",
+   "name": "Pelabuhan Binongko",
+   "lon": 124.035114336,
+   "lat": -5.904823726,
+   "distance_km": 25.2
+  },
+  "status": "WASPADA",
+  "score": 55.6,
+  "safety_score": 23.2,
+  "habitat_score": 63.0,
+  "access_score": 68.5,
+  "chlorophyll_mg_m3": 0.4003,
+  "sst_c": 30.75,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.6,
+   "mean_wave_m": 1.0769230769230769,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.67,
+    "dir_deg": 91.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 26.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

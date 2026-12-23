@@ -15,6 +15,7 @@ OWNER = {
     "spots": "map_mapper",
     "api": "app_builder",
     "browser": "app_builder",
+    "recommendations": "map_mapper",
 }
 
 
@@ -127,7 +128,7 @@ def check_data_consistency(bundle: dict, weather: dict) -> list[dict]:
 
 def check_mapping(bundle: dict, app_data: dict) -> list[dict]:
     findings = []
-    bbox = bundle["pilot"]["bbox"]
+    bbox = bundle["region"]["bbox"]
     spots = app_data.get("spots") or []
     outside = [s["id"] for s in spots if not bbox_contains(bbox, s["lon"], s["lat"])]
     findings.append(_finding("mapping", not outside, f"spot di luar bbox: {outside[:5]}"))
@@ -162,6 +163,32 @@ def check_layers(bundle: dict) -> list[dict]:
     return findings
 
 
+def check_recommendations(bundle: dict) -> list[dict]:
+    """Tiap area laut BMKG yang diproses idealnya punya rekomendasi >= target."""
+    recs = bundle.get("recommendations") or {}
+    target = int(
+        ((bundle.get("thresholds") or {}).get("recommendations") or {}).get(
+            "min_per_area", 30
+        )
+    )
+    expected = {
+        code
+        for sub in ((bundle.get("region") or {}).get("subregions") or [])
+        for code in sub.get("bmkg_areas") or []
+    }
+    short = sorted(code for code, spots in recs.items() if len(spots) < target)
+    empty = sorted(expected - set(recs))
+    return [
+        _finding("recommendations", not short, f"area dengan rekomendasi < {target}: {short[:5]}"),
+        _finding(
+            "recommendations",
+            not empty,
+            f"area tanpa rekomendasi: {empty[:5]}",
+            severity="WARN",
+        ),
+    ]
+
+
 def run_all(bundle: dict, artifacts: dict) -> dict:
     app_data = artifacts["app_data"]
     weather = artifacts["weather"]
@@ -172,6 +199,7 @@ def run_all(bundle: dict, artifacts: dict) -> dict:
     findings += check_data_consistency(bundle, weather)
     findings += check_mapping(bundle, app_data)
     findings += check_layers(bundle)
+    findings += check_recommendations(bundle)
     failed = [f for f in findings if f["status"] == "FAIL"]
     return {
         "status": "PASS" if not failed else "FAIL",

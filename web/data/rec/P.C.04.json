@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.C.04-1",
+  "name": "Rekomendasi Perairan Indragiri Hilir #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": 0.1104,
+  "depth_m": 29.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 47.3
+  },
+  "status": "WASPADA",
+  "score": 67.3,
+  "safety_score": 40.8,
+  "habitat_score": 78.6,
+  "access_score": 40.9,
+  "chlorophyll_mg_m3": 0.9102,
+  "sst_c": 30.38,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.1,
+    "dir_deg": 343.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 346.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-2",
+  "name": "Rekomendasi Perairan Indragiri Hilir #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": 0.3528,
+  "depth_m": 32.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 31.1
+  },
+  "status": "WASPADA",
+  "score": 65.6,
+  "safety_score": 40.8,
+  "habitat_score": 73.3,
+  "access_score": 61.1,
+  "chlorophyll_mg_m3": 1.1577,
+  "sst_c": 30.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 80,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 59,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 288.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 343.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-3",
+  "name": "Rekomendasi Perairan Indragiri Hilir #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": 0.171,
+  "depth_m": 30.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 43.5
+  },
+  "status": "WASPADA",
+  "score": 65.5,
+  "safety_score": 40.8,
+  "habitat_score": 75.4,
+  "access_score": 45.6,
+  "chlorophyll_mg_m3": 1.0494,
+  "sst_c": 30.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 59,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.1,
+    "dir_deg": 322.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 344.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-4",
+  "name": "Rekomendasi Perairan Indragiri Hilir #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": 0.0498,
+  "depth_m": 31.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC016",
+   "name": "Pelabuhan Tembilahan",
+   "lon": 103.56147540582,
+   "lat": -0.12966891148,
+   "distance_km": 48.4
+  },
+  "status": "WASPADA",
+  "score": 64.2,
+  "safety_score": 40.8,
+  "habitat_score": 74.4,
+  "access_score": 39.5,
+  "chlorophyll_mg_m3": 1.0998,
+  "sst_c": 30.41,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 59,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 10.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.26,
+    "dir_deg": 351.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-5",
+  "name": "Rekomendasi Perairan Indragiri Hilir #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.132,
+  "depth_m": 17.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 44.0
+  },
+  "status": "WASPADA",
+  "score": 63.0,
+  "safety_score": 40.8,
+  "habitat_score": 71.9,
+  "access_score": 45.0,
+  "chlorophyll_mg_m3": 1.2845,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 58,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 21.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 360.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-6",
+  "name": "Rekomendasi Perairan Indragiri Hilir #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.0714,
+  "depth_m": 19.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC016",
+   "name": "Pelabuhan Tembilahan",
+   "lon": 103.56147540582,
+   "lat": -0.12966891148,
+   "distance_km": 44.6
+  },
+  "status": "WASPADA",
+  "score": 62.2,
+  "safety_score": 40.8,
+  "habitat_score": 70.9,
+  "access_score": 44.2,
+  "chlorophyll_mg_m3": 1.3321,
+  "sst_c": 30.41,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 23.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 358.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-7",
+  "name": "Rekomendasi Perairan Indragiri Hilir #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": 0.1104,
+  "depth_m": 29.0,
+  "relative_rise_m": -4.5,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 42.1
+  },
+  "status": "WASPADA",
+  "score": 61.3,
+  "safety_score": 40.8,
+  "habitat_score": 69.1,
+  "access_score": 47.4,
+  "chlorophyll_mg_m3": 1.3956,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.1,
+    "dir_deg": 343.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 346.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-8",
+  "name": "Rekomendasi Perairan Indragiri Hilir #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": 0.2922,
+  "depth_m": 30.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 32.1
+  },
+  "status": "WASPADA",
+  "score": 60.9,
+  "safety_score": 40.8,
+  "habitat_score": 66.8,
+  "access_score": 59.9,
+  "chlorophyll_mg_m3": 1.5568,
+  "sst_c": 30.33,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 295.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 339.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-9",
+  "name": "Rekomendasi Perairan Indragiri Hilir #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.0108,
+  "depth_m": 29.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC016",
+   "name": "Pelabuhan Tembilahan",
+   "lon": 103.56147540582,
+   "lat": -0.12966891148,
+   "distance_km": 46.1
+  },
+  "status": "WASPADA",
+  "score": 60.8,
+  "safety_score": 40.8,
+  "habitat_score": 69.1,
+  "access_score": 42.4,
+  "chlorophyll_mg_m3": 1.3949,
+  "sst_c": 30.42,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 27.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 351.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-10",
+  "name": "Rekomendasi Perairan Indragiri Hilir #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.3744,
+  "depth_m": 18.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 50.6
+  },
+  "status": "WASPADA",
+  "score": 60.4,
+  "safety_score": 40.8,
+  "habitat_score": 69.4,
+  "access_score": 36.7,
+  "chlorophyll_mg_m3": 1.3769,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.73,
+    "dir_deg": 22.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 2.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-11",
+  "name": "Rekomendasi Perairan Indragiri Hilir #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.1926,
+  "depth_m": 20.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 44.2
+  },
+  "status": "WASPADA",
+  "score": 60.2,
+  "safety_score": 40.8,
+  "habitat_score": 68.0,
+  "access_score": 44.8,
+  "chlorophyll_mg_m3": 1.4932,
+  "sst_c": 30.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 23.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.43,
+    "dir_deg": 3.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-12",
+  "name": "Rekomendasi Perairan Indragiri Hilir #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.3138,
+  "depth_m": 23.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 47.6
+  },
+  "status": "WASPADA",
+  "score": 60.1,
+  "safety_score": 40.8,
+  "habitat_score": 68.4,
+  "access_score": 40.5,
+  "chlorophyll_mg_m3": 1.4383,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.67,
+    "dir_deg": 23.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 2.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-13",
+  "name": "Rekomendasi Perairan Indragiri Hilir #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": 0.2316,
+  "depth_m": 30.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 34.4
+  },
+  "status": "WASPADA",
+  "score": 57.7,
+  "safety_score": 40.8,
+  "habitat_score": 62.6,
+  "access_score": 57.0,
+  "chlorophyll_mg_m3": 1.8629,
+  "sst_c": 30.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 301.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 340.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-14",
+  "name": "Rekomendasi Perairan Indragiri Hilir #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8372,
+  "lat": 0.3528,
+  "depth_m": 23.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 24.4
+  },
+  "status": "WASPADA",
+  "score": 57.2,
+  "safety_score": 40.8,
+  "habitat_score": 60.1,
+  "access_score": 69.5,
+  "chlorophyll_mg_m3": 2.1117,
+  "sst_c": 30.3,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 306.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.26,
+    "dir_deg": 346.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-15",
+  "name": "Rekomendasi Perairan Indragiri Hilir #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.5948,
+  "lat": 0.474,
+  "depth_m": 16.0,
+  "relative_rise_m": -10.0,
+  "slope_m": 25.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 12.4
+  },
+  "status": "WASPADA",
+  "score": 57.2,
+  "safety_score": 40.8,
+  "habitat_score": 58.0,
+  "access_score": 84.5,
+  "chlorophyll_mg_m3": 9.367,
+  "sst_c": 30.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.57,
+    "dir_deg": 283.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 270.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-16",
+  "name": "Rekomendasi Perairan Indragiri Hilir #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.9584,
+  "lat": -0.2532,
+  "depth_m": 22.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 45.5
+  },
+  "status": "WASPADA",
+  "score": 55.8,
+  "safety_score": 40.8,
+  "habitat_score": 61.9,
+  "access_score": 43.1,
+  "chlorophyll_mg_m3": 1.9276,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 24.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.45,
+    "dir_deg": 3.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-17",
+  "name": "Rekomendasi Perairan Indragiri Hilir #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8372,
+  "lat": 0.1104,
+  "depth_m": 18.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 23.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 37.4
+  },
+  "status": "WASPADA",
+  "score": 55.3,
+  "safety_score": 40.8,
+  "habitat_score": 59.8,
+  "access_score": 53.2,
+  "chlorophyll_mg_m3": 2.1339,
+  "sst_c": 30.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 351.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 358.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-18",
+  "name": "Rekomendasi Perairan Indragiri Hilir #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8372,
+  "lat": 0.2922,
+  "depth_m": 24.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 22.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 25.7
+  },
+  "status": "WASPADA",
+  "score": 55.1,
+  "safety_score": 40.8,
+  "habitat_score": 57.4,
+  "access_score": 67.9,
+  "chlorophyll_mg_m3": 2.3518,
+  "sst_c": 30.32,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 319.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.26,
+    "dir_deg": 349.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-19",
+  "name": "Rekomendasi Perairan Indragiri Hilir #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": 0.0498,
+  "depth_m": 24.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC016",
+   "name": "Pelabuhan Tembilahan",
+   "lon": 103.56147540582,
+   "lat": -0.12966891148,
+   "distance_km": 42.4
+  },
+  "status": "WASPADA",
+  "score": 54.5,
+  "safety_score": 40.8,
+  "habitat_score": 59.5,
+  "access_score": 47.0,
+  "chlorophyll_mg_m3": 2.2449,
+  "sst_c": 30.38,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 10.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.26,
+    "dir_deg": 351.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-20",
+  "name": "Rekomendasi Perairan Indragiri Hilir #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": 0.171,
+  "depth_m": 25.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 37.8
+  },
+  "status": "WASPADA",
+  "score": 54.2,
+  "safety_score": 40.8,
+  "habitat_score": 58.2,
+  "access_score": 52.8,
+  "chlorophyll_mg_m3": 2.3596,
+  "sst_c": 30.35,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.1,
+    "dir_deg": 322.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 344.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-21",
+  "name": "Rekomendasi Perairan Indragiri Hilir #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.5342,
+  "lat": -0.5562,
+  "depth_m": 11.0,
+  "relative_rise_m": -6.5,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC018",
+   "name": "Pelabuhan Kuala Enok",
+   "lon": 103.50034861254,
+   "lat": -0.53841521446,
+   "distance_km": 4.3
+  },
+  "status": "WASPADA",
+  "score": 54.0,
+  "safety_score": 40.8,
+  "habitat_score": 52.0,
+  "access_score": 94.6,
+  "chlorophyll_mg_m3": 10.4761,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 33.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 4.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-22",
+  "name": "Rekomendasi Perairan Indragiri Hilir #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": -0.435,
+  "depth_m": 18.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC018",
+   "name": "Pelabuhan Kuala Enok",
+   "lon": 103.50034861254,
+   "lat": -0.53841521446,
+   "distance_km": 45.7
+  },
+  "status": "WASPADA",
+  "score": 53.0,
+  "safety_score": 40.8,
+  "habitat_score": 57.9,
+  "access_score": 42.9,
+  "chlorophyll_mg_m3": 2.2996,
+  "sst_c": 30.35,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.75,
+    "dir_deg": 9.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 356.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-23",
+  "name": "Rekomendasi Perairan Indragiri Hilir #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8978,
+  "lat": -0.1926,
+  "depth_m": 22.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 37.6
+  },
+  "status": "WASPADA",
+  "score": 53.0,
+  "safety_score": 40.8,
+  "habitat_score": 56.5,
+  "access_score": 53.0,
+  "chlorophyll_mg_m3": 2.4517,
+  "sst_c": 30.35,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 23.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.43,
+    "dir_deg": 3.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-24",
+  "name": "Rekomendasi Perairan Indragiri Hilir #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8372,
+  "lat": 0.0498,
+  "depth_m": 16.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC016",
+   "name": "Pelabuhan Tembilahan",
+   "lon": 103.56147540582,
+   "lat": -0.12966891148,
+   "distance_km": 36.6
+  },
+  "status": "WASPADA",
+  "score": 52.9,
+  "safety_score": 40.8,
+  "habitat_score": 56.2,
+  "access_score": 54.2,
+  "chlorophyll_mg_m3": 2.5693,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 354.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 0.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-25",
+  "name": "Rekomendasi Perairan Indragiri Hilir #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.5948,
+  "lat": -0.6168,
+  "depth_m": 10.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC018",
+   "name": "Pelabuhan Kuala Enok",
+   "lon": 103.50034861254,
+   "lat": -0.53841521446,
+   "distance_km": 13.6
+  },
+  "status": "WASPADA",
+  "score": 52.9,
+  "safety_score": 40.8,
+  "habitat_score": 52.0,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 5.2195,
+  "sst_c": 30.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 347.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-26",
+  "name": "Rekomendasi Perairan Indragiri Hilir #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8372,
+  "lat": 0.2316,
+  "depth_m": 19.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 28.5
+  },
+  "status": "WASPADA",
+  "score": 52.8,
+  "safety_score": 40.8,
+  "habitat_score": 54.5,
+  "access_score": 64.4,
+  "chlorophyll_mg_m3": 2.7795,
+  "sst_c": 30.33,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 326.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 351.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-27",
+  "name": "Rekomendasi Perairan Indragiri Hilir #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.7766,
+  "lat": 0.3528,
+  "depth_m": 10.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 17.6
+  },
+  "status": "WASPADA",
+  "score": 52.7,
+  "safety_score": 40.8,
+  "habitat_score": 52.5,
+  "access_score": 78.0,
+  "chlorophyll_mg_m3": 6.1765,
+  "sst_c": 30.28,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 287.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 348.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-28",
+  "name": "Rekomendasi Perairan Indragiri Hilir #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.6554,
+  "lat": -0.5562,
+  "depth_m": 19.0,
+  "relative_rise_m": -9.5,
+  "slope_m": 16.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC018",
+   "name": "Pelabuhan Kuala Enok",
+   "lon": 103.50034861254,
+   "lat": -0.53841521446,
+   "distance_km": 17.4
+  },
+  "status": "WASPADA",
+  "score": 52.4,
+  "safety_score": 40.8,
+  "habitat_score": 52.0,
+  "access_score": 78.2,
+  "chlorophyll_mg_m3": 6.3653,
+  "sst_c": 30.28,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 27.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 356.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-29",
+  "name": "Rekomendasi Perairan Indragiri Hilir #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.7766,
+  "lat": 0.2922,
+  "depth_m": 11.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 16.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 19.4
+  },
+  "status": "WASPADA",
+  "score": 52.1,
+  "safety_score": 40.8,
+  "habitat_score": 52.0,
+  "access_score": 75.8,
+  "chlorophyll_mg_m3": 9.6168,
+  "sst_c": 30.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.06,
+    "dir_deg": 293.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 315.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.C.04-30",
+  "name": "Rekomendasi Perairan Indragiri Hilir #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-c",
+  "region_name": "Riau",
+  "lon": 103.8372,
+  "lat": -0.132,
+  "depth_m": 12.0,
+  "relative_rise_m": 8.5,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.C.04",
+   "name": "Perairan Indragiri Hilir",
+   "slug": null
+  },
+  "port": {
+   "code": "XC015",
+   "name": "Pelabuhan Kuala Gaung",
+   "lon": 103.56286172221,
+   "lat": -0.14942195174,
+   "distance_km": 30.6
+  },
+  "status": "WASPADA",
+  "score": 51.9,
+  "safety_score": 40.8,
+  "habitat_score": 53.7,
+  "access_score": 61.7,
+  "chlorophyll_mg_m3": 4.563,
+  "sst_c": 30.35,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.6794871794871795,
+   "max_wind_kn": 10,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 2.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 358.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

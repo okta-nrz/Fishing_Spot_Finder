@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.W.05-1",
+  "name": "Rekomendasi Perairan Teluk Sampit #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0409,
+  "lat": -3.6926,
+  "depth_m": 14.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 48.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 69.1,
+  "safety_score": 11.2,
+  "habitat_score": 89.8,
+  "access_score": 39.6,
+  "chlorophyll_mg_m3": 0.574,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.45,
+    "dir_deg": 145.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 127.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-2",
+  "name": "Rekomendasi Perairan Teluk Sampit #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.7709,
+  "lat": -3.6926,
+  "depth_m": 18.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 35.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.7,
+  "safety_score": 11.2,
+  "habitat_score": 87.0,
+  "access_score": 55.8,
+  "chlorophyll_mg_m3": 0.6269,
+  "sst_c": 30.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 91.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-3",
+  "name": "Rekomendasi Perairan Teluk Sampit #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.1009,
+  "lat": -3.7226,
+  "depth_m": 20.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 51.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.2,
+  "safety_score": 11.2,
+  "habitat_score": 89.1,
+  "access_score": 35.8,
+  "chlorophyll_mg_m3": 0.5785,
+  "sst_c": 31.02,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 154.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 127.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-4",
+  "name": "Rekomendasi Perairan Teluk Sampit #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0109,
+  "lat": -3.6926,
+  "depth_m": 24.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 48.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.2,
+  "safety_score": 11.2,
+  "habitat_score": 88.6,
+  "access_score": 39.1,
+  "chlorophyll_mg_m3": 0.574,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.45,
+    "dir_deg": 145.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 121.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-5",
+  "name": "Rekomendasi Perairan Teluk Sampit #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.7109,
+  "lat": -3.7226,
+  "depth_m": 11.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 34.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.0,
+  "safety_score": 11.2,
+  "habitat_score": 85.8,
+  "access_score": 56.5,
+  "chlorophyll_mg_m3": 0.698,
+  "sst_c": 30.88,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 109.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 96.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-6",
+  "name": "Rekomendasi Perairan Teluk Sampit #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.8309,
+  "lat": -3.6926,
+  "depth_m": 17.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 39.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.9,
+  "safety_score": 11.2,
+  "habitat_score": 86.6,
+  "access_score": 50.3,
+  "chlorophyll_mg_m3": 0.661,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 91.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-7",
+  "name": "Rekomendasi Perairan Teluk Sampit #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.7709,
+  "lat": -3.6326,
+  "depth_m": 17.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 30.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.9,
+  "safety_score": 11.2,
+  "habitat_score": 85.0,
+  "access_score": 62.0,
+  "chlorophyll_mg_m3": 0.6853,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 112.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 88.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-8",
+  "name": "Rekomendasi Perairan Teluk Sampit #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0409,
+  "lat": -3.7226,
+  "depth_m": 16.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 51.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.8,
+  "safety_score": 11.2,
+  "habitat_score": 88.6,
+  "access_score": 35.5,
+  "chlorophyll_mg_m3": 0.6204,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 142.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 123.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-9",
+  "name": "Rekomendasi Perairan Teluk Sampit #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.8009,
+  "lat": -3.6926,
+  "depth_m": 18.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 37.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.6,
+  "safety_score": 11.2,
+  "habitat_score": 85.8,
+  "access_score": 53.1,
+  "chlorophyll_mg_m3": 0.661,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 91.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-10",
+  "name": "Rekomendasi Perairan Teluk Sampit #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.7709,
+  "lat": -3.6626,
+  "depth_m": 18.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 32.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.6,
+  "safety_score": 11.2,
+  "habitat_score": 85.0,
+  "access_score": 59.0,
+  "chlorophyll_mg_m3": 0.6853,
+  "sst_c": 30.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 91.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-11",
+  "name": "Rekomendasi Perairan Teluk Sampit #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.6509,
+  "lat": -3.7226,
+  "depth_m": 23.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 32.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.1,
+  "safety_score": 11.2,
+  "habitat_score": 84.2,
+  "access_score": 59.4,
+  "chlorophyll_mg_m3": 0.7079,
+  "sst_c": 30.84,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.58,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 83.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-12",
+  "name": "Rekomendasi Perairan Teluk Sampit #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.7409,
+  "lat": -3.7226,
+  "depth_m": 17.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 36.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.0,
+  "safety_score": 11.2,
+  "habitat_score": 84.7,
+  "access_score": 54.6,
+  "chlorophyll_mg_m3": 0.698,
+  "sst_c": 30.88,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 109.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 90.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-13",
+  "name": "Rekomendasi Perairan Teluk Sampit #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0409,
+  "lat": -3.6626,
+  "depth_m": 15.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 45.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.9,
+  "safety_score": 11.2,
+  "habitat_score": 86.1,
+  "access_score": 43.8,
+  "chlorophyll_mg_m3": 0.6675,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.45,
+    "dir_deg": 145.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 121.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-14",
+  "name": "Rekomendasi Perairan Teluk Sampit #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0109,
+  "lat": -3.7226,
+  "depth_m": 27.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 52.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.8,
+  "safety_score": 11.2,
+  "habitat_score": 87.2,
+  "access_score": 35.0,
+  "chlorophyll_mg_m3": 0.6204,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 142.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 123.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-15",
+  "name": "Rekomendasi Perairan Teluk Sampit #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0709,
+  "lat": -3.7226,
+  "depth_m": 24.0,
+  "relative_rise_m": -6.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 51.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.8,
+  "safety_score": 11.2,
+  "habitat_score": 87.1,
+  "access_score": 35.8,
+  "chlorophyll_mg_m3": 0.6218,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 142.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 123.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-16",
+  "name": "Rekomendasi Perairan Teluk Sampit #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0409,
+  "lat": -3.6326,
+  "depth_m": 17.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 41.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.8,
+  "safety_score": 11.2,
+  "habitat_score": 85.3,
+  "access_score": 48.0,
+  "chlorophyll_mg_m3": 0.6675,
+  "sst_c": 31.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 149.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 121.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-17",
+  "name": "Rekomendasi Perairan Teluk Sampit #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.2209,
+  "lat": -3.6926,
+  "depth_m": 18.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 50.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.4,
+  "safety_score": 11.2,
+  "habitat_score": 86.4,
+  "access_score": 36.9,
+  "chlorophyll_mg_m3": 0.6433,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 168.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 165.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-18",
+  "name": "Rekomendasi Perairan Teluk Sampit #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.1909,
+  "lat": -3.6926,
+  "depth_m": 20.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 49.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.4,
+  "safety_score": 11.2,
+  "habitat_score": 86.2,
+  "access_score": 38.0,
+  "chlorophyll_mg_m3": 0.6449,
+  "sst_c": 31.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 168.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 158.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-19",
+  "name": "Rekomendasi Perairan Teluk Sampit #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0109,
+  "lat": -3.6326,
+  "depth_m": 19.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 42.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.4,
+  "safety_score": 11.2,
+  "habitat_score": 84.9,
+  "access_score": 47.4,
+  "chlorophyll_mg_m3": 0.6675,
+  "sst_c": 31.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 149.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 121.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-20",
+  "name": "Rekomendasi Perairan Teluk Sampit #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.5909,
+  "lat": -3.7226,
+  "depth_m": 16.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 31.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.4,
+  "safety_score": 11.2,
+  "habitat_score": 83.0,
+  "access_score": 60.8,
+  "chlorophyll_mg_m3": 0.7602,
+  "sst_c": 30.82,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.63,
+    "dir_deg": 100.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.44,
+    "dir_deg": 83.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-21",
+  "name": "Rekomendasi Perairan Teluk Sampit #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.0109,
+  "lat": -3.6626,
+  "depth_m": 21.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 45.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.3,
+  "safety_score": 11.2,
+  "habitat_score": 85.3,
+  "access_score": 43.2,
+  "chlorophyll_mg_m3": 0.6675,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.45,
+    "dir_deg": 145.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 121.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-22",
+  "name": "Rekomendasi Perairan Teluk Sampit #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.8309,
+  "lat": -3.6326,
+  "depth_m": 14.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 35.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.2,
+  "safety_score": 11.2,
+  "habitat_score": 83.4,
+  "access_score": 55.6,
+  "chlorophyll_mg_m3": 0.7551,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 112.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 92.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-23",
+  "name": "Rekomendasi Perairan Teluk Sampit #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.6209,
+  "lat": -3.7226,
+  "depth_m": 19.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 31.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.1,
+  "safety_score": 11.2,
+  "habitat_score": 82.6,
+  "access_score": 60.2,
+  "chlorophyll_mg_m3": 0.7602,
+  "sst_c": 30.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.58,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 83.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-24",
+  "name": "Rekomendasi Perairan Teluk Sampit #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.8009,
+  "lat": -3.6326,
+  "depth_m": 17.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 32.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.0,
+  "safety_score": 11.2,
+  "habitat_score": 82.7,
+  "access_score": 58.9,
+  "chlorophyll_mg_m3": 0.7551,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.44,
+    "dir_deg": 112.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 88.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-25",
+  "name": "Rekomendasi Perairan Teluk Sampit #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.7109,
+  "lat": -3.6926,
+  "depth_m": 12.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 31.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.9,
+  "safety_score": 11.2,
+  "habitat_score": 82.3,
+  "access_score": 60.2,
+  "chlorophyll_mg_m3": 0.8157,
+  "sst_c": 30.9,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 108.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.36,
+    "dir_deg": 92.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-26",
+  "name": "Rekomendasi Perairan Teluk Sampit #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.1309,
+  "lat": -3.7226,
+  "depth_m": 23.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 51.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.8,
+  "safety_score": 11.2,
+  "habitat_score": 85.7,
+  "access_score": 35.4,
+  "chlorophyll_mg_m3": 0.659,
+  "sst_c": 31.02,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 154.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 127.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-27",
+  "name": "Rekomendasi Perairan Teluk Sampit #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.8009,
+  "lat": -3.6626,
+  "depth_m": 18.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 35.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.8,
+  "safety_score": 11.2,
+  "habitat_score": 82.8,
+  "access_score": 56.1,
+  "chlorophyll_mg_m3": 0.7551,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 91.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-28",
+  "name": "Rekomendasi Perairan Teluk Sampit #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.9809,
+  "lat": -3.7226,
+  "depth_m": 27.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 52.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.6,
+  "safety_score": 11.2,
+  "habitat_score": 85.7,
+  "access_score": 34.2,
+  "chlorophyll_mg_m3": 0.6623,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 137.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 115.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-29",
+  "name": "Rekomendasi Perairan Teluk Sampit #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 113.1609,
+  "lat": -3.7226,
+  "depth_m": 26.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW006",
+   "name": "Pelabuhan Sampit",
+   "lon": 113.08164401816,
+   "lat": -3.26033010544,
+   "distance_km": 52.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.6,
+  "safety_score": 11.2,
+  "habitat_score": 85.5,
+  "access_score": 34.9,
+  "chlorophyll_mg_m3": 0.659,
+  "sst_c": 31.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 172.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 173.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.05-30",
+  "name": "Rekomendasi Perairan Teluk Sampit #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 112.8609,
+  "lat": -3.6926,
+  "depth_m": 22.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.W.05",
+   "name": "Perairan Teluk Sampit",
+   "slug": null
+  },
+  "port": {
+   "code": "XW008",
+   "name": "Pelabuhan Kuala Pembuang",
+   "lon": 112.575942289,
+   "lat": -3.440466022,
+   "distance_km": 42.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.6,
+  "safety_score": 11.2,
+  "habitat_score": 83.8,
+  "access_score": 47.1,
+  "chlorophyll_mg_m3": 0.7228,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.1,
+   "mean_wave_m": 1.1794871794871795,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.43,
+    "dir_deg": 121.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 99.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

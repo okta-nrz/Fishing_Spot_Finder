@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.R.02-1",
+  "name": "Rekomendasi Perairan Kep. Batam #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.817,
+  "lat": 1.1493,
+  "depth_m": 20.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 59.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR006",
+   "name": "Pelabuhan Sekupang 2",
+   "lon": 103.9236681,
+   "lat": 1.127230111,
+   "distance_km": 12.1
+  },
+  "status": "WASPADA",
+  "score": 76.8,
+  "safety_score": 33.5,
+  "habitat_score": 88.0,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 0.7833,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 268.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 195.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-2",
+  "name": "Rekomendasi Perairan Kep. Batam #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.1901,
+  "lat": 1.2559,
+  "depth_m": 48.0,
+  "relative_rise_m": -14.5,
+  "slope_m": 31.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR001",
+   "name": "Pelabuhan Nongsapura",
+   "lon": 104.094681413,
+   "lat": 1.187951645,
+   "distance_km": 13.0
+  },
+  "status": "WASPADA",
+  "score": 76.6,
+  "safety_score": 33.5,
+  "habitat_score": 87.9,
+  "access_score": 83.8,
+  "chlorophyll_mg_m3": 0.6019,
+  "sst_c": 30.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.42,
+    "dir_deg": 272.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 17.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-3",
+  "name": "Rekomendasi Perairan Kep. Batam #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9236,
+  "lat": 1.1493,
+  "depth_m": 10.0,
+  "relative_rise_m": -6.0,
+  "slope_m": 72.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR006",
+   "name": "Pelabuhan Sekupang 2",
+   "lon": 103.9236681,
+   "lat": 1.127230111,
+   "distance_km": 2.5
+  },
+  "status": "WASPADA",
+  "score": 76.0,
+  "safety_score": 33.5,
+  "habitat_score": 85.1,
+  "access_score": 96.9,
+  "chlorophyll_mg_m3": 0.893,
+  "sst_c": 30.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 327.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 335.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-4",
+  "name": "Rekomendasi Perairan Kep. Batam #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9769,
+  "lat": 0.5097,
+  "depth_m": 26.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 23.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 43.0
+  },
+  "status": "WASPADA",
+  "score": 74.8,
+  "safety_score": 33.5,
+  "habitat_score": 90.7,
+  "access_score": 46.2,
+  "chlorophyll_mg_m3": 0.5681,
+  "sst_c": 30.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 298.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 301.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-5",
+  "name": "Rekomendasi Perairan Kep. Batam #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.0835,
+  "lat": 1.2559,
+  "depth_m": 50.0,
+  "relative_rise_m": -23.5,
+  "slope_m": 41.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR001",
+   "name": "Pelabuhan Nongsapura",
+   "lon": 104.094681413,
+   "lat": 1.187951645,
+   "distance_km": 7.7
+  },
+  "status": "WASPADA",
+  "score": 74.8,
+  "safety_score": 33.5,
+  "habitat_score": 84.4,
+  "access_score": 90.4,
+  "chlorophyll_mg_m3": 0.7022,
+  "sst_c": 30.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 272.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 90.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-6",
+  "name": "Rekomendasi Perairan Kep. Batam #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.0302,
+  "lat": 0.4031,
+  "depth_m": 32.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 46.0
+  },
+  "status": "WASPADA",
+  "score": 74.6,
+  "safety_score": 33.5,
+  "habitat_score": 90.9,
+  "access_score": 42.5,
+  "chlorophyll_mg_m3": 0.5244,
+  "sst_c": 30.29,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 269.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 314.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-7",
+  "name": "Rekomendasi Perairan Kep. Batam #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.1368,
+  "lat": 1.2559,
+  "depth_m": 49.0,
+  "relative_rise_m": -22.0,
+  "slope_m": 40.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR001",
+   "name": "Pelabuhan Nongsapura",
+   "lon": 104.094681413,
+   "lat": 1.187951645,
+   "distance_km": 8.9
+  },
+  "status": "WASPADA",
+  "score": 74.5,
+  "safety_score": 33.5,
+  "habitat_score": 84.1,
+  "access_score": 88.9,
+  "chlorophyll_mg_m3": 0.7128,
+  "sst_c": 30.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.42,
+    "dir_deg": 272.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 17.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-8",
+  "name": "Rekomendasi Perairan Kep. Batam #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.1368,
+  "lat": 1.2026,
+  "depth_m": 17.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 33.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR001",
+   "name": "Pelabuhan Nongsapura",
+   "lon": 104.094681413,
+   "lat": 1.187951645,
+   "distance_km": 5.0
+  },
+  "status": "WASPADA",
+  "score": 74.3,
+  "safety_score": 33.5,
+  "habitat_score": 83.2,
+  "access_score": 93.8,
+  "chlorophyll_mg_m3": 1.0349,
+  "sst_c": 30.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 301.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 27.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-9",
+  "name": "Rekomendasi Perairan Kep. Batam #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.0302,
+  "lat": 0.4564,
+  "depth_m": 34.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 46.9
+  },
+  "status": "WASPADA",
+  "score": 74.1,
+  "safety_score": 33.5,
+  "habitat_score": 90.4,
+  "access_score": 41.4,
+  "chlorophyll_mg_m3": 0.5361,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 276.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 323.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-10",
+  "name": "Rekomendasi Perairan Kep. Batam #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.0302,
+  "lat": 0.5097,
+  "depth_m": 40.0,
+  "relative_rise_m": -6.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 48.5
+  },
+  "status": "WASPADA",
+  "score": 73.9,
+  "safety_score": 33.5,
+  "habitat_score": 90.4,
+  "access_score": 39.4,
+  "chlorophyll_mg_m3": 0.5369,
+  "sst_c": 30.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 298.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 301.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-11",
+  "name": "Rekomendasi Perairan Kep. Batam #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.5632,
+  "lat": 0.563,
+  "depth_m": 26.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 27.9
+  },
+  "status": "WASPADA",
+  "score": 73.8,
+  "safety_score": 33.5,
+  "habitat_score": 86.5,
+  "access_score": 65.1,
+  "chlorophyll_mg_m3": 0.6591,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.74,
+    "dir_deg": 290.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 300.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-12",
+  "name": "Rekomendasi Perairan Kep. Batam #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.5099,
+  "lat": 0.6163,
+  "depth_m": 38.0,
+  "relative_rise_m": -13.0,
+  "slope_m": 24.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 24.4
+  },
+  "status": "WASPADA",
+  "score": 73.3,
+  "safety_score": 33.5,
+  "habitat_score": 85.2,
+  "access_score": 69.5,
+  "chlorophyll_mg_m3": 0.6778,
+  "sst_c": 30.27,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 268.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 261.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-13",
+  "name": "Rekomendasi Perairan Kep. Batam #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9769,
+  "lat": 0.4031,
+  "depth_m": 31.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 40.1
+  },
+  "status": "WASPADA",
+  "score": 73.1,
+  "safety_score": 33.5,
+  "habitat_score": 87.8,
+  "access_score": 49.9,
+  "chlorophyll_mg_m3": 0.6121,
+  "sst_c": 30.29,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 269.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 314.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-14",
+  "name": "Rekomendasi Perairan Kep. Batam #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.5632,
+  "lat": 0.6163,
+  "depth_m": 24.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 22.2
+  },
+  "status": "WASPADA",
+  "score": 73.1,
+  "safety_score": 33.5,
+  "habitat_score": 84.5,
+  "access_score": 72.2,
+  "chlorophyll_mg_m3": 0.718,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.48,
+    "dir_deg": 276.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 290.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-15",
+  "name": "Rekomendasi Perairan Kep. Batam #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.4033,
+  "lat": 0.6163,
+  "depth_m": 38.0,
+  "relative_rise_m": -7.5,
+  "slope_m": 44.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR017",
+   "name": "Pelabuhan Roro Dompak",
+   "lon": 104.483180238,
+   "lat": 0.86718997,
+   "distance_km": 29.3
+  },
+  "status": "WASPADA",
+  "score": 73.0,
+  "safety_score": 33.5,
+  "habitat_score": 85.6,
+  "access_score": 63.4,
+  "chlorophyll_mg_m3": 0.6647,
+  "sst_c": 30.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.34,
+    "dir_deg": 241.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 180.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-16",
+  "name": "Rekomendasi Perairan Kep. Batam #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.4566,
+  "lat": 0.6163,
+  "depth_m": 42.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 30.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 27.7
+  },
+  "status": "WASPADA",
+  "score": 72.9,
+  "safety_score": 33.5,
+  "habitat_score": 85.2,
+  "access_score": 65.4,
+  "chlorophyll_mg_m3": 0.6783,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 268.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 261.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-17",
+  "name": "Rekomendasi Perairan Kep. Batam #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.6165,
+  "lat": 0.563,
+  "depth_m": 28.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 27.3
+  },
+  "status": "WASPADA",
+  "score": 72.9,
+  "safety_score": 33.5,
+  "habitat_score": 85.1,
+  "access_score": 65.9,
+  "chlorophyll_mg_m3": 0.6799,
+  "sst_c": 30.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 286.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 307.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-18",
+  "name": "Rekomendasi Perairan Kep. Batam #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.4566,
+  "lat": 0.563,
+  "depth_m": 39.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 32.5
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 33.5,
+  "habitat_score": 85.9,
+  "access_score": 59.4,
+  "chlorophyll_mg_m3": 0.6574,
+  "sst_c": 30.27,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.89,
+    "dir_deg": 267.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 269.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-19",
+  "name": "Rekomendasi Perairan Kep. Batam #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9769,
+  "lat": 0.4564,
+  "depth_m": 34.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 41.1
+  },
+  "status": "WASPADA",
+  "score": 72.7,
+  "safety_score": 33.5,
+  "habitat_score": 87.3,
+  "access_score": 48.6,
+  "chlorophyll_mg_m3": 0.6162,
+  "sst_c": 30.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 276.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 323.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-20",
+  "name": "Rekomendasi Perairan Kep. Batam #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.4033,
+  "lat": 0.563,
+  "depth_m": 53.0,
+  "relative_rise_m": -23.0,
+  "slope_m": 49.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR017",
+   "name": "Pelabuhan Roro Dompak",
+   "lon": 104.483180238,
+   "lat": 0.86718997,
+   "distance_km": 35.0
+  },
+  "status": "WASPADA",
+  "score": 72.6,
+  "safety_score": 33.5,
+  "habitat_score": 86.1,
+  "access_score": 56.2,
+  "chlorophyll_mg_m3": 0.652,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.74,
+    "dir_deg": 244.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 197.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-21",
+  "name": "Rekomendasi Perairan Kep. Batam #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.0835,
+  "lat": 0.4564,
+  "depth_m": 26.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 52.7
+  },
+  "status": "WASPADA",
+  "score": 72.1,
+  "safety_score": 33.5,
+  "habitat_score": 88.5,
+  "access_score": 34.1,
+  "chlorophyll_mg_m3": 0.5976,
+  "sst_c": 30.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 271.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 317.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-22",
+  "name": "Rekomendasi Perairan Kep. Batam #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.1368,
+  "lat": 0.4564,
+  "depth_m": 26.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 58.5
+  },
+  "status": "WASPADA",
+  "score": 71.8,
+  "safety_score": 33.5,
+  "habitat_score": 89.2,
+  "access_score": 26.9,
+  "chlorophyll_mg_m3": 0.567,
+  "sst_c": 30.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.64,
+    "dir_deg": 265.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 274.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-23",
+  "name": "Rekomendasi Perairan Kep. Batam #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.6698,
+  "lat": 0.5097,
+  "depth_m": 29.0,
+  "relative_rise_m": -7.0,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 33.8
+  },
+  "status": "WASPADA",
+  "score": 71.6,
+  "safety_score": 33.5,
+  "habitat_score": 84.5,
+  "access_score": 57.8,
+  "chlorophyll_mg_m3": 0.6986,
+  "sst_c": 30.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.48,
+    "dir_deg": 299.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 316.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-24",
+  "name": "Rekomendasi Perairan Kep. Batam #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.8703,
+  "lat": 1.1493,
+  "depth_m": 4.0,
+  "relative_rise_m": 11.0,
+  "slope_m": 75.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR006",
+   "name": "Pelabuhan Sekupang 2",
+   "lon": 103.9236681,
+   "lat": 1.127230111,
+   "distance_km": 6.4
+  },
+  "status": "WASPADA",
+  "score": 71.6,
+  "safety_score": 33.5,
+  "habitat_score": 79.6,
+  "access_score": 92.0,
+  "chlorophyll_mg_m3": 0.7833,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.46,
+    "dir_deg": 268.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 269.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-25",
+  "name": "Rekomendasi Perairan Kep. Batam #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.5099,
+  "lat": 0.563,
+  "depth_m": 45.0,
+  "relative_rise_m": -17.0,
+  "slope_m": 37.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR018",
+   "name": "Pelabuhan Sri Bayintan (Kijang)",
+   "lon": 104.615095499,
+   "lat": 0.808723376,
+   "distance_km": 29.7
+  },
+  "status": "WASPADA",
+  "score": 71.3,
+  "safety_score": 33.5,
+  "habitat_score": 83.3,
+  "access_score": 62.9,
+  "chlorophyll_mg_m3": 0.7374,
+  "sst_c": 30.27,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.89,
+    "dir_deg": 267.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 269.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-26",
+  "name": "Rekomendasi Perairan Kep. Batam #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9236,
+  "lat": 0.4031,
+  "depth_m": 30.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 34.2
+  },
+  "status": "WASPADA",
+  "score": 71.1,
+  "safety_score": 33.5,
+  "habitat_score": 83.8,
+  "access_score": 57.2,
+  "chlorophyll_mg_m3": 0.7208,
+  "sst_c": 30.29,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 291.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 323.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-27",
+  "name": "Rekomendasi Perairan Kep. Batam #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9236,
+  "lat": 1.2026,
+  "depth_m": 36.0,
+  "relative_rise_m": -14.0,
+  "slope_m": 43.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR006",
+   "name": "Pelabuhan Sekupang 2",
+   "lon": 103.9236681,
+   "lat": 1.127230111,
+   "distance_km": 8.4
+  },
+  "status": "WASPADA",
+  "score": 71.0,
+  "safety_score": 33.5,
+  "habitat_score": 79.1,
+  "access_score": 89.5,
+  "chlorophyll_mg_m3": 0.893,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.78,
+    "dir_deg": 282.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 90.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-28",
+  "name": "Rekomendasi Perairan Kep. Batam #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 103.9769,
+  "lat": 1.2026,
+  "depth_m": 33.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 44.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR007",
+   "name": "Pelabuhan Batu Ampar",
+   "lon": 104.002159585,
+   "lat": 1.164777945,
+   "distance_km": 5.1
+  },
+  "status": "WASPADA",
+  "score": 71.0,
+  "safety_score": 33.5,
+  "habitat_score": 78.5,
+  "access_score": 93.6,
+  "chlorophyll_mg_m3": 1.2302,
+  "sst_c": 30.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 58,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.24,
+    "dir_deg": 230.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 107.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-29",
+  "name": "Rekomendasi Perairan Kep. Batam #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.0302,
+  "lat": 0.563,
+  "depth_m": 49.0,
+  "relative_rise_m": -21.0,
+  "slope_m": 57.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XC014",
+   "name": "Pelabuhan Sungai Guntung",
+   "lon": 103.61843618114,
+   "lat": 0.36539115663,
+   "distance_km": 50.8
+  },
+  "status": "WASPADA",
+  "score": 70.8,
+  "safety_score": 33.5,
+  "habitat_score": 86.3,
+  "access_score": 36.5,
+  "chlorophyll_mg_m3": 0.6445,
+  "sst_c": 30.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 311.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 270.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.R.02-30",
+  "name": "Rekomendasi Perairan Kep. Batam #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-r",
+  "region_name": "Kep. Riau – Batam & Bintan",
+  "lon": 104.35,
+  "lat": 0.6163,
+  "depth_m": 22.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 60.0,
+  "bmkg_area": {
+   "code": "P.R.02",
+   "name": "Perairan Kep. Batam",
+   "slug": null
+  },
+  "port": {
+   "code": "XR017",
+   "name": "Pelabuhan Roro Dompak",
+   "lon": 104.483180238,
+   "lat": 0.86718997,
+   "distance_km": 31.6
+  },
+  "status": "WASPADA",
+  "score": 70.8,
+  "safety_score": 33.5,
+  "habitat_score": 82.9,
+  "access_score": 60.5,
+  "chlorophyll_mg_m3": 0.7516,
+  "sst_c": 30.22,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.3,
+   "mean_wave_m": 0.9871794871794872,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.26,
+    "dir_deg": 227.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.7,
+    "dir_deg": 217.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

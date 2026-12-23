@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AH.04-1",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.0706,
+  "lat": -3.8201,
+  "depth_m": 21.0,
+  "relative_rise_m": 1085.5,
+  "slope_m": 3172.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 7.7
+  },
+  "status": "WASPADA",
+  "score": 75.7,
+  "safety_score": 30.8,
+  "habitat_score": 86.4,
+  "access_score": 90.4,
+  "chlorophyll_mg_m3": 0.7026,
+  "sst_c": 30.52,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.0,
+    "dir_deg": 333.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 298.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-2",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.0706,
+  "lat": -3.5775,
+  "depth_m": 76.0,
+  "relative_rise_m": -144.0,
+  "slope_m": 958.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH002",
+   "name": "Pelabuhan Penyeberangan Galala",
+   "lon": 128.10677214161,
+   "lat": -3.72794766228,
+   "distance_km": 17.2
+  },
+  "status": "WASPADA",
+  "score": 72.7,
+  "safety_score": 30.8,
+  "habitat_score": 83.9,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.7191,
+  "sst_c": 30.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 116.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 59.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-3",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.9493,
+  "lat": -3.5775,
+  "depth_m": 57.0,
+  "relative_rise_m": 498.0,
+  "slope_m": 1981.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH002",
+   "name": "Pelabuhan Penyeberangan Galala",
+   "lon": 128.10677214161,
+   "lat": -3.72794766228,
+   "distance_km": 24.2
+  },
+  "status": "WASPADA",
+  "score": 72.6,
+  "safety_score": 30.8,
+  "habitat_score": 85.0,
+  "access_score": 69.8,
+  "chlorophyll_mg_m3": 0.7482,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 116.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 52.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-4",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.3132,
+  "lat": -3.4562,
+  "depth_m": 122.0,
+  "relative_rise_m": -100.5,
+  "slope_m": 909.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH004",
+   "name": "Pelabuhan Penyeberangan Hunimua (Liang)",
+   "lon": 128.3460395,
+   "lat": -3.509979867,
+   "distance_km": 7.0
+  },
+  "status": "WASPADA",
+  "score": 64.9,
+  "safety_score": 30.8,
+  "habitat_score": 70.9,
+  "access_score": 91.2,
+  "chlorophyll_mg_m3": 0.5484,
+  "sst_c": 30.14,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-5",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.4345,
+  "lat": -3.4562,
+  "depth_m": 53.0,
+  "relative_rise_m": -102.5,
+  "slope_m": 840.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH005",
+   "name": "Pelabuhan Penyeberangan Wairiang (Kailolo)",
+   "lon": 128.4111068773,
+   "lat": -3.54373941503,
+   "distance_km": 10.1
+  },
+  "status": "WASPADA",
+  "score": 63.4,
+  "safety_score": 30.8,
+  "habitat_score": 69.3,
+  "access_score": 87.4,
+  "chlorophyll_mg_m3": 1.3828,
+  "sst_c": 30.22,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-6",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.3132,
+  "lat": -3.3349,
+  "depth_m": 136.0,
+  "relative_rise_m": -130.5,
+  "slope_m": 923.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH013",
+   "name": "Pelabuhan Penyeberangan Waipirit",
+   "lon": 128.3412668,
+   "lat": -3.335703269,
+   "distance_km": 3.1
+  },
+  "status": "WASPADA",
+  "score": 62.5,
+  "safety_score": 30.8,
+  "habitat_score": 66.8,
+  "access_score": 96.1,
+  "chlorophyll_mg_m3": 0.5788,
+  "sst_c": 30.02,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-7",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.1919,
+  "lat": -3.4562,
+  "depth_m": 821.0,
+  "relative_rise_m": -692.0,
+  "slope_m": 887.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH004",
+   "name": "Pelabuhan Penyeberangan Hunimua (Liang)",
+   "lon": 128.3460395,
+   "lat": -3.509979867,
+   "distance_km": 18.1
+  },
+  "status": "WASPADA",
+  "score": 56.2,
+  "safety_score": 30.8,
+  "habitat_score": 60.4,
+  "access_score": 77.4,
+  "chlorophyll_mg_m3": 0.5134,
+  "sst_c": 30.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 148.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-8",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.1919,
+  "lat": -3.3349,
+  "depth_m": 251.0,
+  "relative_rise_m": -122.0,
+  "slope_m": 783.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH013",
+   "name": "Pelabuhan Penyeberangan Waipirit",
+   "lon": 128.3412668,
+   "lat": -3.335703269,
+   "distance_km": 16.6
+  },
+  "status": "WASPADA",
+  "score": 55.4,
+  "safety_score": 30.8,
+  "habitat_score": 59.0,
+  "access_score": 79.2,
+  "chlorophyll_mg_m3": 0.547,
+  "sst_c": 30.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 157.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-9",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.6771,
+  "lat": -3.4562,
+  "depth_m": 179.0,
+  "relative_rise_m": -87.5,
+  "slope_m": 900.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 6.9
+  },
+  "status": "WASPADA",
+  "score": 55.2,
+  "safety_score": 30.8,
+  "habitat_score": 57.0,
+  "access_score": 91.4,
+  "chlorophyll_mg_m3": 0.6031,
+  "sst_c": 30.54,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-10",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.0706,
+  "lat": -3.3349,
+  "depth_m": 218.0,
+  "relative_rise_m": -228.0,
+  "slope_m": 816.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH014",
+   "name": "Pelabuhan Penyeberangan Waisala",
+   "lon": 127.93307691456,
+   "lat": -3.12204197132,
+   "distance_km": 28.2
+  },
+  "status": "WASPADA",
+  "score": 52.5,
+  "safety_score": 30.8,
+  "habitat_score": 56.9,
+  "access_score": 64.8,
+  "chlorophyll_mg_m3": 0.6012,
+  "sst_c": 30.08,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 11,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 157.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-11",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.0706,
+  "lat": -3.4562,
+  "depth_m": 1034.0,
+  "relative_rise_m": -967.5,
+  "slope_m": 1208.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH001",
+   "name": "Pelabuhan Yos Sudarso",
+   "lon": 128.176683,
+   "lat": -3.69350318,
+   "distance_km": 28.9
+  },
+  "status": "WASPADA",
+  "score": 52.2,
+  "safety_score": 30.8,
+  "habitat_score": 56.7,
+  "access_score": 63.9,
+  "chlorophyll_mg_m3": 0.6067,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 148.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-12",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.9493,
+  "lat": -3.8201,
+  "depth_m": 809.0,
+  "relative_rise_m": 912.0,
+  "slope_m": 2716.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 17.2
+  },
+  "status": "WASPADA",
+  "score": 51.3,
+  "safety_score": 30.8,
+  "habitat_score": 53.3,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.7719,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.69,
+    "dir_deg": 308.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.86,
+    "dir_deg": 293.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-13",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.4641,
+  "lat": -3.3349,
+  "depth_m": 1163.0,
+  "relative_rise_m": 701.0,
+  "slope_m": 2568.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH011",
+   "name": "Pelabuhan Penyeberangan Namlea",
+   "lon": 127.083622838,
+   "lat": -3.269349957,
+   "distance_km": 42.9
+  },
+  "status": "WASPADA",
+  "score": 51.1,
+  "safety_score": 30.8,
+  "habitat_score": 57.6,
+  "access_score": 46.4,
+  "chlorophyll_mg_m3": 0.6371,
+  "sst_c": 30.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.48,
+    "dir_deg": 170.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.64,
+    "dir_deg": 194.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-14",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.828,
+  "lat": -3.8201,
+  "depth_m": 3525.0,
+  "relative_rise_m": -759.0,
+  "slope_m": 3791.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 29.9
+  },
+  "status": "WASPADA",
+  "score": 50.6,
+  "safety_score": 30.8,
+  "habitat_score": 54.5,
+  "access_score": 62.6,
+  "chlorophyll_mg_m3": 0.6694,
+  "sst_c": 30.41,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.75,
+    "dir_deg": 324.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.02,
+    "dir_deg": 318.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-15",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.0706,
+  "lat": -3.9414,
+  "depth_m": 1404.0,
+  "relative_rise_m": 491.5,
+  "slope_m": 1789.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 21.0
+  },
+  "status": "WASPADA",
+  "score": 50.4,
+  "safety_score": 30.8,
+  "habitat_score": 52.7,
+  "access_score": 73.8,
+  "chlorophyll_mg_m3": 0.7927,
+  "sst_c": 30.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 82.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.3,
+    "dir_deg": 291.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-16",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.4641,
+  "lat": -3.5775,
+  "depth_m": 3955.0,
+  "relative_rise_m": -646.0,
+  "slope_m": 2294.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH011",
+   "name": "Pelabuhan Penyeberangan Namlea",
+   "lon": 127.083622838,
+   "lat": -3.269349957,
+   "distance_km": 54.4
+  },
+  "status": "WASPADA",
+  "score": 50.2,
+  "safety_score": 30.8,
+  "habitat_score": 58.4,
+  "access_score": 32.0,
+  "chlorophyll_mg_m3": 0.562,
+  "sst_c": 30.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.12,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.65,
+    "dir_deg": 153.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-17",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.5558,
+  "lat": -3.4562,
+  "depth_m": 215.0,
+  "relative_rise_m": -303.5,
+  "slope_m": 1002.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH006",
+   "name": "Pelabuhan Penyeberangan Umeputih (Kulur)",
+   "lon": 128.56079090041,
+   "lat": -3.47963520947,
+   "distance_km": 2.7
+  },
+  "status": "WASPADA",
+  "score": 50.2,
+  "safety_score": 30.8,
+  "habitat_score": 49.1,
+  "access_score": 96.6,
+  "chlorophyll_mg_m3": 0.8536,
+  "sst_c": 30.43,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 12,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 12.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-18",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.828,
+  "lat": -3.5775,
+  "depth_m": 1799.0,
+  "relative_rise_m": -649.0,
+  "slope_m": 2065.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 34.9
+  },
+  "status": "WASPADA",
+  "score": 50.1,
+  "safety_score": 30.8,
+  "habitat_score": 54.7,
+  "access_score": 56.4,
+  "chlorophyll_mg_m3": 0.6622,
+  "sst_c": 30.27,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.65,
+    "dir_deg": 148.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.36,
+    "dir_deg": 162.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-19",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.9493,
+  "lat": -3.9414,
+  "depth_m": 2352.0,
+  "relative_rise_m": -564.0,
+  "slope_m": 2331.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 26.0
+  },
+  "status": "WASPADA",
+  "score": 49.9,
+  "safety_score": 30.8,
+  "habitat_score": 52.8,
+  "access_score": 67.5,
+  "chlorophyll_mg_m3": 0.7233,
+  "sst_c": 30.51,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 2.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 297.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-20",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.4641,
+  "lat": -3.4562,
+  "depth_m": 3731.0,
+  "relative_rise_m": -855.5,
+  "slope_m": 3834.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH011",
+   "name": "Pelabuhan Penyeberangan Namlea",
+   "lon": 127.083622838,
+   "lat": -3.269349957,
+   "distance_km": 47.1
+  },
+  "status": "WASPADA",
+  "score": 49.6,
+  "safety_score": 30.8,
+  "habitat_score": 56.2,
+  "access_score": 41.1,
+  "chlorophyll_mg_m3": 0.6187,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.84,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.8,
+    "dir_deg": 137.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-21",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.828,
+  "lat": -3.6988,
+  "depth_m": 2038.0,
+  "relative_rise_m": 523.0,
+  "slope_m": 2304.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 29.5
+  },
+  "status": "WASPADA",
+  "score": 49.6,
+  "safety_score": 30.8,
+  "habitat_score": 53.1,
+  "access_score": 63.1,
+  "chlorophyll_mg_m3": 0.7807,
+  "sst_c": 30.3,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 68.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 36.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-22",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.7067,
+  "lat": -3.4562,
+  "depth_m": 1174.0,
+  "relative_rise_m": 288.5,
+  "slope_m": 2546.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH014",
+   "name": "Pelabuhan Penyeberangan Waisala",
+   "lon": 127.93307691456,
+   "lat": -3.12204197132,
+   "distance_km": 44.9
+  },
+  "status": "WASPADA",
+  "score": 48.8,
+  "safety_score": 30.8,
+  "habitat_score": 54.6,
+  "access_score": 43.9,
+  "chlorophyll_mg_m3": 0.7272,
+  "sst_c": 30.28,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.12,
+    "dir_deg": 107.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 98.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-23",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.7067,
+  "lat": -3.3349,
+  "depth_m": 751.0,
+  "relative_rise_m": -195.5,
+  "slope_m": 1851.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH014",
+   "name": "Pelabuhan Penyeberangan Waisala",
+   "lon": 127.93307691456,
+   "lat": -3.12204197132,
+   "distance_km": 34.5
+  },
+  "status": "WASPADA",
+  "score": 48.7,
+  "safety_score": 30.8,
+  "habitat_score": 52.7,
+  "access_score": 56.9,
+  "chlorophyll_mg_m3": 0.7238,
+  "sst_c": 30.08,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.65,
+    "dir_deg": 91.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 143.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-24",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.828,
+  "lat": -3.3349,
+  "depth_m": 512.0,
+  "relative_rise_m": -549.0,
+  "slope_m": 873.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH014",
+   "name": "Pelabuhan Penyeberangan Waisala",
+   "lon": 127.93307691456,
+   "lat": -3.12204197132,
+   "distance_km": 26.4
+  },
+  "status": "WASPADA",
+  "score": 48.5,
+  "safety_score": 30.8,
+  "habitat_score": 50.9,
+  "access_score": 67.0,
+  "chlorophyll_mg_m3": 0.7873,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 121.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 140.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-25",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.1919,
+  "lat": -3.8201,
+  "depth_m": 1929.0,
+  "relative_rise_m": -979.0,
+  "slope_m": 2463.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 13.7
+  },
+  "status": "WASPADA",
+  "score": 48.0,
+  "safety_score": 30.8,
+  "habitat_score": 48.0,
+  "access_score": 82.9,
+  "chlorophyll_mg_m3": 0.8944,
+  "sst_c": 30.7,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 88.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.28,
+    "dir_deg": 263.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-26",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.5854,
+  "lat": -3.6988,
+  "depth_m": 1661.0,
+  "relative_rise_m": 1858.5,
+  "slope_m": 2294.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 56.1
+  },
+  "status": "WASPADA",
+  "score": 47.7,
+  "safety_score": 30.8,
+  "habitat_score": 55.1,
+  "access_score": 29.9,
+  "chlorophyll_mg_m3": 0.7138,
+  "sst_c": 30.42,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 122.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 22.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-27",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.4641,
+  "lat": -3.8201,
+  "depth_m": 3360.0,
+  "relative_rise_m": -262.0,
+  "slope_m": 1699.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 69.7
+  },
+  "status": "WASPADA",
+  "score": 46.9,
+  "safety_score": 30.8,
+  "habitat_score": 56.3,
+  "access_score": 12.9,
+  "chlorophyll_mg_m3": 0.6182,
+  "sst_c": 30.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.59,
+    "dir_deg": 91.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.37,
+    "dir_deg": 30.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-28",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.4641,
+  "lat": -3.6988,
+  "depth_m": 3469.0,
+  "relative_rise_m": -187.5,
+  "slope_m": 1808.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH011",
+   "name": "Pelabuhan Penyeberangan Namlea",
+   "lon": 127.083622838,
+   "lat": -3.269349957,
+   "distance_km": 63.7
+  },
+  "status": "WASPADA",
+  "score": 46.1,
+  "safety_score": 30.8,
+  "habitat_score": 54.2,
+  "access_score": 20.4,
+  "chlorophyll_mg_m3": 0.6795,
+  "sst_c": 30.54,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.09,
+    "dir_deg": 114.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.44,
+    "dir_deg": 133.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-29",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.828,
+  "lat": -3.9414,
+  "depth_m": 3180.0,
+  "relative_rise_m": -882.0,
+  "slope_m": 2371.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 35.7
+  },
+  "status": "WASPADA",
+  "score": 46.1,
+  "safety_score": 30.8,
+  "habitat_score": 49.2,
+  "access_score": 55.4,
+  "chlorophyll_mg_m3": 0.8486,
+  "sst_c": 30.48,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.52,
+    "dir_deg": 351.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.49,
+    "dir_deg": 314.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.04-30",
+  "name": "Rekomendasi Perairan P. Ambon - P. Lease #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 127.7067,
+  "lat": -3.5775,
+  "depth_m": 3323.0,
+  "relative_rise_m": -1404.5,
+  "slope_m": 2197.0,
+  "bmkg_area": {
+   "code": "P.AH.04",
+   "name": "Perairan P. Ambon - P. Lease",
+   "slug": null
+  },
+  "port": {
+   "code": "AH003",
+   "name": "Pelabuhan Penyeberangan Poka",
+   "lon": 128.08849054697,
+   "lat": -3.75297455247,
+   "distance_km": 46.6
+  },
+  "status": "WASPADA",
+  "score": 46.0,
+  "safety_score": 30.8,
+  "habitat_score": 50.9,
+  "access_score": 41.8,
+  "chlorophyll_mg_m3": 0.7852,
+  "sst_c": 30.33,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.8358974358974359,
+   "max_wind_kn": 11,
+   "max_gust_kn": 29,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.11,
+    "dir_deg": 121.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 108.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -53,18 +53,25 @@ def _layer_default(root: ET.Element, identifier: str) -> str | None:
 def fetch() -> dict:
     cfg = regions()["sources"]["gibs"]
     root = _capabilities()
+    chlorophyll_layers = cfg.get("chlorophyll_layers") or [
+        cfg.get("chlorophyll_layer", "MODIS_Aqua_L2_Chlorophyll_A")
+    ]
     result = {
         "source": "NASA GIBS WMTS",
         "retrieved_at": iso_utc(),
         "wmts": cfg["wmts"],
-        "chlorophyll": {"layer": cfg["chlorophyll_layer"], "time": None},
+        "chlorophyll": {"layer": chlorophyll_layers[0], "time": None},
         "sst": {"layer": cfg["sst_layer"], "time": None},
         "missing_fields": [],
     }
     if root is None:
         result["missing_fields"] = ["satellite_metadata"]
         return result
-    result["chlorophyll"]["time"] = _layer_default(root, cfg["chlorophyll_layer"])
+    for layer in chlorophyll_layers:
+        t = _layer_default(root, layer)
+        if t:
+            result["chlorophyll"] = {"layer": layer, "time": t}
+            break
     result["sst"]["time"] = _layer_default(root, cfg["sst_layer"])
     if not result["chlorophyll"]["time"]:
         result["missing_fields"].append("chlorophyll_time")

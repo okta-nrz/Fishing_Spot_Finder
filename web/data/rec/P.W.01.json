@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.W.01-1",
+  "name": "Rekomendasi Perairan Kuala Jelai #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9109,
+  "lat": -3.1226,
+  "depth_m": 10.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 18.8
+  },
+  "status": "WASPADA",
+  "score": 49.5,
+  "safety_score": 27.5,
+  "habitat_score": 52.0,
+  "access_score": 76.5,
+  "chlorophyll_mg_m3": 4.0642,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.83,
+    "dir_deg": 117.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.72,
+    "dir_deg": 114.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-2",
+  "name": "Rekomendasi Perairan Kuala Jelai #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1809,
+  "lat": -3.3026,
+  "depth_m": 14.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 50.6
+  },
+  "status": "WASPADA",
+  "score": 49.4,
+  "safety_score": 27.5,
+  "habitat_score": 57.4,
+  "access_score": 36.7,
+  "chlorophyll_mg_m3": 2.1167,
+  "sst_c": 31.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.74,
+    "dir_deg": 117.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 118.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-3",
+  "name": "Rekomendasi Perairan Kuala Jelai #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1809,
+  "lat": -3.1826,
+  "depth_m": 11.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 39.9
+  },
+  "status": "WASPADA",
+  "score": 49.4,
+  "safety_score": 27.5,
+  "habitat_score": 55.5,
+  "access_score": 50.1,
+  "chlorophyll_mg_m3": 2.5607,
+  "sst_c": 30.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.64,
+    "dir_deg": 109.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 104.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-4",
+  "name": "Rekomendasi Perairan Kuala Jelai #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1809,
+  "lat": -3.2726,
+  "depth_m": 14.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 47.8
+  },
+  "status": "WASPADA",
+  "score": 49.1,
+  "safety_score": 27.5,
+  "habitat_score": 56.5,
+  "access_score": 40.3,
+  "chlorophyll_mg_m3": 2.2651,
+  "sst_c": 31.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.73,
+    "dir_deg": 114.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.42,
+    "dir_deg": 113.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-5",
+  "name": "Rekomendasi Perairan Kuala Jelai #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1809,
+  "lat": -3.3326,
+  "depth_m": 13.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 53.5
+  },
+  "status": "WASPADA",
+  "score": 49.0,
+  "safety_score": 27.5,
+  "habitat_score": 57.4,
+  "access_score": 33.1,
+  "chlorophyll_mg_m3": 2.1167,
+  "sst_c": 31.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.74,
+    "dir_deg": 117.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 118.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-6",
+  "name": "Rekomendasi Perairan Kuala Jelai #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9109,
+  "lat": -3.2126,
+  "depth_m": 10.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 23.8
+  },
+  "status": "WASPADA",
+  "score": 48.6,
+  "safety_score": 27.5,
+  "habitat_score": 51.5,
+  "access_score": 70.2,
+  "chlorophyll_mg_m3": 3.5813,
+  "sst_c": 31.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.91,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.68,
+    "dir_deg": 103.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-7",
+  "name": "Rekomendasi Perairan Kuala Jelai #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0909,
+  "lat": -3.3026,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 45.8
+  },
+  "status": "WASPADA",
+  "score": 48.3,
+  "safety_score": 27.5,
+  "habitat_score": 55.0,
+  "access_score": 42.8,
+  "chlorophyll_mg_m3": 2.4262,
+  "sst_c": 31.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 105.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-8",
+  "name": "Rekomendasi Perairan Kuala Jelai #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9109,
+  "lat": -3.2426,
+  "depth_m": 10.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 26.1
+  },
+  "status": "WASPADA",
+  "score": 48.3,
+  "safety_score": 27.5,
+  "habitat_score": 51.5,
+  "access_score": 67.4,
+  "chlorophyll_mg_m3": 3.5813,
+  "sst_c": 31.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.91,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.73,
+    "dir_deg": 104.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-9",
+  "name": "Rekomendasi Perairan Kuala Jelai #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0909,
+  "lat": -3.3326,
+  "depth_m": 10.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 47.7
+  },
+  "status": "WASPADA",
+  "score": 48.2,
+  "safety_score": 27.5,
+  "habitat_score": 55.2,
+  "access_score": 40.4,
+  "chlorophyll_mg_m3": 2.4262,
+  "sst_c": 31.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 105.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-10",
+  "name": "Rekomendasi Perairan Kuala Jelai #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1509,
+  "lat": -3.1826,
+  "depth_m": 11.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 42.1
+  },
+  "status": "WASPADA",
+  "score": 48.2,
+  "safety_score": 27.5,
+  "habitat_score": 54.2,
+  "access_score": 47.4,
+  "chlorophyll_mg_m3": 2.7129,
+  "sst_c": 30.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 91.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-11",
+  "name": "Rekomendasi Perairan Kuala Jelai #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9409,
+  "lat": -3.2126,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 26.4
+  },
+  "status": "WASPADA",
+  "score": 48.2,
+  "safety_score": 27.5,
+  "habitat_score": 51.5,
+  "access_score": 67.0,
+  "chlorophyll_mg_m3": 3.1092,
+  "sst_c": 31.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.85,
+    "dir_deg": 107.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-12",
+  "name": "Rekomendasi Perairan Kuala Jelai #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1509,
+  "lat": -3.3026,
+  "depth_m": 14.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 51.4
+  },
+  "status": "WASPADA",
+  "score": 48.1,
+  "safety_score": 27.5,
+  "habitat_score": 55.8,
+  "access_score": 35.8,
+  "chlorophyll_mg_m3": 2.2776,
+  "sst_c": 31.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 105.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-13",
+  "name": "Rekomendasi Perairan Kuala Jelai #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0009,
+  "lat": -3.1826,
+  "depth_m": 10.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 30.5
+  },
+  "status": "WASPADA",
+  "score": 48.1,
+  "safety_score": 27.5,
+  "habitat_score": 52.0,
+  "access_score": 61.9,
+  "chlorophyll_mg_m3": 3.2727,
+  "sst_c": 30.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 104.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-14",
+  "name": "Rekomendasi Perairan Kuala Jelai #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9709,
+  "lat": -3.2126,
+  "depth_m": 12.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 29.1
+  },
+  "status": "WASPADA",
+  "score": 48.1,
+  "safety_score": 27.5,
+  "habitat_score": 51.8,
+  "access_score": 63.6,
+  "chlorophyll_mg_m3": 2.9938,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.85,
+    "dir_deg": 107.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-15",
+  "name": "Rekomendasi Perairan Kuala Jelai #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1809,
+  "lat": -3.2126,
+  "depth_m": 13.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 42.4
+  },
+  "status": "WASPADA",
+  "score": 48.0,
+  "safety_score": 27.5,
+  "habitat_score": 54.0,
+  "access_score": 47.0,
+  "chlorophyll_mg_m3": 2.623,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.64,
+    "dir_deg": 109.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 104.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-16",
+  "name": "Rekomendasi Perairan Kuala Jelai #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9409,
+  "lat": -3.2426,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 28.5
+  },
+  "status": "WASPADA",
+  "score": 48.0,
+  "safety_score": 27.5,
+  "habitat_score": 51.5,
+  "access_score": 64.4,
+  "chlorophyll_mg_m3": 3.1092,
+  "sst_c": 31.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.86,
+    "dir_deg": 105.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.6,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-17",
+  "name": "Rekomendasi Perairan Kuala Jelai #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1509,
+  "lat": -3.3326,
+  "depth_m": 13.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 53.2
+  },
+  "status": "WASPADA",
+  "score": 47.9,
+  "safety_score": 27.5,
+  "habitat_score": 55.8,
+  "access_score": 33.5,
+  "chlorophyll_mg_m3": 2.2776,
+  "sst_c": 31.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 105.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-18",
+  "name": "Rekomendasi Perairan Kuala Jelai #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1509,
+  "lat": -3.2726,
+  "depth_m": 14.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 49.7
+  },
+  "status": "WASPADA",
+  "score": 47.9,
+  "safety_score": 27.5,
+  "habitat_score": 55.2,
+  "access_score": 37.9,
+  "chlorophyll_mg_m3": 2.4026,
+  "sst_c": 31.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.78,
+    "dir_deg": 108.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.55,
+    "dir_deg": 103.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-19",
+  "name": "Rekomendasi Perairan Kuala Jelai #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9709,
+  "lat": -3.2426,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 31.0
+  },
+  "status": "WASPADA",
+  "score": 47.9,
+  "safety_score": 27.5,
+  "habitat_score": 51.8,
+  "access_score": 61.3,
+  "chlorophyll_mg_m3": 2.9938,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.86,
+    "dir_deg": 105.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.6,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-20",
+  "name": "Rekomendasi Perairan Kuala Jelai #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.7909,
+  "lat": -3.2726,
+  "depth_m": 10.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 22.8
+  },
+  "status": "WASPADA",
+  "score": 47.9,
+  "safety_score": 27.5,
+  "habitat_score": 50.3,
+  "access_score": 71.5,
+  "chlorophyll_mg_m3": 3.8422,
+  "sst_c": 31.24,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.95,
+    "dir_deg": 120.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.74,
+    "dir_deg": 111.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-21",
+  "name": "Rekomendasi Perairan Kuala Jelai #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1809,
+  "lat": -3.2426,
+  "depth_m": 15.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 45.1
+  },
+  "status": "WASPADA",
+  "score": 47.7,
+  "safety_score": 27.5,
+  "habitat_score": 54.0,
+  "access_score": 43.6,
+  "chlorophyll_mg_m3": 2.623,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.7,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.36,
+    "dir_deg": 107.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-22",
+  "name": "Rekomendasi Perairan Kuala Jelai #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0309,
+  "lat": -3.1826,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 33.6
+  },
+  "status": "WASPADA",
+  "score": 47.7,
+  "safety_score": 27.5,
+  "habitat_score": 52.0,
+  "access_score": 58.0,
+  "chlorophyll_mg_m3": 3.2727,
+  "sst_c": 30.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 104.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-23",
+  "name": "Rekomendasi Perairan Kuala Jelai #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1209,
+  "lat": -3.3026,
+  "depth_m": 14.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 48.6
+  },
+  "status": "WASPADA",
+  "score": 47.6,
+  "safety_score": 27.5,
+  "habitat_score": 54.6,
+  "access_score": 39.2,
+  "chlorophyll_mg_m3": 2.4262,
+  "sst_c": 31.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 105.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-24",
+  "name": "Rekomendasi Perairan Kuala Jelai #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0009,
+  "lat": -3.2126,
+  "depth_m": 13.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 32.0
+  },
+  "status": "WASPADA",
+  "score": 47.6,
+  "safety_score": 27.5,
+  "habitat_score": 51.6,
+  "access_score": 60.0,
+  "chlorophyll_mg_m3": 3.0527,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 104.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-25",
+  "name": "Rekomendasi Perairan Kuala Jelai #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.9109,
+  "lat": -3.2726,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 1.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 28.6
+  },
+  "status": "WASPADA",
+  "score": 47.6,
+  "safety_score": 27.5,
+  "habitat_score": 51.0,
+  "access_score": 64.2,
+  "chlorophyll_mg_m3": 3.4206,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.9,
+    "dir_deg": 108.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-26",
+  "name": "Rekomendasi Perairan Kuala Jelai #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1509,
+  "lat": -3.2126,
+  "depth_m": 12.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW003",
+   "name": "Pelabuhan Pangkalan Bun",
+   "lon": 111.417925598,
+   "lat": -2.913486002,
+   "distance_km": 44.6
+  },
+  "status": "WASPADA",
+  "score": 47.5,
+  "safety_score": 27.5,
+  "habitat_score": 53.7,
+  "access_score": 44.2,
+  "chlorophyll_mg_m3": 2.6694,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 91.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-27",
+  "name": "Rekomendasi Perairan Kuala Jelai #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.1209,
+  "lat": -3.3326,
+  "depth_m": 13.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 50.4
+  },
+  "status": "WASPADA",
+  "score": 47.4,
+  "safety_score": 27.5,
+  "habitat_score": 54.6,
+  "access_score": 37.0,
+  "chlorophyll_mg_m3": 2.4262,
+  "sst_c": 31.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 105.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-28",
+  "name": "Rekomendasi Perairan Kuala Jelai #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0009,
+  "lat": -3.2426,
+  "depth_m": 12.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 33.7
+  },
+  "status": "WASPADA",
+  "score": 47.4,
+  "safety_score": 27.5,
+  "habitat_score": 51.6,
+  "access_score": 57.9,
+  "chlorophyll_mg_m3": 3.0527,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.83,
+    "dir_deg": 104.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 95.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-29",
+  "name": "Rekomendasi Perairan Kuala Jelai #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 110.8209,
+  "lat": -3.3026,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 26.8
+  },
+  "status": "WASPADA",
+  "score": 47.4,
+  "safety_score": 27.5,
+  "habitat_score": 50.4,
+  "access_score": 66.5,
+  "chlorophyll_mg_m3": 3.908,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.95,
+    "dir_deg": 117.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.77,
+    "dir_deg": 107.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.W.01-30",
+  "name": "Rekomendasi Perairan Kuala Jelai #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-w",
+  "region_name": "Kalimantan Tengah",
+  "lon": 111.0609,
+  "lat": -3.1826,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.W.01",
+   "name": "Perairan Kuala Jelai",
+   "slug": null
+  },
+  "port": {
+   "code": "XW004",
+   "name": "Pelabuhan Kuala Jelai",
+   "lon": 110.74937204585,
+   "lat": -3.07218967957,
+   "distance_km": 36.7
+  },
+  "status": "WASPADA",
+  "score": 47.3,
+  "safety_score": 27.5,
+  "habitat_score": 52.0,
+  "access_score": 54.1,
+  "chlorophyll_mg_m3": 3.2338,
+  "sst_c": 30.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.8794871794871794,
+   "max_wind_kn": 14,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 104.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 96.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.U.04-1",
+  "name": "Rekomendasi Selat Flores - Lamakera #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5339,
+  "lat": -8.3072,
+  "depth_m": 24.0,
+  "relative_rise_m": -71.5,
+  "slope_m": 359.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU010",
+   "name": "Pelabuhan Lewoleba",
+   "lon": 123.40058422752,
+   "lat": -8.35677320146,
+   "distance_km": 15.7
+  },
+  "status": "WASPADA",
+  "score": 80.2,
+  "safety_score": 18.0,
+  "habitat_score": 98.0,
+  "access_score": 80.4,
+  "chlorophyll_mg_m3": 0.2844,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.24,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 54.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-2",
+  "name": "Rekomendasi Selat Flores - Lamakera #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3095,
+  "lat": -8.382,
+  "depth_m": 59.0,
+  "relative_rise_m": -114.0,
+  "slope_m": 481.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU005",
+   "name": "Pelabuhan Adonara",
+   "lon": 123.33894372452,
+   "lat": -8.33267762565,
+   "distance_km": 6.4
+  },
+  "status": "WASPADA",
+  "score": 77.2,
+  "safety_score": 18.0,
+  "habitat_score": 92.0,
+  "access_score": 92.0,
+  "chlorophyll_mg_m3": 0.3729,
+  "sst_c": 30.44,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.06,
+    "dir_deg": 155.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 290.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-3",
+  "name": "Rekomendasi Selat Flores - Lamakera #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0103,
+  "lat": -8.2324,
+  "depth_m": 26.0,
+  "relative_rise_m": -148.5,
+  "slope_m": 538.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 12.4
+  },
+  "status": "WASPADA",
+  "score": 76.4,
+  "safety_score": 18.0,
+  "habitat_score": 92.0,
+  "access_score": 84.5,
+  "chlorophyll_mg_m3": 0.3317,
+  "sst_c": 30.47,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 270.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-4",
+  "name": "Rekomendasi Selat Flores - Lamakera #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3095,
+  "lat": -8.2324,
+  "depth_m": 17.0,
+  "relative_rise_m": 73.5,
+  "slope_m": 1450.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU005",
+   "name": "Pelabuhan Adonara",
+   "lon": 123.33894372452,
+   "lat": -8.33267762565,
+   "distance_km": 11.6
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 18.0,
+  "habitat_score": 91.6,
+  "access_score": 85.5,
+  "chlorophyll_mg_m3": 0.7275,
+  "sst_c": 30.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 279.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-5",
+  "name": "Rekomendasi Selat Flores - Lamakera #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.1599,
+  "lat": -8.2324,
+  "depth_m": 22.0,
+  "relative_rise_m": -49.5,
+  "slope_m": 790.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU006",
+   "name": "Pelabuhan Waiwerang",
+   "lon": 123.162871,
+   "lat": -8.391221,
+   "distance_km": 17.7
+  },
+  "status": "WASPADA",
+  "score": 75.8,
+  "safety_score": 18.0,
+  "habitat_score": 92.0,
+  "access_score": 77.9,
+  "chlorophyll_mg_m3": 0.401,
+  "sst_c": 30.52,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 270.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-6",
+  "name": "Rekomendasi Selat Flores - Lamakera #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0851,
+  "lat": -8.2324,
+  "depth_m": 27.0,
+  "relative_rise_m": -9.5,
+  "slope_m": 785.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 16.1
+  },
+  "status": "WASPADA",
+  "score": 75.1,
+  "safety_score": 18.0,
+  "habitat_score": 90.7,
+  "access_score": 79.9,
+  "chlorophyll_mg_m3": 0.1911,
+  "sst_c": 30.48,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 270.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-7",
+  "name": "Rekomendasi Selat Flores - Lamakera #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5339,
+  "lat": -8.2324,
+  "depth_m": 18.0,
+  "relative_rise_m": 150.0,
+  "slope_m": 2240.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 16.0
+  },
+  "status": "WASPADA",
+  "score": 70.7,
+  "safety_score": 18.0,
+  "habitat_score": 84.4,
+  "access_score": 80.0,
+  "chlorophyll_mg_m3": 0.1436,
+  "sst_c": 30.81,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 78.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 287.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-8",
+  "name": "Rekomendasi Selat Flores - Lamakera #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0103,
+  "lat": -8.1576,
+  "depth_m": 13.0,
+  "relative_rise_m": 64.5,
+  "slope_m": 2059.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 20.7
+  },
+  "status": "WASPADA",
+  "score": 69.7,
+  "safety_score": 18.0,
+  "habitat_score": 83.8,
+  "access_score": 74.1,
+  "chlorophyll_mg_m3": 1.035,
+  "sst_c": 30.52,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 210.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 279.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-9",
+  "name": "Rekomendasi Selat Flores - Lamakera #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.9355,
+  "lat": -8.4568,
+  "depth_m": 57.0,
+  "relative_rise_m": -46.0,
+  "slope_m": 398.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU007",
+   "name": "Pelabuhan Solor",
+   "lon": 123.060462,
+   "lat": -8.434639,
+   "distance_km": 14.0
+  },
+  "status": "WASPADA",
+  "score": 69.2,
+  "safety_score": 18.0,
+  "habitat_score": 81.9,
+  "access_score": 82.5,
+  "chlorophyll_mg_m3": 0.7863,
+  "sst_c": 30.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 310.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 21.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-10",
+  "name": "Rekomendasi Selat Flores - Lamakera #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.1599,
+  "lat": -8.4568,
+  "depth_m": 34.0,
+  "relative_rise_m": -101.5,
+  "slope_m": 1057.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU006",
+   "name": "Pelabuhan Waiwerang",
+   "lon": 123.162871,
+   "lat": -8.391221,
+   "distance_km": 7.3
+  },
+  "status": "WASPADA",
+  "score": 65.7,
+  "safety_score": 18.0,
+  "habitat_score": 75.7,
+  "access_score": 90.9,
+  "chlorophyll_mg_m3": 1.0362,
+  "sst_c": 30.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.06,
+    "dir_deg": 155.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 185.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-11",
+  "name": "Rekomendasi Selat Flores - Lamakera #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0103,
+  "lat": -8.5316,
+  "depth_m": 78.0,
+  "relative_rise_m": 55.0,
+  "slope_m": 1293.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU007",
+   "name": "Pelabuhan Solor",
+   "lon": 123.060462,
+   "lat": -8.434639,
+   "distance_km": 12.1
+  },
+  "status": "WASPADA",
+  "score": 64.9,
+  "safety_score": 18.0,
+  "habitat_score": 75.5,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 1.146,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 80,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 44,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 31,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 310.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 354.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-12",
+  "name": "Rekomendasi Selat Flores - Lamakera #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.9355,
+  "lat": -8.0828,
+  "depth_m": 128.0,
+  "relative_rise_m": 373.0,
+  "slope_m": 3140.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 29.5
+  },
+  "status": "WASPADA",
+  "score": 61.5,
+  "safety_score": 18.0,
+  "habitat_score": 73.7,
+  "access_score": 63.1,
+  "chlorophyll_mg_m3": 0.207,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 333.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 306.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-13",
+  "name": "Rekomendasi Selat Flores - Lamakera #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.6835,
+  "lat": -8.2324,
+  "depth_m": 153.0,
+  "relative_rise_m": -29.5,
+  "slope_m": 1102.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 2.5
+  },
+  "status": "WASPADA",
+  "score": 59.9,
+  "safety_score": 18.0,
+  "habitat_score": 66.6,
+  "access_score": 96.9,
+  "chlorophyll_mg_m3": 0.2627,
+  "sst_c": 30.86,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 30,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.19,
+    "dir_deg": 38.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 309.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-14",
+  "name": "Rekomendasi Selat Flores - Lamakera #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.8607,
+  "lat": -8.6064,
+  "depth_m": 27.0,
+  "relative_rise_m": 126.5,
+  "slope_m": 1512.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU007",
+   "name": "Pelabuhan Solor",
+   "lon": 123.060462,
+   "lat": -8.434639,
+   "distance_km": 29.1
+  },
+  "status": "WASPADA",
+  "score": 59.8,
+  "safety_score": 18.0,
+  "habitat_score": 71.2,
+  "access_score": 63.6,
+  "chlorophyll_mg_m3": 1.3892,
+  "sst_c": 30.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 90.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.44,
+    "dir_deg": 87.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-15",
+  "name": "Rekomendasi Selat Flores - Lamakera #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3843,
+  "lat": -8.2324,
+  "depth_m": 146.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 2112.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU005",
+   "name": "Pelabuhan Adonara",
+   "lon": 123.33894372452,
+   "lat": -8.33267762565,
+   "distance_km": 12.2
+  },
+  "status": "WASPADA",
+  "score": 59.7,
+  "safety_score": 18.0,
+  "habitat_score": 68.0,
+  "access_score": 84.8,
+  "chlorophyll_mg_m3": 0.3087,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 297.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-16",
+  "name": "Rekomendasi Selat Flores - Lamakera #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.2347,
+  "lat": -8.4568,
+  "depth_m": 193.0,
+  "relative_rise_m": -219.0,
+  "slope_m": 404.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU006",
+   "name": "Pelabuhan Waiwerang",
+   "lon": 123.162871,
+   "lat": -8.391221,
+   "distance_km": 10.8
+  },
+  "status": "WASPADA",
+  "score": 54.9,
+  "safety_score": 18.0,
+  "habitat_score": 61.0,
+  "access_score": 86.5,
+  "chlorophyll_mg_m3": 0.4776,
+  "sst_c": 30.32,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.06,
+    "dir_deg": 155.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-17",
+  "name": "Rekomendasi Selat Flores - Lamakera #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0103,
+  "lat": -8.0828,
+  "depth_m": 989.0,
+  "relative_rise_m": 285.0,
+  "slope_m": 2384.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 28.9
+  },
+  "status": "WASPADA",
+  "score": 54.1,
+  "safety_score": 18.0,
+  "habitat_score": 63.0,
+  "access_score": 63.9,
+  "chlorophyll_mg_m3": 0.2076,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 331.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 293.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-18",
+  "name": "Rekomendasi Selat Flores - Lamakera #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.6087,
+  "lat": -8.1576,
+  "depth_m": 1195.0,
+  "relative_rise_m": 482.0,
+  "slope_m": 2194.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 9.6
+  },
+  "status": "WASPADA",
+  "score": 53.1,
+  "safety_score": 18.0,
+  "habitat_score": 58.1,
+  "access_score": 88.0,
+  "chlorophyll_mg_m3": 0.1686,
+  "sst_c": 30.9,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 49.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 270.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-19",
+  "name": "Rekomendasi Selat Flores - Lamakera #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.8607,
+  "lat": -8.4568,
+  "depth_m": 194.0,
+  "relative_rise_m": -230.0,
+  "slope_m": 884.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 19.1
+  },
+  "status": "WASPADA",
+  "score": 52.0,
+  "safety_score": 18.0,
+  "habitat_score": 58.2,
+  "access_score": 76.1,
+  "chlorophyll_mg_m3": 0.5659,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 29,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 310.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 81.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-20",
+  "name": "Rekomendasi Selat Flores - Lamakera #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.7583,
+  "lat": -8.1576,
+  "depth_m": 754.0,
+  "relative_rise_m": 388.5,
+  "slope_m": 2124.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 10.7
+  },
+  "status": "WASPADA",
+  "score": 51.5,
+  "safety_score": 18.0,
+  "habitat_score": 56.1,
+  "access_score": 86.6,
+  "chlorophyll_mg_m3": 0.1574,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 274.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-21",
+  "name": "Rekomendasi Selat Flores - Lamakera #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.6835,
+  "lat": -8.1576,
+  "depth_m": 1255.0,
+  "relative_rise_m": -280.5,
+  "slope_m": 1770.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 6.0
+  },
+  "status": "WASPADA",
+  "score": 51.4,
+  "safety_score": 18.0,
+  "habitat_score": 55.0,
+  "access_score": 92.5,
+  "chlorophyll_mg_m3": 0.1623,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.32,
+    "dir_deg": 40.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 262.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-22",
+  "name": "Rekomendasi Selat Flores - Lamakera #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0103,
+  "lat": -8.008,
+  "depth_m": 3268.0,
+  "relative_rise_m": -436.0,
+  "slope_m": 3140.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 37.2
+  },
+  "status": "WASPADA",
+  "score": 50.9,
+  "safety_score": 18.0,
+  "habitat_score": 59.9,
+  "access_score": 53.5,
+  "chlorophyll_mg_m3": 0.1925,
+  "sst_c": 30.67,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 329.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.58,
+    "dir_deg": 291.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-23",
+  "name": "Rekomendasi Selat Flores - Lamakera #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0851,
+  "lat": -8.008,
+  "depth_m": 3373.0,
+  "relative_rise_m": 134.0,
+  "slope_m": 2384.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 38.6
+  },
+  "status": "WASPADA",
+  "score": 49.6,
+  "safety_score": 18.0,
+  "habitat_score": 58.3,
+  "access_score": 51.7,
+  "chlorophyll_mg_m3": 0.17,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 341.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 286.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-24",
+  "name": "Rekomendasi Selat Flores - Lamakera #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4591,
+  "lat": -8.2324,
+  "depth_m": 249.0,
+  "relative_rise_m": -158.5,
+  "slope_m": 2009.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU010",
+   "name": "Pelabuhan Lewoleba",
+   "lon": 123.40058422752,
+   "lat": -8.35677320146,
+   "distance_km": 15.3
+  },
+  "status": "WASPADA",
+  "score": 49.6,
+  "safety_score": 18.0,
+  "habitat_score": 54.1,
+  "access_score": 80.9,
+  "chlorophyll_mg_m3": 0.1577,
+  "sst_c": 30.77,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.3,
+    "dir_deg": 264.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-25",
+  "name": "Rekomendasi Selat Flores - Lamakera #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0851,
+  "lat": -8.1576,
+  "depth_m": 476.0,
+  "relative_rise_m": -56.5,
+  "slope_m": 2333.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 23.0
+  },
+  "status": "WASPADA",
+  "score": 49.4,
+  "safety_score": 18.0,
+  "habitat_score": 55.2,
+  "access_score": 71.2,
+  "chlorophyll_mg_m3": 0.1638,
+  "sst_c": 30.54,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.05,
+    "dir_deg": 356.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 286.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-26",
+  "name": "Rekomendasi Selat Flores - Lamakera #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5339,
+  "lat": -8.1576,
+  "depth_m": 2099.0,
+  "relative_rise_m": -372.5,
+  "slope_m": 2157.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 16.9
+  },
+  "status": "WASPADA",
+  "score": 48.9,
+  "safety_score": 18.0,
+  "habitat_score": 53.5,
+  "access_score": 78.9,
+  "chlorophyll_mg_m3": 0.1542,
+  "sst_c": 30.86,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 41.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 270.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-27",
+  "name": "Rekomendasi Selat Flores - Lamakera #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.6087,
+  "lat": -8.0828,
+  "depth_m": 2947.0,
+  "relative_rise_m": 113.0,
+  "slope_m": 1752.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 16.2
+  },
+  "status": "WASPADA",
+  "score": 48.7,
+  "safety_score": 18.0,
+  "habitat_score": 53.0,
+  "access_score": 79.8,
+  "chlorophyll_mg_m3": 0.1416,
+  "sst_c": 30.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 325.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.48,
+    "dir_deg": 260.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-28",
+  "name": "Rekomendasi Selat Flores - Lamakera #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.2347,
+  "lat": -8.1576,
+  "depth_m": 380.0,
+  "relative_rise_m": 490.5,
+  "slope_m": 2429.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU005",
+   "name": "Pelabuhan Adonara",
+   "lon": 123.33894372452,
+   "lat": -8.33267762565,
+   "distance_km": 22.6
+  },
+  "status": "WASPADA",
+  "score": 48.5,
+  "safety_score": 18.0,
+  "habitat_score": 53.9,
+  "access_score": 71.8,
+  "chlorophyll_mg_m3": 0.1458,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.05,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 285.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-29",
+  "name": "Rekomendasi Selat Flores - Lamakera #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.0851,
+  "lat": -8.0828,
+  "depth_m": 2072.0,
+  "relative_rise_m": -173.0,
+  "slope_m": 2059.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU004",
+   "name": "Pelabuhan Larantuka",
+   "lon": 122.990058,
+   "lat": -8.342309,
+   "distance_km": 30.7
+  },
+  "status": "WASPADA",
+  "score": 48.3,
+  "safety_score": 18.0,
+  "habitat_score": 55.0,
+  "access_score": 61.6,
+  "chlorophyll_mg_m3": 0.1623,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 325.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.48,
+    "dir_deg": 285.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.04-30",
+  "name": "Rekomendasi Selat Flores - Lamakera #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.6835,
+  "lat": -8.0828,
+  "depth_m": 2878.0,
+  "relative_rise_m": -685.5,
+  "slope_m": 2124.0,
+  "bmkg_area": {
+   "code": "P.U.04",
+   "name": "Selat Flores - Lamakera",
+   "slug": null
+  },
+  "port": {
+   "code": "XU012",
+   "name": "Pelabuhan Balauring",
+   "lon": 123.67758825217,
+   "lat": -8.21106108052,
+   "distance_km": 14.3
+  },
+  "status": "WASPADA",
+  "score": 48.3,
+  "safety_score": 18.0,
+  "habitat_score": 52.1,
+  "access_score": 82.1,
+  "chlorophyll_mg_m3": 0.1471,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.135897435897436,
+   "max_wind_kn": 16,
+   "max_gust_kn": 32,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 332.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.42,
+    "dir_deg": 259.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

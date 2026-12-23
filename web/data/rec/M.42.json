@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "rec-M.42-1",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 134.8915,
+  "lat": -0.0656,
+  "depth_m": 21.0,
+  "relative_rise_m": 2900.0,
+  "slope_m": 4958.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL009",
+   "name": "Pelabuhan Korido",
+   "lon": 135.587301206,
+   "lat": -0.838148453,
+   "distance_km": 115.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.5,
+  "safety_score": 11.2,
+  "habitat_score": 84.6,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 291.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 16.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-2",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 137.9156,
+  "lat": -1.2287,
+  "depth_m": 1472.0,
+  "relative_rise_m": 58.5,
+  "slope_m": 2416.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL014",
+   "name": "Pelabuhan Teba",
+   "lon": 137.90445181155,
+   "lat": -1.42382396162,
+   "distance_km": 21.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 13.1,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 72.9,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.75,
+    "dir_deg": 280.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 286.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-3",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 140.707,
+  "lat": -2.1592,
+  "depth_m": 2217.0,
+  "relative_rise_m": 561.5,
+  "slope_m": 1923.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL002",
+   "name": "Pelabuhan Depapre",
+   "lon": 140.42537247452,
+   "lat": -2.2640334144,
+   "distance_km": 33.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 11.6,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 58.2,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.83,
+    "dir_deg": 265.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.97,
+    "dir_deg": 266.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-4",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 136.9851,
+  "lat": -0.9961,
+  "depth_m": 1395.0,
+  "relative_rise_m": 145.5,
+  "slope_m": 2141.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL008",
+   "name": "Pelabuhan Bromsi",
+   "lon": 136.599666438,
+   "lat": -1.226367357,
+   "distance_km": 49.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 9.6,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 37.6,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.7,
+    "dir_deg": 177.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 279.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-5",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 137.683,
+  "lat": -0.9961,
+  "depth_m": 2451.0,
+  "relative_rise_m": 636.0,
+  "slope_m": 1732.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL014",
+   "name": "Pelabuhan Teba",
+   "lon": 137.90445181155,
+   "lat": -1.42382396162,
+   "distance_km": 53.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 9.1,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 33.0,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.59,
+    "dir_deg": 294.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.9,
+    "dir_deg": 305.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-6",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 139.0787,
+  "lat": -1.4613,
+  "depth_m": 3628.0,
+  "relative_rise_m": 371.0,
+  "slope_m": 1659.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL005",
+   "name": "Pelabuhan Masi-Masi",
+   "lon": 139.012744732,
+   "lat": -1.943736458,
+   "distance_km": 54.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 9.0,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 32.4,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 277.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.85,
+    "dir_deg": 307.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-7",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 136.0546,
+  "lat": -0.5308,
+  "depth_m": 2812.0,
+  "relative_rise_m": 779.0,
+  "slope_m": 1734.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL009",
+   "name": "Pelabuhan Korido",
+   "lon": 135.587301206,
+   "lat": -0.838148453,
+   "distance_km": 62.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 8.0,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 22.2,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.69,
+    "dir_deg": 205.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 307.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-8",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 139.5439,
+  "lat": -1.6939,
+  "depth_m": 3639.0,
+  "relative_rise_m": 197.0,
+  "slope_m": 360.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL005",
+   "name": "Pelabuhan Masi-Masi",
+   "lon": 139.012744732,
+   "lat": -1.943736458,
+   "distance_km": 65.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 7.7,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 18.5,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.93,
+    "dir_deg": 267.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.58,
+    "dir_deg": 277.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-9",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 140.2418,
+  "lat": -1.6939,
+  "depth_m": 3116.0,
+  "relative_rise_m": 143.0,
+  "slope_m": 339.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL003",
+   "name": "Pelabuhan Demta",
+   "lon": 140.17900070121,
+   "lat": -2.27308304664,
+   "distance_km": 64.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 7.7,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 19.0,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.87,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.28,
+    "dir_deg": 270.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-M.42-10",
+  "name": "Rekomendasi Samudra Pasifik utara Papua #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "m",
+  "region_name": "Samudra & Laut Lepas",
+  "lon": 137.4503,
+  "lat": -0.9961,
+  "depth_m": 695.0,
+  "relative_rise_m": 713.0,
+  "slope_m": 2841.0,
+  "bmkg_area": {
+   "code": "M.42",
+   "name": "Samudra Pasifik utara Papua",
+   "slug": null
+  },
+  "port": {
+   "code": "AL014",
+   "name": "Pelabuhan Teba",
+   "lon": 137.90445181155,
+   "lat": -1.42382396162,
+   "distance_km": 69.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 7.1,
+  "safety_score": 11.2,
+  "habitat_score": 5.1,
+  "access_score": 13.2,
+  "chlorophyll_mg_m3": null,
+  "sst_c": null,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 1,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.5,
+   "mean_wave_m": 2.3615384615384616,
+   "max_wind_kn": 10,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 284.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.59,
+    "dir_deg": 321.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

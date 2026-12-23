@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.D.02-1",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.3004,
+  "lat": -1.1106,
+  "depth_m": 55.0,
+  "relative_rise_m": 11.5,
+  "slope_m": 178.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD001",
+   "name": "Pelabuhan Teluk Bungus Padang",
+   "lon": 100.3992,
+   "lat": -1.030278,
+   "distance_km": 14.2
+  },
+  "status": "WASPADA",
+  "score": 84.5,
+  "safety_score": 31.2,
+  "habitat_score": 100.0,
+  "access_score": 82.2,
+  "chlorophyll_mg_m3": 0.4205,
+  "sst_c": 29.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.64,
+    "dir_deg": 176.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 180.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-2",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1852,
+  "lat": -0.9378,
+  "depth_m": 67.0,
+  "relative_rise_m": 33.0,
+  "slope_m": 253.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 18.9
+  },
+  "status": "WASPADA",
+  "score": 83.9,
+  "safety_score": 31.2,
+  "habitat_score": 100.0,
+  "access_score": 76.4,
+  "chlorophyll_mg_m3": 0.4822,
+  "sst_c": 29.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 160.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 132.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-3",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.3004,
+  "lat": -1.053,
+  "depth_m": 51.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 113.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD002",
+   "name": "Pelabuhan Teluk Bayur Padang",
+   "lon": 100.3714,
+   "lat": -0.997778,
+   "distance_km": 10.0
+  },
+  "status": "WASPADA",
+  "score": 83.6,
+  "safety_score": 31.2,
+  "habitat_score": 98.0,
+  "access_score": 87.5,
+  "chlorophyll_mg_m3": 0.4949,
+  "sst_c": 29.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.38,
+    "dir_deg": 177.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 180.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-4",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.358,
+  "lat": -1.1106,
+  "depth_m": 39.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 450.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD001",
+   "name": "Pelabuhan Teluk Bungus Padang",
+   "lon": 100.3992,
+   "lat": -1.030278,
+   "distance_km": 10.0
+  },
+  "status": "WASPADA",
+  "score": 80.8,
+  "safety_score": 31.2,
+  "habitat_score": 94.0,
+  "access_score": 87.5,
+  "chlorophyll_mg_m3": 0.5994,
+  "sst_c": 29.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.64,
+    "dir_deg": 176.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 164.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-5",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.358,
+  "lat": -1.053,
+  "depth_m": 36.0,
+  "relative_rise_m": -14.0,
+  "slope_m": 447.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD001",
+   "name": "Pelabuhan Teluk Bungus Padang",
+   "lon": 100.3992,
+   "lat": -1.030278,
+   "distance_km": 5.2
+  },
+  "status": "WASPADA",
+  "score": 80.7,
+  "safety_score": 31.2,
+  "habitat_score": 93.0,
+  "access_score": 93.5,
+  "chlorophyll_mg_m3": 0.6255,
+  "sst_c": 29.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.38,
+    "dir_deg": 177.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 169.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-6",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1852,
+  "lat": -0.8802,
+  "depth_m": 66.0,
+  "relative_rise_m": -5.5,
+  "slope_m": 157.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 80.3,
+  "safety_score": 31.2,
+  "habitat_score": 95.3,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.5634,
+  "sst_c": 29.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 47,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.28,
+    "dir_deg": 162.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 132.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-7",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.0124,
+  "lat": -0.8226,
+  "depth_m": 69.0,
+  "relative_rise_m": 216.5,
+  "slope_m": 308.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 41.0
+  },
+  "status": "WASPADA",
+  "score": 76.9,
+  "safety_score": 31.2,
+  "habitat_score": 94.0,
+  "access_score": 48.8,
+  "chlorophyll_mg_m3": 0.3498,
+  "sst_c": 29.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 156.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.49,
+    "dir_deg": 144.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-8",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1852,
+  "lat": -1.1106,
+  "depth_m": 81.0,
+  "relative_rise_m": 120.0,
+  "slope_m": 395.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD002",
+   "name": "Pelabuhan Teluk Bayur Padang",
+   "lon": 100.3714,
+   "lat": -0.997778,
+   "distance_km": 24.2
+  },
+  "status": "WASPADA",
+  "score": 75.9,
+  "safety_score": 31.2,
+  "habitat_score": 89.5,
+  "access_score": 69.8,
+  "chlorophyll_mg_m3": 0.2974,
+  "sst_c": 29.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.06,
+    "dir_deg": 151.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 152.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-9",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.07,
+  "lat": -0.765,
+  "depth_m": 78.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 212.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 38.5
+  },
+  "status": "WASPADA",
+  "score": 75.8,
+  "safety_score": 31.2,
+  "habitat_score": 92.0,
+  "access_score": 51.9,
+  "chlorophyll_mg_m3": 0.4283,
+  "sst_c": 29.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.19,
+    "dir_deg": 149.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 208.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-10",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.9548,
+  "lat": -0.7074,
+  "depth_m": 21.0,
+  "relative_rise_m": 262.5,
+  "slope_m": 478.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 52.7
+  },
+  "status": "WASPADA",
+  "score": 75.4,
+  "safety_score": 31.2,
+  "habitat_score": 94.0,
+  "access_score": 34.1,
+  "chlorophyll_mg_m3": 0.321,
+  "sst_c": 29.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.86,
+    "dir_deg": 153.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 154.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-11",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.3004,
+  "lat": -0.9954,
+  "depth_m": 45.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 51.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 6.7
+  },
+  "status": "WASPADA",
+  "score": 74.7,
+  "safety_score": 31.2,
+  "habitat_score": 84.7,
+  "access_score": 91.6,
+  "chlorophyll_mg_m3": 0.908,
+  "sst_c": 29.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 179.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 180.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-12",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.2428,
+  "lat": -1.053,
+  "depth_m": 82.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 130.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD002",
+   "name": "Pelabuhan Teluk Bayur Padang",
+   "lon": 100.3714,
+   "lat": -0.997778,
+   "distance_km": 15.6
+  },
+  "status": "WASPADA",
+  "score": 74.2,
+  "safety_score": 31.2,
+  "habitat_score": 85.6,
+  "access_score": 80.5,
+  "chlorophyll_mg_m3": 0.5391,
+  "sst_c": 29.67,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 41,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.61,
+    "dir_deg": 158.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 127.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-13",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.8396,
+  "lat": -0.5922,
+  "depth_m": 56.0,
+  "relative_rise_m": 53.5,
+  "slope_m": 264.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 70.6
+  },
+  "status": "WASPADA",
+  "score": 73.2,
+  "safety_score": 31.2,
+  "habitat_score": 94.0,
+  "access_score": 11.8,
+  "chlorophyll_mg_m3": 0.3325,
+  "sst_c": 29.73,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.67,
+    "dir_deg": 155.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 173.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-14",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.2428,
+  "lat": -0.9954,
+  "depth_m": 81.0,
+  "relative_rise_m": -21.0,
+  "slope_m": 131.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 12.7
+  },
+  "status": "WASPADA",
+  "score": 72.6,
+  "safety_score": 31.2,
+  "habitat_score": 82.8,
+  "access_score": 84.1,
+  "chlorophyll_mg_m3": 0.6174,
+  "sst_c": 29.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 82,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 44,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.45,
+    "dir_deg": 164.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 134.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-15",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1276,
+  "lat": -0.8226,
+  "depth_m": 77.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 204.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 29.7
+  },
+  "status": "WASPADA",
+  "score": 72.5,
+  "safety_score": 31.2,
+  "habitat_score": 85.6,
+  "access_score": 62.9,
+  "chlorophyll_mg_m3": 0.6654,
+  "sst_c": 29.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 165.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 342.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-16",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.9548,
+  "lat": -0.477,
+  "depth_m": 14.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 84.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 70.1
+  },
+  "status": "WASPADA",
+  "score": 72.3,
+  "safety_score": 31.2,
+  "habitat_score": 92.6,
+  "access_score": 12.4,
+  "chlorophyll_mg_m3": 0.4748,
+  "sst_c": 29.73,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 170.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 249.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-17",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.0124,
+  "lat": -0.5922,
+  "depth_m": 52.0,
+  "relative_rise_m": -10.5,
+  "slope_m": 225.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 56.2
+  },
+  "status": "WASPADA",
+  "score": 72.1,
+  "safety_score": 31.2,
+  "habitat_score": 89.8,
+  "access_score": 29.8,
+  "chlorophyll_mg_m3": 0.5511,
+  "sst_c": 29.71,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 135.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 9.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-18",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.3004,
+  "lat": -1.1682,
+  "depth_m": 83.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 233.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD001",
+   "name": "Pelabuhan Teluk Bungus Padang",
+   "lon": 100.3992,
+   "lat": -1.030278,
+   "distance_km": 18.9
+  },
+  "status": "WASPADA",
+  "score": 72.1,
+  "safety_score": 31.2,
+  "habitat_score": 83.2,
+  "access_score": 76.4,
+  "chlorophyll_mg_m3": 0.5945,
+  "sst_c": 29.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 37,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.73,
+    "dir_deg": 168.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 180.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-19",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.8396,
+  "lat": -0.5346,
+  "depth_m": 74.0,
+  "relative_rise_m": -19.0,
+  "slope_m": 155.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 74.5
+  },
+  "status": "WASPADA",
+  "score": 71.3,
+  "safety_score": 31.2,
+  "habitat_score": 92.0,
+  "access_score": 6.9,
+  "chlorophyll_mg_m3": 0.4311,
+  "sst_c": 29.75,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 150.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 280.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-20",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1852,
+  "lat": -0.8226,
+  "depth_m": 54.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 65.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 24.5
+  },
+  "status": "WASPADA",
+  "score": 71.3,
+  "safety_score": 31.2,
+  "habitat_score": 83.0,
+  "access_score": 69.4,
+  "chlorophyll_mg_m3": 0.7469,
+  "sst_c": 29.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 165.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 189.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-21",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.8972,
+  "lat": -0.5346,
+  "depth_m": 54.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 175.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 69.7
+  },
+  "status": "WASPADA",
+  "score": 70.4,
+  "safety_score": 31.2,
+  "habitat_score": 89.8,
+  "access_score": 12.9,
+  "chlorophyll_mg_m3": 0.5518,
+  "sst_c": 29.74,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 167.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-22",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.8972,
+  "lat": -0.477,
+  "depth_m": 29.0,
+  "relative_rise_m": 7.5,
+  "slope_m": 45.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 74.3
+  },
+  "status": "WASPADA",
+  "score": 69.6,
+  "safety_score": 31.2,
+  "habitat_score": 89.5,
+  "access_score": 7.1,
+  "chlorophyll_mg_m3": 0.5992,
+  "sst_c": 29.76,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 170.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 278.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-23",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.2428,
+  "lat": -0.9378,
+  "depth_m": 53.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 159.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 12.6
+  },
+  "status": "WASPADA",
+  "score": 69.3,
+  "safety_score": 31.2,
+  "habitat_score": 78.0,
+  "access_score": 84.2,
+  "chlorophyll_mg_m3": 1.2933,
+  "sst_c": 29.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 58,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 179.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 83.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-24",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1276,
+  "lat": -0.8802,
+  "depth_m": 119.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 271.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 26.8
+  },
+  "status": "WASPADA",
+  "score": 68.6,
+  "safety_score": 31.2,
+  "habitat_score": 79.6,
+  "access_score": 66.5,
+  "chlorophyll_mg_m3": 0.4867,
+  "sst_c": 29.63,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 6,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.28,
+    "dir_deg": 162.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 292.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-25",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 99.9548,
+  "lat": -0.5346,
+  "depth_m": 38.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 191.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 65.2
+  },
+  "status": "WASPADA",
+  "score": 67.9,
+  "safety_score": 31.2,
+  "habitat_score": 85.5,
+  "access_score": 18.5,
+  "chlorophyll_mg_m3": 0.6852,
+  "sst_c": 29.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 167.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 333.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-26",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1852,
+  "lat": -1.053,
+  "depth_m": 150.0,
+  "relative_rise_m": 38.0,
+  "slope_m": 286.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 21.0
+  },
+  "status": "WASPADA",
+  "score": 66.3,
+  "safety_score": 31.2,
+  "habitat_score": 75.2,
+  "access_score": 73.8,
+  "chlorophyll_mg_m3": 0.3234,
+  "sst_c": 29.66,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.78,
+    "dir_deg": 151.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 230.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-27",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.0124,
+  "lat": -0.5346,
+  "depth_m": 17.0,
+  "relative_rise_m": -6.0,
+  "slope_m": 126.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 61.1
+  },
+  "status": "WASPADA",
+  "score": 66.2,
+  "safety_score": 31.2,
+  "habitat_score": 82.3,
+  "access_score": 23.6,
+  "chlorophyll_mg_m3": 0.7717,
+  "sst_c": 29.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.06,
+    "dir_deg": 211.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-28",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1276,
+  "lat": -0.765,
+  "depth_m": 56.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 100.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 33.5
+  },
+  "status": "WASPADA",
+  "score": 66.0,
+  "safety_score": 31.2,
+  "habitat_score": 77.0,
+  "access_score": 58.1,
+  "chlorophyll_mg_m3": 1.0224,
+  "sst_c": 29.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 188.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-29",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.1852,
+  "lat": -0.765,
+  "depth_m": 26.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 51.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 29.1
+  },
+  "status": "WASPADA",
+  "score": 65.8,
+  "safety_score": 31.2,
+  "habitat_score": 76.0,
+  "access_score": 63.6,
+  "chlorophyll_mg_m3": 1.0224,
+  "sst_c": 29.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 81,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 188.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 270.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.D.02-30",
+  "name": "Rekomendasi Perairan Padang - Padang Pariaman #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-d",
+  "region_name": "Sumatra Barat",
+  "lon": 100.07,
+  "lat": -0.6498,
+  "depth_m": 45.0,
+  "relative_rise_m": -9.5,
+  "slope_m": 159.0,
+  "bmkg_area": {
+   "code": "P.D.02",
+   "name": "Perairan Padang - Padang Pariaman",
+   "slug": null
+  },
+  "port": {
+   "code": "XD003",
+   "name": "Pelabuhan Muaro Padang",
+   "lon": 100.3528,
+   "lat": -0.965556,
+   "distance_km": 47.1
+  },
+  "status": "WASPADA",
+  "score": 65.2,
+  "safety_score": 31.2,
+  "habitat_score": 78.3,
+  "access_score": 41.1,
+  "chlorophyll_mg_m3": 0.9237,
+  "sst_c": 29.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 0.9615384615384616,
+   "max_wind_kn": 7,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 175.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

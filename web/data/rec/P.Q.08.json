@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.Q.08-1",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.7655,
+  "depth_m": 13.0,
+  "relative_rise_m": 9.5,
+  "slope_m": 24.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 9.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 81.8,
+  "safety_score": 15.0,
+  "habitat_score": 99.9,
+  "access_score": 88.6,
+  "chlorophyll_mg_m3": 0.3513,
+  "sst_c": 30.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 140.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-2",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 2.4655,
+  "depth_m": 27.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 29.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 3.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 81.1,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 95.2,
+  "chlorophyll_mg_m3": 0.4105,
+  "sst_c": 30.27,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.0,
+    "dir_deg": 81.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.97,
+    "dir_deg": 84.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-3",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8384,
+  "lat": 2.5855,
+  "depth_m": 17.0,
+  "relative_rise_m": 23.5,
+  "slope_m": 28.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 16.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 81.0,
+  "safety_score": 15.0,
+  "habitat_score": 100.0,
+  "access_score": 79.5,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.32,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.43,
+    "dir_deg": 72.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-4",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 3.0055,
+  "depth_m": 31.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 14.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 80.9,
+  "safety_score": 15.0,
+  "habitat_score": 99.6,
+  "access_score": 82.1,
+  "chlorophyll_mg_m3": 0.3773,
+  "sst_c": 30.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.6,
+    "dir_deg": 147.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.56,
+    "dir_deg": 147.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-5",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7784,
+  "lat": 2.7055,
+  "depth_m": 19.0,
+  "relative_rise_m": 4.5,
+  "slope_m": 23.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 12.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 80.7,
+  "safety_score": 15.0,
+  "habitat_score": 98.9,
+  "access_score": 84.6,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 76.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-6",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8384,
+  "lat": 2.7655,
+  "depth_m": 24.0,
+  "relative_rise_m": -10.5,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 7.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 80.7,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 91.1,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.11,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 80.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-7",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0784,
+  "lat": 2.3455,
+  "depth_m": 16.0,
+  "relative_rise_m": 9.5,
+  "slope_m": 30.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 18.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 80.6,
+  "safety_score": 15.0,
+  "habitat_score": 99.9,
+  "access_score": 76.8,
+  "chlorophyll_mg_m3": 0.4105,
+  "sst_c": 30.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.43,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.74,
+    "dir_deg": 74.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-8",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.9455,
+  "depth_m": 13.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 25.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 11.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 80.6,
+  "safety_score": 15.0,
+  "habitat_score": 98.6,
+  "access_score": 85.8,
+  "chlorophyll_mg_m3": 0.4476,
+  "sst_c": 30.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.96,
+    "dir_deg": 176.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 172.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-9",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7784,
+  "lat": 2.7655,
+  "depth_m": 16.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 13.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 80.0,
+  "safety_score": 15.0,
+  "habitat_score": 98.1,
+  "access_score": 83.8,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.11,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 80.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-10",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.8255,
+  "depth_m": 21.0,
+  "relative_rise_m": -4.5,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 13.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.9,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 82.9,
+  "chlorophyll_mg_m3": 0.3023,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.75,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 180.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-11",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 3.0655,
+  "depth_m": 49.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 14.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.7,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 81.4,
+  "chlorophyll_mg_m3": 0.4364,
+  "sst_c": 30.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 129.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.51,
+    "dir_deg": 140.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-12",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.1384,
+  "lat": 2.3455,
+  "depth_m": 20.0,
+  "relative_rise_m": 5.5,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 22.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.6,
+  "safety_score": 15.0,
+  "habitat_score": 99.1,
+  "access_score": 72.1,
+  "chlorophyll_mg_m3": 0.4105,
+  "sst_c": 30.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.85,
+    "dir_deg": 71.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.18,
+    "dir_deg": 72.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-13",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 3.0055,
+  "depth_m": 14.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 7.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.6,
+  "safety_score": 15.0,
+  "habitat_score": 96.5,
+  "access_score": 90.2,
+  "chlorophyll_mg_m3": 0.5743,
+  "sst_c": 30.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 171.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.73,
+    "dir_deg": 170.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-14",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 2.3455,
+  "depth_m": 25.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 17.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.5,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 78.8,
+  "chlorophyll_mg_m3": 0.4105,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.43,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 69.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-15",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.8855,
+  "depth_m": 18.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 17.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.5,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 78.8,
+  "chlorophyll_mg_m3": 0.2752,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 167.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 175.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-16",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.1384,
+  "lat": 2.4055,
+  "depth_m": 35.0,
+  "relative_rise_m": -8.0,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 17.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.4,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 77.9,
+  "chlorophyll_mg_m3": 0.4105,
+  "sst_c": 30.29,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 3.09,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.31,
+    "dir_deg": 68.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-17",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.2855,
+  "depth_m": 20.0,
+  "relative_rise_m": 8.5,
+  "slope_m": 33.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 24.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.2,
+  "safety_score": 15.0,
+  "habitat_score": 98.9,
+  "access_score": 69.8,
+  "chlorophyll_mg_m3": 0.5183,
+  "sst_c": 30.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.88,
+    "dir_deg": 60.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.01,
+    "dir_deg": 66.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-18",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8384,
+  "lat": 2.5255,
+  "depth_m": 41.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 24.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 19.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.2,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 76.1,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 57,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.03,
+    "dir_deg": 66.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.52,
+    "dir_deg": 65.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-19",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7184,
+  "lat": 2.7055,
+  "depth_m": 37.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 18.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.2,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 76.4,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.84,
+    "dir_deg": 45.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.41,
+    "dir_deg": 51.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-20",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7184,
+  "lat": 2.7655,
+  "depth_m": 23.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 19.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.2,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 75.8,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.82,
+    "dir_deg": 42.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 26.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-21",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.5984,
+  "lat": 2.7655,
+  "depth_m": 14.0,
+  "relative_rise_m": 21.5,
+  "slope_m": 53.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 32.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 78.9,
+  "safety_score": 15.0,
+  "habitat_score": 100.0,
+  "access_score": 59.4,
+  "chlorophyll_mg_m3": 0.3292,
+  "sst_c": 30.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.72,
+    "dir_deg": 70.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.76,
+    "dir_deg": 62.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-22",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 2.2855,
+  "depth_m": 19.0,
+  "relative_rise_m": 5.5,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 23.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 78.9,
+  "safety_score": 15.0,
+  "habitat_score": 98.3,
+  "access_score": 70.5,
+  "chlorophyll_mg_m3": 0.5183,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.35,
+    "dir_deg": 64.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.33,
+    "dir_deg": 67.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-23",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8984,
+  "lat": 2.7055,
+  "depth_m": 10.0,
+  "relative_rise_m": 13.5,
+  "slope_m": 33.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 2.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 78.5,
+  "safety_score": 15.0,
+  "habitat_score": 94.0,
+  "access_score": 97.0,
+  "chlorophyll_mg_m3": 0.2357,
+  "sst_c": 30.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.2,
+    "dir_deg": 101.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.12,
+    "dir_deg": 101.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-24",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.6584,
+  "lat": 2.7055,
+  "depth_m": 36.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 23.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 25.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 78.4,
+  "safety_score": 15.0,
+  "habitat_score": 98.0,
+  "access_score": 68.0,
+  "chlorophyll_mg_m3": 0.3292,
+  "sst_c": 30.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.78,
+    "dir_deg": 24.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 14.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-25",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.1384,
+  "lat": 2.2255,
+  "depth_m": 15.0,
+  "relative_rise_m": 9.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 33.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 78.1,
+  "safety_score": 15.0,
+  "habitat_score": 99.0,
+  "access_score": 58.0,
+  "chlorophyll_mg_m3": 0.5183,
+  "sst_c": 30.41,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.71,
+    "dir_deg": 60.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.31,
+    "dir_deg": 62.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-26",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.5255,
+  "depth_m": 17.0,
+  "relative_rise_m": 14.5,
+  "slope_m": 29.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 6.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 78.0,
+  "safety_score": 15.0,
+  "habitat_score": 94.0,
+  "access_score": 92.1,
+  "chlorophyll_mg_m3": 0.3513,
+  "sst_c": 30.22,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.8,
+    "dir_deg": 31.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 74.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-27",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0784,
+  "lat": 2.2855,
+  "depth_m": 26.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 24.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 77.9,
+  "safety_score": 15.0,
+  "habitat_score": 97.2,
+  "access_score": 68.9,
+  "chlorophyll_mg_m3": 0.5183,
+  "sst_c": 30.41,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.35,
+    "dir_deg": 64.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.08,
+    "dir_deg": 69.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-28",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 2.4655,
+  "depth_m": 29.0,
+  "relative_rise_m": 8.5,
+  "slope_m": 23.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 6.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 77.8,
+  "safety_score": 15.0,
+  "habitat_score": 93.7,
+  "access_score": 91.8,
+  "chlorophyll_mg_m3": 0.4105,
+  "sst_c": 30.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.91,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.88,
+    "dir_deg": 70.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-29",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7184,
+  "lat": 2.8255,
+  "depth_m": 13.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 31.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ016",
+   "name": "Pelabuhan Pulau Panjang",
+   "lon": 108.88786601731,
+   "lat": 2.72449557029,
+   "distance_km": 21.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 77.6,
+  "safety_score": 15.0,
+  "habitat_score": 96.2,
+  "access_score": 72.6,
+  "chlorophyll_mg_m3": 0.5661,
+  "sst_c": 30.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 65,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.73,
+    "dir_deg": 26.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 13.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.08-30",
+  "name": "Rekomendasi Perairan Kep. Subi - Serasan #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 2.5855,
+  "depth_m": 19.0,
+  "relative_rise_m": 14.5,
+  "slope_m": 28.0,
+  "bmkg_area": {
+   "code": "P.Q.08",
+   "name": "Perairan Kep. Subi - Serasan",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ004",
+   "name": "Pelabuhan Serasan",
+   "lon": 109.008020604,
+   "lat": 2.497683533,
+   "distance_km": 9.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 77.6,
+  "safety_score": 15.0,
+  "habitat_score": 94.0,
+  "access_score": 87.8,
+  "chlorophyll_mg_m3": 0.3513,
+  "sst_c": 30.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 2.246153846153846,
+   "max_wind_kn": 9,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.3,
+    "dir_deg": 81.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.87,
+    "dir_deg": 84.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AG.02-1",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5046,
+  "lat": 2.6202,
+  "depth_m": 33.0,
+  "relative_rise_m": 23.0,
+  "slope_m": 211.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 67.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 74.3,
+  "safety_score": 13.8,
+  "habitat_score": 100.0,
+  "access_score": 15.4,
+  "chlorophyll_mg_m3": 0.4702,
+  "sst_c": 28.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 314.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 75.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-2",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.4487,
+  "lat": 2.6202,
+  "depth_m": 55.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 671.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 65.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 74.1,
+  "safety_score": 13.8,
+  "habitat_score": 99.4,
+  "access_score": 17.8,
+  "chlorophyll_mg_m3": 0.443,
+  "sst_c": 28.24,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 314.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 84.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-3",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6444,
+  "lat": 2.2567,
+  "depth_m": 66.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 45.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 74.1,
+  "safety_score": 13.8,
+  "habitat_score": 95.8,
+  "access_score": 43.1,
+  "chlorophyll_mg_m3": 0.1851,
+  "sst_c": 29.24,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 165.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-4",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5046,
+  "lat": 2.5922,
+  "depth_m": 18.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 64.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 73.3,
+  "safety_score": 13.8,
+  "habitat_score": 98.0,
+  "access_score": 19.0,
+  "chlorophyll_mg_m3": 0.4702,
+  "sst_c": 28.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 273.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 279.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-5",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.4767,
+  "lat": 2.6202,
+  "depth_m": 62.0,
+  "relative_rise_m": -7.0,
+  "slope_m": 664.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 66.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 73.0,
+  "safety_score": 13.8,
+  "habitat_score": 98.0,
+  "access_score": 16.6,
+  "chlorophyll_mg_m3": 0.4788,
+  "sst_c": 28.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 314.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.56,
+    "dir_deg": 81.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-6",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5326,
+  "lat": 2.6202,
+  "depth_m": 56.0,
+  "relative_rise_m": -23.0,
+  "slope_m": 188.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 68.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 72.8,
+  "safety_score": 13.8,
+  "habitat_score": 98.0,
+  "access_score": 13.9,
+  "chlorophyll_mg_m3": 0.4702,
+  "sst_c": 28.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 314.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 84.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-7",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6165,
+  "lat": 2.5922,
+  "depth_m": 10.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 70.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 71.7,
+  "safety_score": 13.8,
+  "habitat_score": 96.7,
+  "access_score": 12.1,
+  "chlorophyll_mg_m3": 0.5307,
+  "sst_c": 29.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 341.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-8",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6165,
+  "lat": 2.6202,
+  "depth_m": 20.0,
+  "relative_rise_m": -10.0,
+  "slope_m": 384.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 73.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 71.3,
+  "safety_score": 13.8,
+  "habitat_score": 96.7,
+  "access_score": 8.8,
+  "chlorophyll_mg_m3": 0.5307,
+  "sst_c": 29.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.6,
+    "dir_deg": 304.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.42,
+    "dir_deg": 333.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-9",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.4487,
+  "lat": 2.7041,
+  "depth_m": 70.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG045",
+   "name": "Pelabuhan Dodola",
+   "lon": 128.19498,
+   "lat": 2.085043,
+   "distance_km": 74.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.9,
+  "safety_score": 13.8,
+  "habitat_score": 92.0,
+  "access_score": 7.0,
+  "chlorophyll_mg_m3": 0.2934,
+  "sst_c": 28.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.4,
+    "dir_deg": 13.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.49,
+    "dir_deg": 74.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-10",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.4487,
+  "lat": 2.732,
+  "depth_m": 61.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG045",
+   "name": "Pelabuhan Dodola",
+   "lon": 128.19498,
+   "lat": 2.085043,
+   "distance_km": 77.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.5,
+  "safety_score": 13.8,
+  "habitat_score": 92.0,
+  "access_score": 3.4,
+  "chlorophyll_mg_m3": 0.3132,
+  "sst_c": 28.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.4,
+    "dir_deg": 13.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.45,
+    "dir_deg": 80.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-11",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7003,
+  "lat": 2.3965,
+  "depth_m": 92.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 59.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 62.8,
+  "safety_score": 13.8,
+  "habitat_score": 82.1,
+  "access_score": 25.5,
+  "chlorophyll_mg_m3": 0.5736,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 33,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 168.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 259.0,
+    "depth_m": 90.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-12",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.3686,
+  "depth_m": 112.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 55.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 62.6,
+  "safety_score": 13.8,
+  "habitat_score": 81.1,
+  "access_score": 30.9,
+  "chlorophyll_mg_m3": 0.2166,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 15,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 324.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-13",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6444,
+  "lat": 2.5643,
+  "depth_m": 86.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 69.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.3,
+  "safety_score": 13.8,
+  "habitat_score": 81.7,
+  "access_score": 13.2,
+  "chlorophyll_mg_m3": 0.6192,
+  "sst_c": 29.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 308.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 11.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-14",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.5363,
+  "depth_m": 120.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 68.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 59.8,
+  "safety_score": 13.8,
+  "habitat_score": 79.4,
+  "access_score": 14.1,
+  "chlorophyll_mg_m3": 0.322,
+  "sst_c": 29.19,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 4,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.38,
+    "dir_deg": 313.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.37,
+    "dir_deg": 174.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-15",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7003,
+  "lat": 2.4804,
+  "depth_m": 143.0,
+  "relative_rise_m": 131.0,
+  "slope_m": 576.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 66.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.9,
+  "safety_score": 13.8,
+  "habitat_score": 76.3,
+  "access_score": 17.4,
+  "chlorophyll_mg_m3": 0.1974,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 338.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 173.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-16",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7003,
+  "lat": 2.3406,
+  "depth_m": 474.0,
+  "relative_rise_m": 185.0,
+  "slope_m": 548.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 55.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.1,
+  "safety_score": 13.8,
+  "habitat_score": 69.0,
+  "access_score": 30.2,
+  "chlorophyll_mg_m3": 0.2166,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-17",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.2288,
+  "depth_m": 356.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 46.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.8,
+  "safety_score": 13.8,
+  "habitat_score": 67.0,
+  "access_score": 41.5,
+  "chlorophyll_mg_m3": 0.2097,
+  "sst_c": 29.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 270.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-18",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.2567,
+  "depth_m": 288.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 48.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.6,
+  "safety_score": 13.8,
+  "habitat_score": 67.0,
+  "access_score": 39.8,
+  "chlorophyll_mg_m3": 0.2096,
+  "sst_c": 29.24,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 270.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-19",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.2847,
+  "depth_m": 312.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 49.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.4,
+  "safety_score": 13.8,
+  "habitat_score": 67.0,
+  "access_score": 37.8,
+  "chlorophyll_mg_m3": 0.2096,
+  "sst_c": 29.24,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 270.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-20",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6444,
+  "lat": 2.2288,
+  "depth_m": 168.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 44.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.2,
+  "safety_score": 13.8,
+  "habitat_score": 65.6,
+  "access_score": 44.9,
+  "chlorophyll_mg_m3": 0.1747,
+  "sst_c": 29.28,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 13,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 270.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-21",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7003,
+  "lat": 2.2847,
+  "depth_m": 852.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 52.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.1,
+  "safety_score": 13.8,
+  "habitat_score": 67.0,
+  "access_score": 34.4,
+  "chlorophyll_mg_m3": 0.2096,
+  "sst_c": 29.24,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.07,
+    "dir_deg": 201.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 12.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-22",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.3406,
+  "depth_m": 208.0,
+  "relative_rise_m": -218.0,
+  "slope_m": 233.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 53.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.0,
+  "safety_score": 13.8,
+  "habitat_score": 67.0,
+  "access_score": 33.4,
+  "chlorophyll_mg_m3": 0.2166,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 18,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-23",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.3126,
+  "depth_m": 245.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 51.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.6,
+  "safety_score": 13.8,
+  "habitat_score": 66.1,
+  "access_score": 35.6,
+  "chlorophyll_mg_m3": 0.1939,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 2.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-24",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7003,
+  "lat": 2.3686,
+  "depth_m": 280.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 57.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.4,
+  "safety_score": 13.8,
+  "habitat_score": 67.0,
+  "access_score": 27.9,
+  "chlorophyll_mg_m3": 0.2166,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-25",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7283,
+  "lat": 2.4804,
+  "depth_m": 385.0,
+  "relative_rise_m": 55.5,
+  "slope_m": 766.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 68.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.2,
+  "safety_score": 13.8,
+  "habitat_score": 68.6,
+  "access_score": 14.7,
+  "chlorophyll_mg_m3": 0.1974,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 338.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 173.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-26",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7283,
+  "lat": 2.4245,
+  "depth_m": 196.0,
+  "relative_rise_m": 81.0,
+  "slope_m": 267.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 64.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.1,
+  "safety_score": 13.8,
+  "habitat_score": 67.7,
+  "access_score": 20.0,
+  "chlorophyll_mg_m3": 0.191,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 28,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.04,
+    "dir_deg": 198.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 182.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-27",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7283,
+  "lat": 2.4524,
+  "depth_m": 189.0,
+  "relative_rise_m": 196.0,
+  "slope_m": 669.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 66.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.9,
+  "safety_score": 13.8,
+  "habitat_score": 67.7,
+  "access_score": 17.4,
+  "chlorophyll_mg_m3": 0.191,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.04,
+    "dir_deg": 198.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 182.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-28",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6444,
+  "lat": 2.6202,
+  "depth_m": 374.0,
+  "relative_rise_m": 320.0,
+  "slope_m": 611.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 74.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.7,
+  "safety_score": 13.8,
+  "habitat_score": 69.0,
+  "access_score": 6.8,
+  "chlorophyll_mg_m3": 0.4243,
+  "sst_c": 29.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.6,
+    "dir_deg": 304.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 343.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-29",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.7283,
+  "lat": 2.3686,
+  "depth_m": 431.0,
+  "relative_rise_m": 204.0,
+  "slope_m": 531.0,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 60.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.6,
+  "safety_score": 13.8,
+  "habitat_score": 66.2,
+  "access_score": 24.7,
+  "chlorophyll_mg_m3": 0.1815,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 183.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.02-30",
+  "name": "Rekomendasi Perairan Timur Laut Morotai #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6724,
+  "lat": 2.5643,
+  "depth_m": 177.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AG.02",
+   "name": "Perairan Timur Laut Morotai",
+   "slug": null
+  },
+  "port": {
+   "code": "AG005",
+   "name": "Pelabuhan Daruba",
+   "lon": 128.290725034,
+   "lat": 2.049824956,
+   "distance_km": 71.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.2,
+  "safety_score": 13.8,
+  "habitat_score": 67.6,
+  "access_score": 11.0,
+  "chlorophyll_mg_m3": 0.3342,
+  "sst_c": 29.2,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 4,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.3,
+   "mean_wave_m": 2.0538461538461537,
+   "max_wind_kn": 11,
+   "max_gust_kn": 21,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 308.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 11.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

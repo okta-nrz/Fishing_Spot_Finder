@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.Q.07-1",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.3584,
+  "lat": 3.6655,
+  "depth_m": 17.0,
+  "relative_rise_m": 14.0,
+  "slope_m": 56.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ014",
+   "name": "Pelabuhan Binjai",
+   "lon": 108.23274244578,
+   "lat": 3.80529362152,
+   "distance_km": 20.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 79.6,
+  "safety_score": 11.2,
+  "habitat_score": 100.0,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.2441,
+  "sst_c": 29.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 36.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 82.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-2",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.2984,
+  "lat": 4.2055,
+  "depth_m": 52.0,
+  "relative_rise_m": -7.0,
+  "slope_m": 55.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ013",
+   "name": "Pelabuhan Teluk Buton",
+   "lon": 108.21258829289,
+   "lat": 4.23242112267,
+   "distance_km": 10.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 75.4,
+  "safety_score": 11.2,
+  "habitat_score": 92.0,
+  "access_score": 87.5,
+  "chlorophyll_mg_m3": 0.3524,
+  "sst_c": 29.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 171.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 176.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-3",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.2984,
+  "lat": 4.1455,
+  "depth_m": 27.0,
+  "relative_rise_m": -10.5,
+  "slope_m": 49.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ013",
+   "name": "Pelabuhan Teluk Buton",
+   "lon": 108.21258829289,
+   "lat": 4.23242112267,
+   "distance_km": 13.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 74.9,
+  "safety_score": 11.2,
+  "habitat_score": 92.0,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 0.309,
+  "sst_c": 29.7,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 174.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 137.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-4",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.3584,
+  "lat": 3.6055,
+  "depth_m": 50.0,
+  "relative_rise_m": 10.0,
+  "slope_m": 64.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ002",
+   "name": "Pelabuhan Selat Lampa",
+   "lon": 108.132060209,
+   "lat": 3.662119207,
+   "distance_km": 25.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 74.8,
+  "safety_score": 11.2,
+  "habitat_score": 94.0,
+  "access_score": 67.6,
+  "chlorophyll_mg_m3": 0.2441,
+  "sst_c": 29.84,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.81,
+    "dir_deg": 73.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 90.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-5",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.3584,
+  "lat": 4.0855,
+  "depth_m": 31.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 64.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 21.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 73.9,
+  "safety_score": 11.2,
+  "habitat_score": 92.0,
+  "access_score": 72.9,
+  "chlorophyll_mg_m3": 0.3922,
+  "sst_c": 29.76,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.24,
+    "dir_deg": 156.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 158.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-6",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4184,
+  "lat": 3.6055,
+  "depth_m": 73.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 56.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ014",
+   "name": "Pelabuhan Binjai",
+   "lon": 108.23274244578,
+   "lat": 3.80529362152,
+   "distance_km": 30.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 73.1,
+  "safety_score": 11.2,
+  "habitat_score": 92.4,
+  "access_score": 62.1,
+  "chlorophyll_mg_m3": 0.2158,
+  "sst_c": 29.86,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.7,
+    "dir_deg": 59.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 32.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-7",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4184,
+  "lat": 4.0255,
+  "depth_m": 27.0,
+  "relative_rise_m": -7.5,
+  "slope_m": 283.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 15.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 72.5,
+  "safety_score": 11.2,
+  "habitat_score": 88.8,
+  "access_score": 81.2,
+  "chlorophyll_mg_m3": 0.1455,
+  "sst_c": 29.78,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 155.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 147.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-8",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4784,
+  "lat": 3.9055,
+  "depth_m": 33.0,
+  "relative_rise_m": -6.5,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 9.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 71.1,
+  "safety_score": 11.2,
+  "habitat_score": 85.8,
+  "access_score": 87.9,
+  "chlorophyll_mg_m3": 0.1616,
+  "sst_c": 29.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.05,
+    "dir_deg": 124.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 177.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-9",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 3.2455,
+  "depth_m": 66.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 25.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 70.2,
+  "safety_score": 11.2,
+  "habitat_score": 87.4,
+  "access_score": 67.8,
+  "chlorophyll_mg_m3": 0.1668,
+  "sst_c": 30.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 47,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.37,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.74,
+    "dir_deg": 103.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-10",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4184,
+  "lat": 3.8455,
+  "depth_m": 4.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 32.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 6.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.9,
+  "safety_score": 11.2,
+  "habitat_score": 82.0,
+  "access_score": 92.4,
+  "chlorophyll_mg_m3": 0.1616,
+  "sst_c": 29.78,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.04,
+    "dir_deg": 227.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 250.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-11",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8384,
+  "lat": 3.3055,
+  "depth_m": 76.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 31.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.6,
+  "safety_score": 11.2,
+  "habitat_score": 86.2,
+  "access_score": 60.1,
+  "chlorophyll_mg_m3": 0.1615,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.66,
+    "dir_deg": 66.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.58,
+    "dir_deg": 81.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-12",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7784,
+  "lat": 3.3055,
+  "depth_m": 76.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 33.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 68.5,
+  "safety_score": 11.2,
+  "habitat_score": 86.4,
+  "access_score": 57.8,
+  "chlorophyll_mg_m3": 0.1615,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 47,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.66,
+    "dir_deg": 66.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.58,
+    "dir_deg": 81.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-13",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.5384,
+  "lat": 3.9055,
+  "depth_m": 66.0,
+  "relative_rise_m": -15.5,
+  "slope_m": 54.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 16.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.7,
+  "safety_score": 11.2,
+  "habitat_score": 82.1,
+  "access_score": 79.6,
+  "chlorophyll_mg_m3": 0.1421,
+  "sst_c": 29.86,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 4.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 185.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-14",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.3584,
+  "lat": 4.0255,
+  "depth_m": 5.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 261.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 15.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.5,
+  "safety_score": 11.2,
+  "habitat_score": 81.7,
+  "access_score": 81.1,
+  "chlorophyll_mg_m3": 0.3922,
+  "sst_c": 29.76,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 155.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 148.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-15",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.5984,
+  "lat": 4.0855,
+  "depth_m": 75.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 31.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.1,
+  "safety_score": 11.2,
+  "habitat_score": 83.9,
+  "access_score": 60.9,
+  "chlorophyll_mg_m3": 0.1511,
+  "sst_c": 29.82,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.26,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 172.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-16",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 109.0184,
+  "lat": 3.2455,
+  "depth_m": 62.0,
+  "relative_rise_m": 4.5,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 28.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.1,
+  "safety_score": 11.2,
+  "habitat_score": 83.5,
+  "access_score": 64.4,
+  "chlorophyll_mg_m3": 0.1445,
+  "sst_c": 30.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.18,
+    "dir_deg": 98.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.68,
+    "dir_deg": 110.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-17",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4184,
+  "lat": 4.0855,
+  "depth_m": 40.0,
+  "relative_rise_m": -5.5,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 21.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.6,
+  "safety_score": 11.2,
+  "habitat_score": 81.5,
+  "access_score": 73.1,
+  "chlorophyll_mg_m3": 0.139,
+  "sst_c": 29.77,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 152.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 97.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-18",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8384,
+  "lat": 3.2455,
+  "depth_m": 75.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 25.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.5,
+  "safety_score": 11.2,
+  "habitat_score": 82.0,
+  "access_score": 68.2,
+  "chlorophyll_mg_m3": 0.1414,
+  "sst_c": 29.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.74,
+    "dir_deg": 65.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 88.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-19",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8984,
+  "lat": 3.2455,
+  "depth_m": 66.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 24.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.5,
+  "safety_score": 11.2,
+  "habitat_score": 81.9,
+  "access_score": 69.0,
+  "chlorophyll_mg_m3": 0.1369,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.58,
+    "dir_deg": 76.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.0,
+    "dir_deg": 87.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-20",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7784,
+  "lat": 3.2455,
+  "depth_m": 79.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 27.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.4,
+  "safety_score": 11.2,
+  "habitat_score": 82.3,
+  "access_score": 65.4,
+  "chlorophyll_mg_m3": 0.1429,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.74,
+    "dir_deg": 65.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 88.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-21",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.3584,
+  "lat": 4.1455,
+  "depth_m": 58.0,
+  "relative_rise_m": -12.0,
+  "slope_m": 61.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ013",
+   "name": "Pelabuhan Teluk Buton",
+   "lon": 108.21258829289,
+   "lat": 4.23242112267,
+   "distance_km": 18.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.4,
+  "safety_score": 11.2,
+  "habitat_score": 80.7,
+  "access_score": 76.5,
+  "chlorophyll_mg_m3": 0.1352,
+  "sst_c": 29.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 174.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 171.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-22",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4784,
+  "lat": 4.0255,
+  "depth_m": 48.0,
+  "relative_rise_m": -7.5,
+  "slope_m": 43.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 17.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 66.0,
+  "safety_score": 11.2,
+  "habitat_score": 80.0,
+  "access_score": 78.1,
+  "chlorophyll_mg_m3": 0.1073,
+  "sst_c": 29.82,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 80,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 59,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.07,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 173.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-23",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.5984,
+  "lat": 3.9055,
+  "depth_m": 53.0,
+  "relative_rise_m": 12.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 23.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.3,
+  "safety_score": 11.2,
+  "habitat_score": 79.9,
+  "access_score": 71.2,
+  "chlorophyll_mg_m3": 0.1226,
+  "sst_c": 29.87,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 82,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 4.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 185.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-24",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.9584,
+  "lat": 3.3055,
+  "depth_m": 71.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 32.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.2,
+  "safety_score": 11.2,
+  "habitat_score": 81.5,
+  "access_score": 59.6,
+  "chlorophyll_mg_m3": 0.1384,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.42,
+    "dir_deg": 81.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 106.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-25",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4784,
+  "lat": 4.1455,
+  "depth_m": 38.0,
+  "relative_rise_m": 28.0,
+  "slope_m": 40.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 29.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.2,
+  "safety_score": 11.2,
+  "habitat_score": 80.9,
+  "access_score": 63.0,
+  "chlorophyll_mg_m3": 0.1272,
+  "sst_c": 29.77,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 139.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 132.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-26",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.7784,
+  "lat": 3.3655,
+  "depth_m": 80.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 40.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.1,
+  "safety_score": 11.2,
+  "habitat_score": 82.7,
+  "access_score": 49.9,
+  "chlorophyll_mg_m3": 0.145,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.56,
+    "dir_deg": 65.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 77.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-27",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8984,
+  "lat": 3.3655,
+  "depth_m": 77.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 38.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.1,
+  "safety_score": 11.2,
+  "habitat_score": 82.3,
+  "access_score": 52.4,
+  "chlorophyll_mg_m3": 0.1407,
+  "sst_c": 29.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.46,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 89.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-28",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.3584,
+  "lat": 4.2055,
+  "depth_m": 62.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ013",
+   "name": "Pelabuhan Teluk Buton",
+   "lon": 108.21258829289,
+   "lat": 4.23242112267,
+   "distance_km": 16.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.1,
+  "safety_score": 11.2,
+  "habitat_score": 78.5,
+  "access_score": 79.5,
+  "chlorophyll_mg_m3": 0.1251,
+  "sst_c": 29.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 44,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 171.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 176.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-29",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.8384,
+  "lat": 3.3655,
+  "depth_m": 79.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ003",
+   "name": "Pelabuhan Subi",
+   "lon": 108.890833189,
+   "lat": 3.023044723,
+   "distance_km": 38.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.0,
+  "safety_score": 11.2,
+  "habitat_score": 82.3,
+  "access_score": 51.9,
+  "chlorophyll_mg_m3": 0.1421,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.56,
+    "dir_deg": 65.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 77.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.Q.07-30",
+  "name": "Rekomendasi Perairan Timur Kep. Natuna #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-q",
+  "region_name": "Kep. Riau – Natuna & Anambas",
+  "lon": 108.4184,
+  "lat": 3.9055,
+  "depth_m": 4.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 260.0,
+  "bmkg_area": {
+   "code": "P.Q.07",
+   "name": "Perairan Timur Kep. Natuna",
+   "slug": null
+  },
+  "port": {
+   "code": "XQ001",
+   "name": "Pelabuhan Penagi",
+   "lon": 108.391787711,
+   "lat": 3.893569,
+   "distance_km": 3.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 65.0,
+  "safety_score": 11.2,
+  "habitat_score": 75.9,
+  "access_score": 96.0,
+  "chlorophyll_mg_m3": 0.1616,
+  "sst_c": 29.79,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.7,
+   "mean_wave_m": 2.2897435897435896,
+   "max_wind_kn": 11,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 159.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 157.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

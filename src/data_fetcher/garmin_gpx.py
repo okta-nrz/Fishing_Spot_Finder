@@ -53,5 +53,6 @@ def fetch() -> dict:
         "files": [f.name for f in files],
         "source": "Garmin GPX import (user-provided)",
         "retrieved_at": iso_utc(),
-        "missing_fields": [] if items else ["garmin_gpx"],
+        # Impor GPX bersifat opsional: tanpa file bukan berarti data hilang.
+        "missing_fields": [],
     }

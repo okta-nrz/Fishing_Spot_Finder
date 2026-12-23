@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.U.17-1",
+  "name": "Rekomendasi Selat Pukuafu #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4346,
+  "lat": -10.3728,
+  "depth_m": 29.0,
+  "relative_rise_m": 33.0,
+  "slope_m": 116.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.0
+  },
+  "status": "WASPADA",
+  "score": 73.1,
+  "safety_score": 20.5,
+  "habitat_score": 87.8,
+  "access_score": 75.0,
+  "chlorophyll_mg_m3": 0.6587,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.64,
+    "dir_deg": 148.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-2",
+  "name": "Rekomendasi Selat Pukuafu #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.421,
+  "lat": -10.3728,
+  "depth_m": 72.0,
+  "relative_rise_m": 29.0,
+  "slope_m": 109.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.6
+  },
+  "status": "WASPADA",
+  "score": 73.0,
+  "safety_score": 20.5,
+  "habitat_score": 87.8,
+  "access_score": 74.2,
+  "chlorophyll_mg_m3": 0.6587,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-3",
+  "name": "Rekomendasi Selat Pukuafu #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4754,
+  "lat": -10.3728,
+  "depth_m": 27.0,
+  "relative_rise_m": 30.0,
+  "slope_m": 90.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 18.7
+  },
+  "status": "WASPADA",
+  "score": 72.3,
+  "safety_score": 20.5,
+  "habitat_score": 86.5,
+  "access_score": 76.6,
+  "chlorophyll_mg_m3": 0.6982,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.64,
+    "dir_deg": 148.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-4",
+  "name": "Rekomendasi Selat Pukuafu #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.489,
+  "lat": -10.3728,
+  "depth_m": 77.0,
+  "relative_rise_m": 32.0,
+  "slope_m": 62.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 18.6
+  },
+  "status": "WASPADA",
+  "score": 72.3,
+  "safety_score": 20.5,
+  "habitat_score": 86.5,
+  "access_score": 76.8,
+  "chlorophyll_mg_m3": 0.6982,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 47,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 125.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-5",
+  "name": "Rekomendasi Selat Pukuafu #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.421,
+  "lat": -10.3455,
+  "depth_m": 10.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 29.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 18.0
+  },
+  "status": "WASPADA",
+  "score": 72.3,
+  "safety_score": 20.5,
+  "habitat_score": 86.4,
+  "access_score": 77.5,
+  "chlorophyll_mg_m3": 0.6587,
+  "sst_c": 30.78,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.92,
+    "dir_deg": 135.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-6",
+  "name": "Rekomendasi Selat Pukuafu #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4346,
+  "lat": -10.3455,
+  "depth_m": 13.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 25.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 17.2
+  },
+  "status": "WASPADA",
+  "score": 72.0,
+  "safety_score": 20.5,
+  "habitat_score": 85.8,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.6587,
+  "sst_c": 30.78,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.88,
+    "dir_deg": 136.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-7",
+  "name": "Rekomendasi Selat Pukuafu #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.421,
+  "lat": -10.3591,
+  "depth_m": 24.0,
+  "relative_rise_m": -13.0,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 19.3
+  },
+  "status": "WASPADA",
+  "score": 71.8,
+  "safety_score": 20.5,
+  "habitat_score": 85.8,
+  "access_score": 75.9,
+  "chlorophyll_mg_m3": 0.6587,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.71,
+    "dir_deg": 140.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-8",
+  "name": "Rekomendasi Selat Pukuafu #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4346,
+  "lat": -10.3591,
+  "depth_m": 11.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 18.6
+  },
+  "status": "WASPADA",
+  "score": 71.8,
+  "safety_score": 20.5,
+  "habitat_score": 85.8,
+  "access_score": 76.8,
+  "chlorophyll_mg_m3": 0.6587,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.92,
+    "dir_deg": 135.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-9",
+  "name": "Rekomendasi Selat Pukuafu #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.489,
+  "lat": -10.3591,
+  "depth_m": 32.0,
+  "relative_rise_m": -39.0,
+  "slope_m": 73.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 17.0
+  },
+  "status": "WASPADA",
+  "score": 71.1,
+  "safety_score": 20.5,
+  "habitat_score": 84.5,
+  "access_score": 78.8,
+  "chlorophyll_mg_m3": 0.6982,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 125.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 116.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-10",
+  "name": "Rekomendasi Selat Pukuafu #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5571,
+  "lat": -10.3864,
+  "depth_m": 53.0,
+  "relative_rise_m": 18.0,
+  "slope_m": 56.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.8
+  },
+  "status": "WASPADA",
+  "score": 69.9,
+  "safety_score": 20.5,
+  "habitat_score": 83.4,
+  "access_score": 74.0,
+  "chlorophyll_mg_m3": 0.754,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.46,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.64,
+    "dir_deg": 108.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-11",
+  "name": "Rekomendasi Selat Pukuafu #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5707,
+  "lat": -10.3864,
+  "depth_m": 36.0,
+  "relative_rise_m": 20.0,
+  "slope_m": 83.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 21.2
+  },
+  "status": "WASPADA",
+  "score": 69.8,
+  "safety_score": 20.5,
+  "habitat_score": 83.4,
+  "access_score": 73.5,
+  "chlorophyll_mg_m3": 0.754,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.98,
+    "dir_deg": 101.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.69,
+    "dir_deg": 93.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-12",
+  "name": "Rekomendasi Selat Pukuafu #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3801,
+  "lat": -10.3455,
+  "depth_m": 27.0,
+  "relative_rise_m": 4.5,
+  "slope_m": 116.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.6
+  },
+  "status": "WASPADA",
+  "score": 69.8,
+  "safety_score": 20.5,
+  "habitat_score": 83.3,
+  "access_score": 74.2,
+  "chlorophyll_mg_m3": 0.7698,
+  "sst_c": 30.74,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.59,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.02,
+    "dir_deg": 99.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-13",
+  "name": "Rekomendasi Selat Pukuafu #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5435,
+  "lat": -10.3864,
+  "depth_m": 70.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 39.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.4
+  },
+  "status": "WASPADA",
+  "score": 69.5,
+  "safety_score": 20.5,
+  "habitat_score": 82.8,
+  "access_score": 74.5,
+  "chlorophyll_mg_m3": 0.754,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.46,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 102.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-14",
+  "name": "Rekomendasi Selat Pukuafu #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4074,
+  "lat": -10.3591,
+  "depth_m": 35.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.0
+  },
+  "status": "WASPADA",
+  "score": 69.3,
+  "safety_score": 20.5,
+  "habitat_score": 82.4,
+  "access_score": 75.0,
+  "chlorophyll_mg_m3": 0.7698,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 156.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-15",
+  "name": "Rekomendasi Selat Pukuafu #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4346,
+  "lat": -10.3864,
+  "depth_m": 62.0,
+  "relative_rise_m": 26.0,
+  "slope_m": 155.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 21.4
+  },
+  "status": "WASPADA",
+  "score": 69.2,
+  "safety_score": 20.5,
+  "habitat_score": 82.6,
+  "access_score": 73.2,
+  "chlorophyll_mg_m3": 0.8346,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 46,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.08,
+    "dir_deg": 114.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.71,
+    "dir_deg": 134.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-16",
+  "name": "Rekomendasi Selat Pukuafu #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3937,
+  "lat": -10.3591,
+  "depth_m": 55.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 69.2,
+  "safety_score": 20.5,
+  "habitat_score": 82.4,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.7698,
+  "sst_c": 30.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.59,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.71,
+    "dir_deg": 111.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-17",
+  "name": "Rekomendasi Selat Pukuafu #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3665,
+  "lat": -10.3455,
+  "depth_m": 57.0,
+  "relative_rise_m": -8.0,
+  "slope_m": 129.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 21.6
+  },
+  "status": "WASPADA",
+  "score": 68.6,
+  "safety_score": 20.5,
+  "habitat_score": 81.7,
+  "access_score": 73.0,
+  "chlorophyll_mg_m3": 0.793,
+  "sst_c": 30.74,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.59,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.71,
+    "dir_deg": 111.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-18",
+  "name": "Rekomendasi Selat Pukuafu #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4482,
+  "lat": -10.468,
+  "depth_m": 51.0,
+  "relative_rise_m": -15.5,
+  "slope_m": 84.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 29.7
+  },
+  "status": "WASPADA",
+  "score": 68.5,
+  "safety_score": 20.5,
+  "habitat_score": 83.0,
+  "access_score": 62.9,
+  "chlorophyll_mg_m3": 0.7299,
+  "sst_c": 31.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 125.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 99.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-19",
+  "name": "Rekomendasi Selat Pukuafu #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3529,
+  "lat": -10.3455,
+  "depth_m": 71.0,
+  "relative_rise_m": -8.5,
+  "slope_m": 134.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 22.7
+  },
+  "status": "WASPADA",
+  "score": 68.5,
+  "safety_score": 20.5,
+  "habitat_score": 81.7,
+  "access_score": 71.6,
+  "chlorophyll_mg_m3": 0.793,
+  "sst_c": 30.74,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.59,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.37,
+    "dir_deg": 117.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-20",
+  "name": "Rekomendasi Selat Pukuafu #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4346,
+  "lat": -10.468,
+  "depth_m": 23.0,
+  "relative_rise_m": -15.0,
+  "slope_m": 73.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 30.1
+  },
+  "status": "WASPADA",
+  "score": 68.4,
+  "safety_score": 20.5,
+  "habitat_score": 83.0,
+  "access_score": 62.4,
+  "chlorophyll_mg_m3": 0.7299,
+  "sst_c": 31.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 125.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 167.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-21",
+  "name": "Rekomendasi Selat Pukuafu #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3393,
+  "lat": -10.3319,
+  "depth_m": 17.0,
+  "relative_rise_m": -11.0,
+  "slope_m": 54.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU008",
+   "name": "Pelabuhan Hansisi",
+   "lon": 123.48244852,
+   "lat": -10.182825224,
+   "distance_km": 22.8
+  },
+  "status": "WASPADA",
+  "score": 68.4,
+  "safety_score": 20.5,
+  "habitat_score": 81.7,
+  "access_score": 71.5,
+  "chlorophyll_mg_m3": 0.793,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.59,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.27,
+    "dir_deg": 102.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-22",
+  "name": "Rekomendasi Selat Pukuafu #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.3393,
+  "lat": -10.3455,
+  "depth_m": 68.0,
+  "relative_rise_m": -13.5,
+  "slope_m": 148.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 23.8
+  },
+  "status": "WASPADA",
+  "score": 68.3,
+  "safety_score": 20.5,
+  "habitat_score": 81.7,
+  "access_score": 70.2,
+  "chlorophyll_mg_m3": 0.793,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.59,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 118.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-23",
+  "name": "Rekomendasi Selat Pukuafu #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4754,
+  "lat": -10.3864,
+  "depth_m": 57.0,
+  "relative_rise_m": 39.5,
+  "slope_m": 109.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.2
+  },
+  "status": "WASPADA",
+  "score": 68.1,
+  "safety_score": 20.5,
+  "habitat_score": 80.7,
+  "access_score": 74.8,
+  "chlorophyll_mg_m3": 0.909,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.08,
+    "dir_deg": 114.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.88,
+    "dir_deg": 120.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-24",
+  "name": "Rekomendasi Selat Pukuafu #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4618,
+  "lat": -10.3864,
+  "depth_m": 31.0,
+  "relative_rise_m": 11.0,
+  "slope_m": 105.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.5
+  },
+  "status": "WASPADA",
+  "score": 68.0,
+  "safety_score": 20.5,
+  "habitat_score": 80.7,
+  "access_score": 74.4,
+  "chlorophyll_mg_m3": 0.909,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 57,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 2.08,
+    "dir_deg": 114.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.5,
+    "dir_deg": 114.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-25",
+  "name": "Rekomendasi Selat Pukuafu #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.421,
+  "lat": -10.4408,
+  "depth_m": 43.0,
+  "relative_rise_m": 13.5,
+  "slope_m": 113.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 27.6
+  },
+  "status": "WASPADA",
+  "score": 67.5,
+  "safety_score": 20.5,
+  "habitat_score": 81.2,
+  "access_score": 65.5,
+  "chlorophyll_mg_m3": 0.8861,
+  "sst_c": 30.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 112.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 103.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-26",
+  "name": "Rekomendasi Selat Pukuafu #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5298,
+  "lat": -10.3864,
+  "depth_m": 79.0,
+  "relative_rise_m": 36.0,
+  "slope_m": 75.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 20.2
+  },
+  "status": "WASPADA",
+  "score": 67.5,
+  "safety_score": 20.5,
+  "habitat_score": 79.9,
+  "access_score": 74.8,
+  "chlorophyll_mg_m3": 0.9219,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 82,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 32,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.46,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 102.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-27",
+  "name": "Rekomendasi Selat Pukuafu #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5843,
+  "lat": -10.3864,
+  "depth_m": 58.0,
+  "relative_rise_m": -8.5,
+  "slope_m": 105.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 21.8
+  },
+  "status": "WASPADA",
+  "score": 66.7,
+  "safety_score": 20.5,
+  "habitat_score": 79.0,
+  "access_score": 72.8,
+  "chlorophyll_mg_m3": 0.8395,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.98,
+    "dir_deg": 101.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 93.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-28",
+  "name": "Rekomendasi Selat Pukuafu #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.4346,
+  "lat": -10.4544,
+  "depth_m": 42.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 115.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 28.6
+  },
+  "status": "WASPADA",
+  "score": 66.3,
+  "safety_score": 20.5,
+  "habitat_score": 79.7,
+  "access_score": 64.2,
+  "chlorophyll_mg_m3": 0.8861,
+  "sst_c": 31.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 83,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 112.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 103.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-29",
+  "name": "Rekomendasi Selat Pukuafu #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5162,
+  "lat": -10.3455,
+  "depth_m": 30.0,
+  "relative_rise_m": -10.0,
+  "slope_m": 45.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 15.5
+  },
+  "status": "WASPADA",
+  "score": 66.1,
+  "safety_score": 20.5,
+  "habitat_score": 77.0,
+  "access_score": 80.6,
+  "chlorophyll_mg_m3": 0.9771,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 82,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 57,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 125.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 116.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.17-30",
+  "name": "Rekomendasi Selat Pukuafu #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 123.5298,
+  "lat": -10.3455,
+  "depth_m": 34.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 44.0,
+  "bmkg_area": {
+   "code": "P.U.17",
+   "name": "Selat Pukuafu",
+   "slug": null
+  },
+  "port": {
+   "code": "XU009",
+   "name": "Pelabuhan Bolok",
+   "lon": 123.50474678717,
+   "lat": -10.20667341266,
+   "distance_km": 15.7
+  },
+  "status": "WASPADA",
+  "score": 66.0,
+  "safety_score": 20.5,
+  "habitat_score": 77.0,
+  "access_score": 80.4,
+  "chlorophyll_mg_m3": 0.9771,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 82,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 57,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.1666666666666667,
+   "max_wind_kn": 15,
+   "max_gust_kn": 30,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.2,
+    "dir_deg": 125.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 116.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

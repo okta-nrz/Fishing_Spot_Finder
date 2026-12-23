@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.O.06-1",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5368,
+  "lat": -6.6874,
+  "depth_m": 47.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 26.7
+  },
+  "status": "WASPADA",
+  "score": 77.5,
+  "safety_score": 34.2,
+  "habitat_score": 91.4,
+  "access_score": 66.6,
+  "chlorophyll_mg_m3": 0.4297,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-2",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5091,
+  "lat": -6.6874,
+  "depth_m": 53.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 24.6
+  },
+  "status": "WASPADA",
+  "score": 77.5,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 69.2,
+  "chlorophyll_mg_m3": 0.4297,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.1,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 97.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-3",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5229,
+  "lat": -6.6874,
+  "depth_m": 51.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 25.6
+  },
+  "status": "WASPADA",
+  "score": 77.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 68.0,
+  "chlorophyll_mg_m3": 0.4297,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-4",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5091,
+  "lat": -6.6735,
+  "depth_m": 54.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 25.9
+  },
+  "status": "WASPADA",
+  "score": 77.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 67.6,
+  "chlorophyll_mg_m3": 0.4297,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.1,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 97.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-5",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5229,
+  "lat": -6.6735,
+  "depth_m": 52.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 26.8
+  },
+  "status": "WASPADA",
+  "score": 77.2,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 66.5,
+  "chlorophyll_mg_m3": 0.4297,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-6",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5507,
+  "lat": -6.6458,
+  "depth_m": 49.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 31.1
+  },
+  "status": "WASPADA",
+  "score": 77.1,
+  "safety_score": 34.2,
+  "habitat_score": 91.7,
+  "access_score": 61.1,
+  "chlorophyll_mg_m3": 0.4015,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.28,
+    "dir_deg": 88.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-7",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5507,
+  "lat": -6.6874,
+  "depth_m": 43.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 27.8
+  },
+  "status": "WASPADA",
+  "score": 77.1,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 65.2,
+  "chlorophyll_mg_m3": 0.4131,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 99.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-8",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5368,
+  "lat": -6.6735,
+  "depth_m": 49.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 27.8
+  },
+  "status": "WASPADA",
+  "score": 77.1,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 65.2,
+  "chlorophyll_mg_m3": 0.4297,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-9",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5091,
+  "lat": -6.6597,
+  "depth_m": 55.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 27.1
+  },
+  "status": "WASPADA",
+  "score": 77.1,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 66.1,
+  "chlorophyll_mg_m3": 0.3963,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.12,
+    "dir_deg": 88.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 89.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-10",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5645,
+  "lat": -6.6458,
+  "depth_m": 48.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 32.1
+  },
+  "status": "WASPADA",
+  "score": 77.0,
+  "safety_score": 34.2,
+  "habitat_score": 91.7,
+  "access_score": 59.9,
+  "chlorophyll_mg_m3": 0.4015,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.28,
+    "dir_deg": 88.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-11",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5368,
+  "lat": -6.6597,
+  "depth_m": 51.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 29.0
+  },
+  "status": "WASPADA",
+  "score": 77.0,
+  "safety_score": 34.2,
+  "habitat_score": 91.2,
+  "access_score": 63.7,
+  "chlorophyll_mg_m3": 0.3963,
+  "sst_c": 31.15,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-12",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5368,
+  "lat": -6.6458,
+  "depth_m": 52.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 30.2
+  },
+  "status": "WASPADA",
+  "score": 76.9,
+  "safety_score": 34.2,
+  "habitat_score": 91.2,
+  "access_score": 62.3,
+  "chlorophyll_mg_m3": 0.3963,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-13",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5645,
+  "lat": -6.6874,
+  "depth_m": 41.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 28.9
+  },
+  "status": "WASPADA",
+  "score": 76.9,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 63.9,
+  "chlorophyll_mg_m3": 0.4131,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 99.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-14",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5507,
+  "lat": -6.6735,
+  "depth_m": 44.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 28.8
+  },
+  "status": "WASPADA",
+  "score": 76.9,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 64.0,
+  "chlorophyll_mg_m3": 0.4131,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 99.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-15",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5784,
+  "lat": -6.6874,
+  "depth_m": 43.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 30.0
+  },
+  "status": "WASPADA",
+  "score": 76.8,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 62.5,
+  "chlorophyll_mg_m3": 0.4131,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 99.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-16",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5645,
+  "lat": -6.6735,
+  "depth_m": 43.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 29.9
+  },
+  "status": "WASPADA",
+  "score": 76.8,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 62.6,
+  "chlorophyll_mg_m3": 0.4131,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 99.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-17",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.6061,
+  "lat": -6.7012,
+  "depth_m": 53.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 31.6
+  },
+  "status": "WASPADA",
+  "score": 76.7,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 60.5,
+  "chlorophyll_mg_m3": 0.3814,
+  "sst_c": 31.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.35,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 113.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-18",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5507,
+  "lat": -6.6319,
+  "depth_m": 52.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 32.3
+  },
+  "status": "WASPADA",
+  "score": 76.6,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 59.6,
+  "chlorophyll_mg_m3": 0.4015,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-19",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5922,
+  "lat": -6.6874,
+  "depth_m": 48.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 31.2
+  },
+  "status": "WASPADA",
+  "score": 76.6,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 61.0,
+  "chlorophyll_mg_m3": 0.3814,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-20",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5784,
+  "lat": -6.6735,
+  "depth_m": 46.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 31.1
+  },
+  "status": "WASPADA",
+  "score": 76.6,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 61.1,
+  "chlorophyll_mg_m3": 0.4131,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-21",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5784,
+  "lat": -6.6458,
+  "depth_m": 51.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 33.2
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 58.5,
+  "chlorophyll_mg_m3": 0.4015,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-22",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.6061,
+  "lat": -6.6874,
+  "depth_m": 53.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 32.5
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 59.4,
+  "chlorophyll_mg_m3": 0.3814,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.27,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 98.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-23",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5922,
+  "lat": -6.6735,
+  "depth_m": 50.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 32.2
+  },
+  "status": "WASPADA",
+  "score": 76.5,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 59.7,
+  "chlorophyll_mg_m3": 0.3814,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 83.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 103.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-24",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5645,
+  "lat": -6.6319,
+  "depth_m": 51.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 33.3
+  },
+  "status": "WASPADA",
+  "score": 76.4,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 58.4,
+  "chlorophyll_mg_m3": 0.4015,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-25",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.6061,
+  "lat": -6.6735,
+  "depth_m": 53.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 33.4
+  },
+  "status": "WASPADA",
+  "score": 76.4,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 58.2,
+  "chlorophyll_mg_m3": 0.3814,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.27,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 98.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-26",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.6061,
+  "lat": -6.6458,
+  "depth_m": 52.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 35.4
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.3,
+  "access_score": 55.8,
+  "chlorophyll_mg_m3": 0.4265,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.22,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 85.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-27",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.6477,
+  "lat": -6.7151,
+  "depth_m": 54.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 34.7
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 56.6,
+  "chlorophyll_mg_m3": 0.5036,
+  "sst_c": 31.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.35,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 113.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-28",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5922,
+  "lat": -6.6458,
+  "depth_m": 53.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 34.3
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 57.1,
+  "chlorophyll_mg_m3": 0.4265,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-29",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.5784,
+  "lat": -6.6319,
+  "depth_m": 52.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 34.3
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.1,
+  "access_score": 57.1,
+  "chlorophyll_mg_m3": 0.4015,
+  "sst_c": 31.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 86.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 95.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.06-30",
+  "name": "Rekomendasi Perairan Gresik Bagian Utara #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 112.62,
+  "lat": -6.6874,
+  "depth_m": 56.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.06",
+   "name": "Perairan Gresik Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XO003",
+   "name": "Pelabuhan Paciran",
+   "lon": 112.36880069623,
+   "lat": -6.85974594503,
+   "distance_km": 33.7
+  },
+  "status": "WASPADA",
+  "score": 76.3,
+  "safety_score": 34.2,
+  "habitat_score": 91.0,
+  "access_score": 57.9,
+  "chlorophyll_mg_m3": 0.3814,
+  "sst_c": 31.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 0.8282051282051281,
+   "max_wind_kn": 10,
+   "max_gust_kn": 19,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.27,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 98.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.S.01-1",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.5152,
+  "lat": -1.3806,
+  "depth_m": 32.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 36.9
+  },
+  "status": "WASPADA",
+  "score": 73.2,
+  "safety_score": 17.2,
+  "habitat_score": 92.0,
+  "access_score": 53.9,
+  "chlorophyll_mg_m3": 0.4897,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.79,
+    "dir_deg": 233.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 240.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-2",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.4644,
+  "lat": -1.3806,
+  "depth_m": 26.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 40.9
+  },
+  "status": "WASPADA",
+  "score": 73.1,
+  "safety_score": 17.2,
+  "habitat_score": 92.6,
+  "access_score": 48.9,
+  "chlorophyll_mg_m3": 0.4265,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.91,
+    "dir_deg": 229.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 237.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-3",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.4644,
+  "lat": -1.3298,
+  "depth_m": 21.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 44.9
+  },
+  "status": "WASPADA",
+  "score": 72.9,
+  "safety_score": 17.2,
+  "habitat_score": 93.0,
+  "access_score": 43.9,
+  "chlorophyll_mg_m3": 0.3996,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 223.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.26,
+    "dir_deg": 232.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-4",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.4136,
+  "lat": -1.4314,
+  "depth_m": 30.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 42.0
+  },
+  "status": "WASPADA",
+  "score": 72.4,
+  "safety_score": 17.2,
+  "habitat_score": 91.7,
+  "access_score": 47.5,
+  "chlorophyll_mg_m3": 0.5058,
+  "sst_c": 30.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 233.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 239.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-5",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.5152,
+  "lat": -1.3298,
+  "depth_m": 28.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 41.3
+  },
+  "status": "WASPADA",
+  "score": 72.3,
+  "safety_score": 17.2,
+  "habitat_score": 91.4,
+  "access_score": 48.4,
+  "chlorophyll_mg_m3": 0.5132,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.72,
+    "dir_deg": 222.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 236.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-6",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.4136,
+  "lat": -1.3806,
+  "depth_m": 20.0,
+  "relative_rise_m": 5.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 45.2
+  },
+  "status": "WASPADA",
+  "score": 72.2,
+  "safety_score": 17.2,
+  "habitat_score": 92.0,
+  "access_score": 43.5,
+  "chlorophyll_mg_m3": 0.5245,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.91,
+    "dir_deg": 229.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.42,
+    "dir_deg": 236.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-7",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.6676,
+  "lat": -1.3298,
+  "depth_m": 34.0,
+  "relative_rise_m": -10.0,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 34.2
+  },
+  "status": "WASPADA",
+  "score": 72.0,
+  "safety_score": 17.2,
+  "habitat_score": 89.8,
+  "access_score": 57.2,
+  "chlorophyll_mg_m3": 0.5526,
+  "sst_c": 30.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 204.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 261.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-8",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.1088,
+  "lat": -1.9394,
+  "depth_m": 35.0,
+  "relative_rise_m": -5.5,
+  "slope_m": 90.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 3.0
+  },
+  "status": "WASPADA",
+  "score": 72.0,
+  "safety_score": 17.2,
+  "habitat_score": 84.2,
+  "access_score": 96.2,
+  "chlorophyll_mg_m3": 0.7098,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.74,
+    "dir_deg": 201.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 180.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-9",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.566,
+  "lat": -1.3806,
+  "depth_m": 21.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 33.5
+  },
+  "status": "WASPADA",
+  "score": 71.7,
+  "safety_score": 17.2,
+  "habitat_score": 89.2,
+  "access_score": 58.1,
+  "chlorophyll_mg_m3": 0.608,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 237.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 254.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-10",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.4644,
+  "lat": -1.4314,
+  "depth_m": 32.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 37.3
+  },
+  "status": "WASPADA",
+  "score": 71.6,
+  "safety_score": 17.2,
+  "habitat_score": 89.7,
+  "access_score": 53.4,
+  "chlorophyll_mg_m3": 0.5539,
+  "sst_c": 30.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 233.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 239.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-11",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.6168,
+  "lat": -1.3806,
+  "depth_m": 24.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 30.7
+  },
+  "status": "WASPADA",
+  "score": 71.5,
+  "safety_score": 17.2,
+  "habitat_score": 88.5,
+  "access_score": 61.6,
+  "chlorophyll_mg_m3": 0.5863,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 237.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 254.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-12",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.2104,
+  "lat": -1.6346,
+  "depth_m": 35.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 37.4
+  },
+  "status": "WASPADA",
+  "score": 71.4,
+  "safety_score": 17.2,
+  "habitat_score": 89.5,
+  "access_score": 53.2,
+  "chlorophyll_mg_m3": 0.559,
+  "sst_c": 30.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.02,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 212.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-13",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.1596,
+  "lat": -1.8378,
+  "depth_m": 23.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 14.2
+  },
+  "status": "WASPADA",
+  "score": 71.4,
+  "safety_score": 17.2,
+  "habitat_score": 85.3,
+  "access_score": 82.2,
+  "chlorophyll_mg_m3": 0.6953,
+  "sst_c": 30.25,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 196.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.49,
+    "dir_deg": 212.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-14",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.1088,
+  "lat": -1.8886,
+  "depth_m": 44.0,
+  "relative_rise_m": -14.5,
+  "slope_m": 67.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 8.2
+  },
+  "status": "WASPADA",
+  "score": 71.4,
+  "safety_score": 17.2,
+  "habitat_score": 84.2,
+  "access_score": 89.8,
+  "chlorophyll_mg_m3": 0.7098,
+  "sst_c": 30.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.02,
+    "dir_deg": 211.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.42,
+    "dir_deg": 229.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-15",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.566,
+  "lat": -1.3298,
+  "depth_m": 31.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 38.3
+  },
+  "status": "WASPADA",
+  "score": 71.2,
+  "safety_score": 17.2,
+  "habitat_score": 89.4,
+  "access_score": 52.1,
+  "chlorophyll_mg_m3": 0.5618,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 212.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 253.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-16",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.6168,
+  "lat": -1.3298,
+  "depth_m": 39.0,
+  "relative_rise_m": -15.0,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 35.9
+  },
+  "status": "WASPADA",
+  "score": 71.1,
+  "safety_score": 17.2,
+  "habitat_score": 88.8,
+  "access_score": 55.1,
+  "chlorophyll_mg_m3": 0.5779,
+  "sst_c": 30.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 212.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 253.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-17",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.1088,
+  "lat": -1.7362,
+  "depth_m": 30.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 25.0
+  },
+  "status": "WASPADA",
+  "score": 71.1,
+  "safety_score": 17.2,
+  "habitat_score": 86.8,
+  "access_score": 68.8,
+  "chlorophyll_mg_m3": 0.6304,
+  "sst_c": 30.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.95,
+    "dir_deg": 205.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 219.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-18",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.0072,
+  "lat": -1.8886,
+  "depth_m": 29.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 21.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 15.4
+  },
+  "status": "WASPADA",
+  "score": 71.1,
+  "safety_score": 17.2,
+  "habitat_score": 85.1,
+  "access_score": 80.8,
+  "chlorophyll_mg_m3": 0.6816,
+  "sst_c": 30.3,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.08,
+    "dir_deg": 192.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.5,
+    "dir_deg": 206.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-19",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.6676,
+  "lat": -1.3806,
+  "depth_m": 19.0,
+  "relative_rise_m": 5.5,
+  "slope_m": 20.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 28.7
+  },
+  "status": "WASPADA",
+  "score": 71.0,
+  "safety_score": 17.2,
+  "habitat_score": 87.4,
+  "access_score": 64.1,
+  "chlorophyll_mg_m3": 0.6467,
+  "sst_c": 30.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 230.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 254.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-20",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.3628,
+  "lat": -1.4822,
+  "depth_m": 26.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 44.5
+  },
+  "status": "WASPADA",
+  "score": 70.9,
+  "safety_score": 17.2,
+  "habitat_score": 90.0,
+  "access_score": 44.4,
+  "chlorophyll_mg_m3": 0.5633,
+  "sst_c": 30.52,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.09,
+    "dir_deg": 229.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 230.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-21",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.3628,
+  "lat": -1.4314,
+  "depth_m": 25.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 46.8
+  },
+  "status": "WASPADA",
+  "score": 70.7,
+  "safety_score": 17.2,
+  "habitat_score": 90.1,
+  "access_score": 41.5,
+  "chlorophyll_mg_m3": 0.5532,
+  "sst_c": 30.56,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.96,
+    "dir_deg": 227.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 232.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-22",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.6168,
+  "lat": -1.4314,
+  "depth_m": 25.0,
+  "relative_rise_m": -5.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 25.7
+  },
+  "status": "WASPADA",
+  "score": 70.7,
+  "safety_score": 17.2,
+  "habitat_score": 86.4,
+  "access_score": 67.9,
+  "chlorophyll_mg_m3": 0.6429,
+  "sst_c": 30.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 266.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-23",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.4136,
+  "lat": -1.4822,
+  "depth_m": 32.0,
+  "relative_rise_m": -4.5,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 39.3
+  },
+  "status": "WASPADA",
+  "score": 70.6,
+  "safety_score": 17.2,
+  "habitat_score": 88.7,
+  "access_score": 50.9,
+  "chlorophyll_mg_m3": 0.5784,
+  "sst_c": 30.53,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 236.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.26,
+    "dir_deg": 247.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-24",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.0072,
+  "lat": -1.8378,
+  "depth_m": 28.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 19.0
+  },
+  "status": "WASPADA",
+  "score": 70.6,
+  "safety_score": 17.2,
+  "habitat_score": 85.1,
+  "access_score": 76.2,
+  "chlorophyll_mg_m3": 0.6816,
+  "sst_c": 30.31,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.0,
+    "dir_deg": 187.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.41,
+    "dir_deg": 202.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-25",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.6676,
+  "lat": -1.4314,
+  "depth_m": 20.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 23.3
+  },
+  "status": "WASPADA",
+  "score": 70.4,
+  "safety_score": 17.2,
+  "habitat_score": 85.6,
+  "access_score": 70.9,
+  "chlorophyll_mg_m3": 0.6656,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 249.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 269.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-26",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.1088,
+  "lat": -1.6854,
+  "depth_m": 25.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 30.7
+  },
+  "status": "WASPADA",
+  "score": 70.1,
+  "safety_score": 17.2,
+  "habitat_score": 86.4,
+  "access_score": 61.6,
+  "chlorophyll_mg_m3": 0.6731,
+  "sst_c": 30.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 206.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 214.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-27",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.566,
+  "lat": -1.4314,
+  "depth_m": 24.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 29.0
+  },
+  "status": "WASPADA",
+  "score": 70.1,
+  "safety_score": 17.2,
+  "habitat_score": 86.1,
+  "access_score": 63.7,
+  "chlorophyll_mg_m3": 0.6511,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 87,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 64,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 266.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-28",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.2612,
+  "lat": -1.4822,
+  "depth_m": 29.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS002",
+   "name": "Pelabuhan Belinyu",
+   "lon": 105.7344639,
+   "lat": -1.63008889,
+   "distance_km": 55.1
+  },
+  "status": "WASPADA",
+  "score": 69.5,
+  "safety_score": 17.2,
+  "habitat_score": 89.9,
+  "access_score": 31.1,
+  "chlorophyll_mg_m3": 0.5492,
+  "sst_c": 30.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.02,
+    "dir_deg": 221.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 230.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-29",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.2104,
+  "lat": -1.533,
+  "depth_m": 37.0,
+  "relative_rise_m": -10.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 48.5
+  },
+  "status": "WASPADA",
+  "score": 69.4,
+  "safety_score": 17.2,
+  "habitat_score": 88.6,
+  "access_score": 39.4,
+  "chlorophyll_mg_m3": 0.5819,
+  "sst_c": 30.45,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.85,
+    "dir_deg": 220.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 214.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.S.01-30",
+  "name": "Rekomendasi Perairan Bangka Barat Bagian Utara #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-s",
+  "region_name": "Bangka Belitung",
+  "lon": 105.058,
+  "lat": -1.8378,
+  "depth_m": 27.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.S.01",
+   "name": "Perairan Bangka Barat Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "XS003",
+   "name": "Pelabuhan Tanjur Ular",
+   "lon": 105.126018984,
+   "lat": -1.960558487,
+   "distance_km": 15.6
+  },
+  "status": "WASPADA",
+  "score": 69.4,
+  "safety_score": 17.2,
+  "habitat_score": 82.7,
+  "access_score": 80.5,
+  "chlorophyll_mg_m3": 0.771,
+  "sst_c": 30.29,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 62,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.141025641025641,
+   "max_wind_kn": 12,
+   "max_gust_kn": 23,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.0,
+    "dir_deg": 187.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.41,
+    "dir_deg": 202.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AH.06-1",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7178,
+  "lat": -3.4688,
+  "depth_m": 24.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 11.7
+  },
+  "status": "LAYAK",
+  "score": 81.5,
+  "safety_score": 48.0,
+  "habitat_score": 90.5,
+  "access_score": 85.4,
+  "chlorophyll_mg_m3": 0.5345,
+  "sst_c": 30.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.05,
+    "dir_deg": 144.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 337.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-2",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.6071,
+  "depth_m": 90.0,
+  "relative_rise_m": 556.0,
+  "slope_m": 1193.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 3.8
+  },
+  "status": "LAYAK",
+  "score": 76.0,
+  "safety_score": 48.0,
+  "habitat_score": 81.2,
+  "access_score": 95.2,
+  "chlorophyll_mg_m3": 0.509,
+  "sst_c": 30.77,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 37,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 34,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 163.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 63.0,
+    "depth_m": 90.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-3",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.6071,
+  "depth_m": 2.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 4.3
+  },
+  "status": "LAYAK",
+  "score": 74.8,
+  "safety_score": 48.0,
+  "habitat_score": 79.6,
+  "access_score": 94.6,
+  "chlorophyll_mg_m3": 0.5478,
+  "sst_c": 30.76,
+  "likely_fish": [
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gurita",
+    "name": "Gurita",
+    "latin": "Octopus vulgaris",
+    "badge": "seasonal",
+    "likelihood": 42,
+    "habitat": "Benthik Karang",
+    "depth": "2–20 m",
+    "season": "Apr–Agu",
+    "technique": "Pancing Dasar"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 163.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 132.0,
+    "depth_m": 2.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-4",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 129.7775,
+  "lat": -3.3306,
+  "depth_m": 68.0,
+  "relative_rise_m": 22.0,
+  "slope_m": 787.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 75.3
+  },
+  "status": "LAYAK",
+  "score": 73.4,
+  "safety_score": 48.0,
+  "habitat_score": 90.3,
+  "access_score": 5.9,
+  "chlorophyll_mg_m3": 0.5914,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 88,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.28,
+    "dir_deg": 266.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 219.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-5",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.561,
+  "depth_m": 86.0,
+  "relative_rise_m": 27.0,
+  "slope_m": 875.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 8.8
+  },
+  "status": "LAYAK",
+  "score": 73.0,
+  "safety_score": 48.0,
+  "habitat_score": 77.9,
+  "access_score": 89.0,
+  "chlorophyll_mg_m3": 0.6126,
+  "sst_c": 30.71,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 33,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 182.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 66.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-6",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.5149,
+  "depth_m": 113.0,
+  "relative_rise_m": 533.0,
+  "slope_m": 979.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 13.7
+  },
+  "status": "LAYAK",
+  "score": 67.9,
+  "safety_score": 48.0,
+  "habitat_score": 71.5,
+  "access_score": 82.9,
+  "chlorophyll_mg_m3": 0.6361,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 13,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 193.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 187.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-7",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.9482,
+  "lat": -3.2384,
+  "depth_m": 116.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 6.8
+  },
+  "status": "LAYAK",
+  "score": 67.6,
+  "safety_score": 48.0,
+  "habitat_score": 69.8,
+  "access_score": 91.5,
+  "chlorophyll_mg_m3": 0.6085,
+  "sst_c": 30.37,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 33,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 9,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.02,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 180.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-8",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.9482,
+  "lat": -3.2845,
+  "depth_m": 85.0,
+  "relative_rise_m": 99.0,
+  "slope_m": 280.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 1.7
+  },
+  "status": "LAYAK",
+  "score": 67.5,
+  "safety_score": 48.0,
+  "habitat_score": 68.8,
+  "access_score": 97.9,
+  "chlorophyll_mg_m3": 0.9285,
+  "sst_c": 30.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 32,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 31,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.04,
+    "dir_deg": 90.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 180.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-9",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 129.5472,
+  "lat": -3.3767,
+  "depth_m": 5.0,
+  "relative_rise_m": -160.0,
+  "slope_m": 551.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 67.3
+  },
+  "status": "LAYAK",
+  "score": 65.6,
+  "safety_score": 48.0,
+  "habitat_score": 77.7,
+  "access_score": 15.9,
+  "chlorophyll_mg_m3": 0.5962,
+  "sst_c": 30.82,
+  "likely_fish": [
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 315.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 330.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-10",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7178,
+  "lat": -3.3767,
+  "depth_m": 484.0,
+  "relative_rise_m": -396.0,
+  "slope_m": 641.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 12.4
+  },
+  "status": "LAYAK",
+  "score": 60.5,
+  "safety_score": 48.0,
+  "habitat_score": 60.7,
+  "access_score": 84.5,
+  "chlorophyll_mg_m3": 0.5061,
+  "sst_c": 30.46,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.07,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 107.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-11",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.3767,
+  "depth_m": 928.0,
+  "relative_rise_m": -82.0,
+  "slope_m": 274.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 17.1
+  },
+  "status": "LAYAK",
+  "score": 60.2,
+  "safety_score": 48.0,
+  "habitat_score": 61.0,
+  "access_score": 78.6,
+  "chlorophyll_mg_m3": 0.4774,
+  "sst_c": 30.48,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.28,
+    "dir_deg": 19.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 180.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-12",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.561,
+  "depth_m": 646.0,
+  "relative_rise_m": -144.5,
+  "slope_m": 903.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 8.5
+  },
+  "status": "LAYAK",
+  "score": 59.6,
+  "safety_score": 48.0,
+  "habitat_score": 58.6,
+  "access_score": 89.4,
+  "chlorophyll_mg_m3": 0.5568,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 182.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 302.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-13",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.3767,
+  "depth_m": 981.0,
+  "relative_rise_m": -174.0,
+  "slope_m": 347.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 17.3
+  },
+  "status": "LAYAK",
+  "score": 59.5,
+  "safety_score": 48.0,
+  "habitat_score": 60.1,
+  "access_score": 78.4,
+  "chlorophyll_mg_m3": 0.5196,
+  "sst_c": 30.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.28,
+    "dir_deg": 19.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 180.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-14",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.4228,
+  "depth_m": 768.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 16.0
+  },
+  "status": "LAYAK",
+  "score": 59.5,
+  "safety_score": 48.0,
+  "habitat_score": 59.9,
+  "access_score": 80.0,
+  "chlorophyll_mg_m3": 0.5255,
+  "sst_c": 30.54,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 280.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 135.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-15",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.4688,
+  "depth_m": 348.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 16.5
+  },
+  "status": "LAYAK",
+  "score": 59.2,
+  "safety_score": 48.0,
+  "habitat_score": 59.5,
+  "access_score": 79.4,
+  "chlorophyll_mg_m3": 0.5338,
+  "sst_c": 30.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.19,
+    "dir_deg": 225.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 151.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-16",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.4228,
+  "depth_m": 1124.0,
+  "relative_rise_m": -196.0,
+  "slope_m": 490.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 20.4
+  },
+  "status": "LAYAK",
+  "score": 59.1,
+  "safety_score": 48.0,
+  "habitat_score": 60.1,
+  "access_score": 74.5,
+  "chlorophyll_mg_m3": 0.5196,
+  "sst_c": 30.56,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 280.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 135.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-17",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.4688,
+  "depth_m": 1092.0,
+  "relative_rise_m": -131.0,
+  "slope_m": 979.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 18.6
+  },
+  "status": "LAYAK",
+  "score": 59.1,
+  "safety_score": 48.0,
+  "habitat_score": 59.8,
+  "access_score": 76.8,
+  "chlorophyll_mg_m3": 0.5284,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.19,
+    "dir_deg": 225.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 151.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-18",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.856,
+  "lat": -3.2384,
+  "depth_m": 235.0,
+  "relative_rise_m": 130.0,
+  "slope_m": 589.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 12.1
+  },
+  "status": "LAYAK",
+  "score": 59.1,
+  "safety_score": 48.0,
+  "habitat_score": 58.6,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 0.6085,
+  "sst_c": 30.38,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.08,
+    "dir_deg": 3.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 180.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-19",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.856,
+  "lat": -3.6071,
+  "depth_m": 890.0,
+  "relative_rise_m": 393.0,
+  "slope_m": 1080.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 7.9
+  },
+  "status": "LAYAK",
+  "score": 59.1,
+  "safety_score": 48.0,
+  "habitat_score": 57.8,
+  "access_score": 90.1,
+  "chlorophyll_mg_m3": 0.6299,
+  "sst_c": 30.77,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.54,
+    "dir_deg": 147.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 306.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-20",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7638,
+  "lat": -3.3306,
+  "depth_m": 654.0,
+  "relative_rise_m": 192.0,
+  "slope_m": 696.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 19.5
+  },
+  "status": "LAYAK",
+  "score": 59.0,
+  "safety_score": 48.0,
+  "habitat_score": 59.8,
+  "access_score": 75.6,
+  "chlorophyll_mg_m3": 0.578,
+  "sst_c": 30.43,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 37.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 212.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-21",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.2845,
+  "depth_m": 565.0,
+  "relative_rise_m": -120.5,
+  "slope_m": 778.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 15.2
+  },
+  "status": "LAYAK",
+  "score": 58.9,
+  "safety_score": 48.0,
+  "habitat_score": 58.8,
+  "access_score": 81.0,
+  "chlorophyll_mg_m3": 0.5526,
+  "sst_c": 30.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 225.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-22",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.9021,
+  "lat": -3.2845,
+  "depth_m": 365.0,
+  "relative_rise_m": -155.5,
+  "slope_m": 491.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 5.1
+  },
+  "status": "LAYAK",
+  "score": 58.6,
+  "safety_score": 48.0,
+  "habitat_score": 56.6,
+  "access_score": 93.6,
+  "chlorophyll_mg_m3": 0.6085,
+  "sst_c": 30.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 47.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 223.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-23",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.3306,
+  "depth_m": 846.0,
+  "relative_rise_m": -190.0,
+  "slope_m": 888.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 15.5
+  },
+  "status": "LAYAK",
+  "score": 58.5,
+  "safety_score": 48.0,
+  "habitat_score": 58.3,
+  "access_score": 80.6,
+  "chlorophyll_mg_m3": 0.5652,
+  "sst_c": 30.44,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 37.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 212.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-24",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.856,
+  "lat": -3.5149,
+  "depth_m": 1549.0,
+  "relative_rise_m": -169.5,
+  "slope_m": 903.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 15.2
+  },
+  "status": "LAYAK",
+  "score": 58.4,
+  "safety_score": 48.0,
+  "habitat_score": 58.2,
+  "access_score": 81.0,
+  "chlorophyll_mg_m3": 0.5659,
+  "sst_c": 30.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.52,
+    "dir_deg": 207.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 204.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-25",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.856,
+  "lat": -3.561,
+  "depth_m": 1283.0,
+  "relative_rise_m": -28.0,
+  "slope_m": 1193.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 11.0
+  },
+  "status": "LAYAK",
+  "score": 58.3,
+  "safety_score": 48.0,
+  "habitat_score": 57.3,
+  "access_score": 86.2,
+  "chlorophyll_mg_m3": 0.5914,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 185.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 280.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-26",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.7178,
+  "lat": -3.4228,
+  "depth_m": 193.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH015",
+   "name": "Pelabuhan Penyeberangan Wailey",
+   "lon": 128.619825488,
+   "lat": -3.431085672,
+   "distance_km": 10.9
+  },
+  "status": "LAYAK",
+  "score": 58.3,
+  "safety_score": 48.0,
+  "habitat_score": 57.3,
+  "access_score": 86.4,
+  "chlorophyll_mg_m3": 0.5912,
+  "sst_c": 30.51,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 29,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 232.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-27",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.8099,
+  "lat": -3.5149,
+  "depth_m": 961.0,
+  "relative_rise_m": -92.0,
+  "slope_m": 875.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 13.5
+  },
+  "status": "LAYAK",
+  "score": 58.2,
+  "safety_score": 48.0,
+  "habitat_score": 57.6,
+  "access_score": 83.1,
+  "chlorophyll_mg_m3": 0.5825,
+  "sst_c": 30.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.23,
+    "dir_deg": 193.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 180.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-28",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.9021,
+  "lat": -3.2384,
+  "depth_m": 290.0,
+  "relative_rise_m": -55.0,
+  "slope_m": 534.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 8.3
+  },
+  "status": "LAYAK",
+  "score": 58.2,
+  "safety_score": 48.0,
+  "habitat_score": 56.6,
+  "access_score": 89.6,
+  "chlorophyll_mg_m3": 0.6085,
+  "sst_c": 30.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.08,
+    "dir_deg": 3.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 180.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-29",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.856,
+  "lat": -3.2845,
+  "depth_m": 824.0,
+  "relative_rise_m": -496.5,
+  "slope_m": 845.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH010",
+   "name": "Pelabuhan Penyeberangan Amahai Ina Marina (Masohi)",
+   "lon": 128.94559397772,
+   "lat": -3.29963586194,
+   "distance_km": 10.1
+  },
+  "status": "LAYAK",
+  "score": 58.0,
+  "safety_score": 48.0,
+  "habitat_score": 56.6,
+  "access_score": 87.4,
+  "chlorophyll_mg_m3": 0.6085,
+  "sst_c": 30.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 47.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 223.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AH.06-30",
+  "name": "Rekomendasi Perairan Selatan Maluku Tengah #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ah",
+  "region_name": "Maluku",
+  "lon": 128.9021,
+  "lat": -3.561,
+  "depth_m": 1970.0,
+  "relative_rise_m": -49.5,
+  "slope_m": 1080.0,
+  "bmkg_area": {
+   "code": "P.AH.06",
+   "name": "Perairan Selatan Maluku Tengah",
+   "slug": null
+  },
+  "port": {
+   "code": "AH008",
+   "name": "Pelabuhan Penyeberangan Nalahia (Nusa Laut)",
+   "lon": 128.79055843275,
+   "lat": -3.63503222636,
+   "distance_km": 14.9
+  },
+  "status": "LAYAK",
+  "score": 57.6,
+  "safety_score": 48.0,
+  "habitat_score": 57.0,
+  "access_score": 81.4,
+  "chlorophyll_mg_m3": 0.5975,
+  "sst_c": 30.73,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.9,
+   "mean_wave_m": 0.45128205128205134,
+   "max_wind_kn": 5,
+   "max_gust_kn": 20,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 185.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 280.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AE.06-1",
+  "name": "Rekomendasi Perairan Bulukumba #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3931,
+  "lat": -5.6765,
+  "depth_m": 66.0,
+  "relative_rise_m": 38.5,
+  "slope_m": 87.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 11.3
+  },
+  "status": "WASPADA",
+  "score": 75.6,
+  "safety_score": 6.0,
+  "habitat_score": 94.0,
+  "access_score": 85.9,
+  "chlorophyll_mg_m3": 0.3457,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 101.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 65.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-2",
+  "name": "Rekomendasi Perairan Bulukumba #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.37,
+  "lat": -5.6303,
+  "depth_m": 54.0,
+  "relative_rise_m": 17.0,
+  "slope_m": 109.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 11.2
+  },
+  "status": "WASPADA",
+  "score": 75.6,
+  "safety_score": 6.0,
+  "habitat_score": 94.0,
+  "access_score": 86.0,
+  "chlorophyll_mg_m3": 0.3103,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 90.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-3",
+  "name": "Rekomendasi Perairan Bulukumba #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3931,
+  "lat": -5.6303,
+  "depth_m": 31.0,
+  "relative_rise_m": 5.5,
+  "slope_m": 62.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 8.7
+  },
+  "status": "WASPADA",
+  "score": 75.3,
+  "safety_score": 6.0,
+  "habitat_score": 93.1,
+  "access_score": 89.1,
+  "chlorophyll_mg_m3": 0.4049,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 90.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-4",
+  "name": "Rekomendasi Perairan Bulukumba #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.4393,
+  "lat": -5.6303,
+  "depth_m": 24.0,
+  "relative_rise_m": -29.5,
+  "slope_m": 55.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 4.1
+  },
+  "status": "WASPADA",
+  "score": 75.1,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 94.9,
+  "chlorophyll_mg_m3": 0.3771,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 17.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-5",
+  "name": "Rekomendasi Perairan Bulukumba #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3931,
+  "lat": -5.6072,
+  "depth_m": 24.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 75.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 8.3
+  },
+  "status": "WASPADA",
+  "score": 74.8,
+  "safety_score": 6.0,
+  "habitat_score": 92.3,
+  "access_score": 89.6,
+  "chlorophyll_mg_m3": 0.4049,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 17.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-6",
+  "name": "Rekomendasi Perairan Bulukumba #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.4162,
+  "lat": -5.6303,
+  "depth_m": 20.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 51.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 6.3
+  },
+  "status": "WASPADA",
+  "score": 74.8,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 92.1,
+  "chlorophyll_mg_m3": 0.4049,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 17.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-7",
+  "name": "Rekomendasi Perairan Bulukumba #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3008,
+  "lat": -5.6303,
+  "depth_m": 13.0,
+  "relative_rise_m": 11.0,
+  "slope_m": 74.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 18.7
+  },
+  "status": "WASPADA",
+  "score": 74.7,
+  "safety_score": 6.0,
+  "habitat_score": 94.0,
+  "access_score": 76.6,
+  "chlorophyll_mg_m3": 0.3001,
+  "sst_c": 31.0,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.16,
+    "dir_deg": 112.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 52.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-8",
+  "name": "Rekomendasi Perairan Bulukumba #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.4624,
+  "lat": -5.6765,
+  "depth_m": 15.0,
+  "relative_rise_m": -27.0,
+  "slope_m": 567.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 7.7
+  },
+  "status": "WASPADA",
+  "score": 74.6,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 90.4,
+  "chlorophyll_mg_m3": 0.325,
+  "sst_c": 30.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.6,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.09,
+    "dir_deg": 71.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-9",
+  "name": "Rekomendasi Perairan Bulukumba #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.37,
+  "lat": -5.5841,
+  "depth_m": 34.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 180.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 11.2
+  },
+  "status": "WASPADA",
+  "score": 74.5,
+  "safety_score": 6.0,
+  "habitat_score": 92.5,
+  "access_score": 86.0,
+  "chlorophyll_mg_m3": 0.4331,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 90.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-10",
+  "name": "Rekomendasi Perairan Bulukumba #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 119.9544,
+  "lat": -5.7919,
+  "depth_m": 69.0,
+  "relative_rise_m": 18.5,
+  "slope_m": 131.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE012",
+   "name": "Pelabuhan Bungeng - Jeneponto",
+   "lon": 119.8754294691,
+   "lat": -5.64708801338,
+   "distance_km": 18.3
+  },
+  "status": "WASPADA",
+  "score": 74.4,
+  "safety_score": 6.0,
+  "habitat_score": 93.6,
+  "access_score": 77.1,
+  "chlorophyll_mg_m3": 0.467,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 73.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 136.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-11",
+  "name": "Rekomendasi Perairan Bulukumba #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 119.9313,
+  "lat": -5.7919,
+  "depth_m": 56.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 101.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE012",
+   "name": "Pelabuhan Bungeng - Jeneponto",
+   "lon": 119.8754294691,
+   "lat": -5.64708801338,
+   "distance_km": 17.2
+  },
+  "status": "WASPADA",
+  "score": 74.4,
+  "safety_score": 6.0,
+  "habitat_score": 93.4,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.467,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 73.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 108.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-12",
+  "name": "Rekomendasi Perairan Bulukumba #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.4624,
+  "lat": -5.7688,
+  "depth_m": 24.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE010",
+   "name": "Pelabuhan Pamatata - Selayar",
+   "lon": 120.54106553584,
+   "lat": -5.80687348382,
+   "distance_km": 9.7
+  },
+  "status": "WASPADA",
+  "score": 74.4,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 87.9,
+  "chlorophyll_mg_m3": 0.3835,
+  "sst_c": 30.92,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 61.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 43.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-13",
+  "name": "Rekomendasi Perairan Bulukumba #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3931,
+  "lat": -5.6534,
+  "depth_m": 49.0,
+  "relative_rise_m": -6.5,
+  "slope_m": 67.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 9.8
+  },
+  "status": "WASPADA",
+  "score": 74.4,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 87.8,
+  "chlorophyll_mg_m3": 0.4049,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 90.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-14",
+  "name": "Rekomendasi Perairan Bulukumba #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.0006,
+  "lat": -5.7688,
+  "depth_m": 75.0,
+  "relative_rise_m": 39.0,
+  "slope_m": 127.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE012",
+   "name": "Pelabuhan Bungeng - Jeneponto",
+   "lon": 119.8754294691,
+   "lat": -5.64708801338,
+   "distance_km": 19.4
+  },
+  "status": "WASPADA",
+  "score": 74.3,
+  "safety_score": 6.0,
+  "habitat_score": 93.6,
+  "access_score": 75.8,
+  "chlorophyll_mg_m3": 0.4565,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 68.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.44,
+    "dir_deg": 159.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-15",
+  "name": "Rekomendasi Perairan Bulukumba #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.4624,
+  "lat": -5.7458,
+  "depth_m": 22.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE010",
+   "name": "Pelabuhan Pamatata - Selayar",
+   "lon": 120.54106553584,
+   "lat": -5.80687348382,
+   "distance_km": 11.0
+  },
+  "status": "WASPADA",
+  "score": 74.2,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 86.2,
+  "chlorophyll_mg_m3": 0.2972,
+  "sst_c": 30.92,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 61.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 43.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-16",
+  "name": "Rekomendasi Perairan Bulukumba #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.37,
+  "lat": -5.6072,
+  "depth_m": 49.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 129.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 10.9
+  },
+  "status": "WASPADA",
+  "score": 74.2,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 86.4,
+  "chlorophyll_mg_m3": 0.4331,
+  "sst_c": 30.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 90.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-17",
+  "name": "Rekomendasi Perairan Bulukumba #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3008,
+  "lat": -5.6765,
+  "depth_m": 15.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 44.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 20.1
+  },
+  "status": "WASPADA",
+  "score": 74.1,
+  "safety_score": 6.0,
+  "habitat_score": 93.4,
+  "access_score": 74.9,
+  "chlorophyll_mg_m3": 0.3285,
+  "sst_c": 30.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 17.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-18",
+  "name": "Rekomendasi Perairan Bulukumba #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2777,
+  "lat": -5.6996,
+  "depth_m": 24.0,
+  "relative_rise_m": 15.5,
+  "slope_m": 95.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 23.4
+  },
+  "status": "WASPADA",
+  "score": 74.0,
+  "safety_score": 6.0,
+  "habitat_score": 93.9,
+  "access_score": 70.8,
+  "chlorophyll_mg_m3": 0.3914,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 87.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 343.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-19",
+  "name": "Rekomendasi Perairan Bulukumba #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 119.9775,
+  "lat": -5.7688,
+  "depth_m": 61.0,
+  "relative_rise_m": 14.0,
+  "slope_m": 102.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE012",
+   "name": "Pelabuhan Bungeng - Jeneponto",
+   "lon": 119.8754294691,
+   "lat": -5.64708801338,
+   "distance_km": 17.6
+  },
+  "status": "WASPADA",
+  "score": 74.0,
+  "safety_score": 6.0,
+  "habitat_score": 92.8,
+  "access_score": 78.0,
+  "chlorophyll_mg_m3": 0.517,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 60,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 68.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.44,
+    "dir_deg": 163.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-20",
+  "name": "Rekomendasi Perairan Bulukumba #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2777,
+  "lat": -5.7227,
+  "depth_m": 42.0,
+  "relative_rise_m": 22.0,
+  "slope_m": 177.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 24.7
+  },
+  "status": "WASPADA",
+  "score": 73.9,
+  "safety_score": 6.0,
+  "habitat_score": 94.0,
+  "access_score": 69.1,
+  "chlorophyll_mg_m3": 0.2973,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 92.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 255.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-21",
+  "name": "Rekomendasi Perairan Bulukumba #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2546,
+  "lat": -5.7227,
+  "depth_m": 41.0,
+  "relative_rise_m": 8.5,
+  "slope_m": 104.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 26.9
+  },
+  "status": "WASPADA",
+  "score": 73.4,
+  "safety_score": 6.0,
+  "habitat_score": 93.7,
+  "access_score": 66.4,
+  "chlorophyll_mg_m3": 0.2973,
+  "sst_c": 30.99,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 92.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 255.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-22",
+  "name": "Rekomendasi Perairan Bulukumba #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2315,
+  "lat": -5.7688,
+  "depth_m": 50.0,
+  "relative_rise_m": 13.0,
+  "slope_m": 183.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 31.7
+  },
+  "status": "WASPADA",
+  "score": 73.0,
+  "safety_score": 6.0,
+  "habitat_score": 93.9,
+  "access_score": 60.4,
+  "chlorophyll_mg_m3": 0.3463,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 81.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 94.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-23",
+  "name": "Rekomendasi Perairan Bulukumba #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.3008,
+  "lat": -5.6996,
+  "depth_m": 59.0,
+  "relative_rise_m": -35.0,
+  "slope_m": 60.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 21.2
+  },
+  "status": "WASPADA",
+  "score": 72.9,
+  "safety_score": 6.0,
+  "habitat_score": 92.0,
+  "access_score": 73.5,
+  "chlorophyll_mg_m3": 0.3285,
+  "sst_c": 30.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 319.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-24",
+  "name": "Rekomendasi Perairan Bulukumba #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.1391,
+  "lat": -5.7688,
+  "depth_m": 67.0,
+  "relative_rise_m": 50.0,
+  "slope_m": 110.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE012",
+   "name": "Pelabuhan Bungeng - Jeneponto",
+   "lon": 119.8754294691,
+   "lat": -5.64708801338,
+   "distance_km": 32.2
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 6.0,
+  "habitat_score": 93.8,
+  "access_score": 59.7,
+  "chlorophyll_mg_m3": 0.3551,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.55,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 128.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-25",
+  "name": "Rekomendasi Perairan Bulukumba #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2546,
+  "lat": -5.6765,
+  "depth_m": 26.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 23.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 24.9
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 6.0,
+  "habitat_score": 92.4,
+  "access_score": 68.9,
+  "chlorophyll_mg_m3": 0.3914,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 87.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 300.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-26",
+  "name": "Rekomendasi Perairan Bulukumba #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2777,
+  "lat": -5.6534,
+  "depth_m": 22.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 21.7
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 6.0,
+  "habitat_score": 91.9,
+  "access_score": 72.9,
+  "chlorophyll_mg_m3": 0.389,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 66.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 294.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-27",
+  "name": "Rekomendasi Perairan Bulukumba #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2777,
+  "lat": -5.6303,
+  "depth_m": 24.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 63.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 21.2
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 6.0,
+  "habitat_score": 91.8,
+  "access_score": 73.5,
+  "chlorophyll_mg_m3": 0.389,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 66.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 294.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-28",
+  "name": "Rekomendasi Perairan Bulukumba #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.1622,
+  "lat": -5.7688,
+  "depth_m": 55.0,
+  "relative_rise_m": 12.0,
+  "slope_m": 105.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE012",
+   "name": "Pelabuhan Bungeng - Jeneponto",
+   "lon": 119.8754294691,
+   "lat": -5.64708801338,
+   "distance_km": 34.5
+  },
+  "status": "WASPADA",
+  "score": 72.6,
+  "safety_score": 6.0,
+  "habitat_score": 93.9,
+  "access_score": 56.9,
+  "chlorophyll_mg_m3": 0.3551,
+  "sst_c": 31.02,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.55,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 193.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-29",
+  "name": "Rekomendasi Perairan Bulukumba #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2546,
+  "lat": -5.6996,
+  "depth_m": 38.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 29.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 25.8
+  },
+  "status": "WASPADA",
+  "score": 72.6,
+  "safety_score": 6.0,
+  "habitat_score": 92.3,
+  "access_score": 67.8,
+  "chlorophyll_mg_m3": 0.3914,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 87.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 274.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AE.06-30",
+  "name": "Rekomendasi Perairan Bulukumba #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ae",
+  "region_name": "Sulawesi Selatan",
+  "lon": 120.2546,
+  "lat": -5.6534,
+  "depth_m": 26.0,
+  "relative_rise_m": -2.5,
+  "slope_m": 17.0,
+  "bmkg_area": {
+   "code": "P.AE.06",
+   "name": "Perairan Bulukumba",
+   "slug": null
+  },
+  "port": {
+   "code": "AE009",
+   "name": "Pelabuhan Bira - Bulukumba",
+   "lon": 120.468188939,
+   "lat": -5.607375034,
+   "distance_km": 24.2
+  },
+  "status": "WASPADA",
+  "score": 72.5,
+  "safety_score": 6.0,
+  "habitat_score": 91.9,
+  "access_score": 69.8,
+  "chlorophyll_mg_m3": 0.389,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.8,
+   "mean_wave_m": 1.023076923076923,
+   "max_wind_kn": 14,
+   "max_gust_kn": 33,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 66.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 279.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

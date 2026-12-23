@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.U.18-1",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.6639,
+  "lat": -10.626,
+  "depth_m": 50.0,
+  "relative_rise_m": 243.0,
+  "slope_m": 540.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 5.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 73.8,
+  "safety_score": 0.0,
+  "habitat_score": 92.2,
+  "access_score": 92.9,
+  "chlorophyll_mg_m3": 0.543,
+  "sst_c": 30.67,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.88,
+    "dir_deg": 7.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.69,
+    "dir_deg": 4.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-2",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.8135,
+  "lat": -10.626,
+  "depth_m": 22.0,
+  "relative_rise_m": 100.0,
+  "slope_m": 853.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU018",
+   "name": "Pelabuhan Seba",
+   "lon": 121.8079300131,
+   "lat": -10.46906050627,
+   "distance_km": 17.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 67.7,
+  "safety_score": 0.0,
+  "habitat_score": 85.6,
+  "access_score": 78.1,
+  "chlorophyll_mg_m3": 0.7293,
+  "sst_c": 30.7,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.6,
+    "dir_deg": 85.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 83.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-3",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.0379,
+  "lat": -10.4764,
+  "depth_m": 35.0,
+  "relative_rise_m": 411.0,
+  "slope_m": 773.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU018",
+   "name": "Pelabuhan Seba",
+   "lon": 121.8079300131,
+   "lat": -10.46906050627,
+   "distance_km": 25.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 58.6,
+  "safety_score": 0.0,
+  "habitat_score": 74.0,
+  "access_score": 68.5,
+  "chlorophyll_mg_m3": 1.227,
+  "sst_c": 30.87,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 58,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 42.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-4",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.2899,
+  "lat": -10.8504,
+  "depth_m": 118.0,
+  "relative_rise_m": 497.0,
+  "slope_m": 1080.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 45.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.4,
+  "safety_score": 0.0,
+  "habitat_score": 75.8,
+  "access_score": 43.5,
+  "chlorophyll_mg_m3": 0.3912,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 7,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.74,
+    "dir_deg": 87.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 249.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-5",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.8883,
+  "lat": -10.626,
+  "depth_m": 93.0,
+  "relative_rise_m": 157.5,
+  "slope_m": 917.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU018",
+   "name": "Pelabuhan Seba",
+   "lon": 121.8079300131,
+   "lat": -10.46906050627,
+   "distance_km": 19.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 56.9,
+  "safety_score": 0.0,
+  "habitat_score": 70.5,
+  "access_score": 75.6,
+  "chlorophyll_mg_m3": 0.7987,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 32,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.96,
+    "dir_deg": 64.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 55.0,
+    "depth_m": 90.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-6",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5891,
+  "lat": -10.7008,
+  "depth_m": 590.0,
+  "relative_rise_m": 30.0,
+  "slope_m": 670.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 11.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.6,
+  "safety_score": 0.0,
+  "habitat_score": 61.4,
+  "access_score": 85.8,
+  "chlorophyll_mg_m3": 0.5368,
+  "sst_c": 30.75,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.56,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.22,
+    "dir_deg": 38.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-7",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.4395,
+  "lat": -10.7008,
+  "depth_m": 544.0,
+  "relative_rise_m": 116.5,
+  "slope_m": 517.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 22.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.3,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 72.1,
+  "chlorophyll_mg_m3": 0.4891,
+  "sst_c": 30.78,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.62,
+    "dir_deg": 54.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 48.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-8",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.7387,
+  "lat": -10.7756,
+  "depth_m": 672.0,
+  "relative_rise_m": 83.0,
+  "slope_m": 343.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 23.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.2,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 70.8,
+  "chlorophyll_mg_m3": 0.4823,
+  "sst_c": 30.77,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.55,
+    "dir_deg": 93.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 84.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-9",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5891,
+  "lat": -10.8504,
+  "depth_m": 814.0,
+  "relative_rise_m": 62.0,
+  "slope_m": 327.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 27.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.6,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 65.4,
+  "chlorophyll_mg_m3": 0.3379,
+  "sst_c": 30.89,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.43,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 154.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-10",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.6639,
+  "lat": -10.8504,
+  "depth_m": 759.0,
+  "relative_rise_m": 55.5,
+  "slope_m": 227.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 28.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.6,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 65.0,
+  "chlorophyll_mg_m3": 0.35,
+  "sst_c": 30.85,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.43,
+    "dir_deg": 78.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 112.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-11",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.8135,
+  "lat": -10.7756,
+  "depth_m": 784.0,
+  "relative_rise_m": 29.0,
+  "slope_m": 360.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 28.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.5,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 64.0,
+  "chlorophyll_mg_m3": 0.4962,
+  "sst_c": 30.74,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.37,
+    "dir_deg": 76.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-12",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.7387,
+  "lat": -10.8504,
+  "depth_m": 751.0,
+  "relative_rise_m": 119.0,
+  "slope_m": 608.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 30.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.3,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 61.7,
+  "chlorophyll_mg_m3": 0.4267,
+  "sst_c": 30.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.51,
+    "dir_deg": 108.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 94.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-13",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5891,
+  "lat": -10.7756,
+  "depth_m": 800.0,
+  "relative_rise_m": -13.5,
+  "slope_m": 213.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 19.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.3,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 75.6,
+  "chlorophyll_mg_m3": 0.4729,
+  "sst_c": 30.81,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.57,
+    "dir_deg": 73.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 60.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-14",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.6639,
+  "lat": -10.7756,
+  "depth_m": 815.0,
+  "relative_rise_m": -103.5,
+  "slope_m": 384.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 19.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.2,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 75.1,
+  "chlorophyll_mg_m3": 0.4798,
+  "sst_c": 30.79,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 70.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 66.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-15",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.4395,
+  "lat": -10.8504,
+  "depth_m": 758.0,
+  "relative_rise_m": 118.0,
+  "slope_m": 440.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 33.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.9,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 57.9,
+  "chlorophyll_mg_m3": 0.3382,
+  "sst_c": 30.92,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.34,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 57.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-16",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5143,
+  "lat": -10.7756,
+  "depth_m": 873.0,
+  "relative_rise_m": -94.0,
+  "slope_m": 329.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 22.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.9,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 72.1,
+  "chlorophyll_mg_m3": 0.4137,
+  "sst_c": 30.82,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.65,
+    "dir_deg": 71.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 351.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-17",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5891,
+  "lat": -10.9252,
+  "depth_m": 955.0,
+  "relative_rise_m": 78.0,
+  "slope_m": 793.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 36.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.6,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 55.0,
+  "chlorophyll_mg_m3": 0.3749,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 78.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 202.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-18",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.4395,
+  "lat": -10.7756,
+  "depth_m": 801.0,
+  "relative_rise_m": -118.5,
+  "slope_m": 257.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 27.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.3,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 65.8,
+  "chlorophyll_mg_m3": 0.3633,
+  "sst_c": 30.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.52,
+    "dir_deg": 65.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 60.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-19",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.3647,
+  "lat": -10.8504,
+  "depth_m": 562.0,
+  "relative_rise_m": 217.5,
+  "slope_m": 636.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 39.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.2,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 51.2,
+  "chlorophyll_mg_m3": 0.3527,
+  "sst_c": 30.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.6,
+    "dir_deg": 84.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 312.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-20",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.8135,
+  "lat": -10.7008,
+  "depth_m": 479.0,
+  "relative_rise_m": 72.5,
+  "slope_m": 568.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 24.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.2,
+  "safety_score": 0.0,
+  "habitat_score": 60.3,
+  "access_score": 70.0,
+  "chlorophyll_mg_m3": 0.565,
+  "sst_c": 30.72,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.9,
+    "dir_deg": 73.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 80.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-21",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.4395,
+  "lat": -10.9252,
+  "depth_m": 928.0,
+  "relative_rise_m": 241.5,
+  "slope_m": 843.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 40.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.0,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 49.0,
+  "chlorophyll_mg_m3": 0.3691,
+  "sst_c": 30.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 46.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 108.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-22",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.2899,
+  "lat": -10.7756,
+  "depth_m": 324.0,
+  "relative_rise_m": 273.5,
+  "slope_m": 459.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 40.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.0,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 49.1,
+  "chlorophyll_mg_m3": 0.4238,
+  "sst_c": 30.84,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.89,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 260.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-23",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5143,
+  "lat": -10.8504,
+  "depth_m": 879.0,
+  "relative_rise_m": -35.5,
+  "slope_m": 262.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 29.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 49.0,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 62.7,
+  "chlorophyll_mg_m3": 0.3255,
+  "sst_c": 30.9,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.41,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 59.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-24",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.3647,
+  "lat": -10.7756,
+  "depth_m": 668.0,
+  "relative_rise_m": -70.5,
+  "slope_m": 550.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 33.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 48.5,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 57.9,
+  "chlorophyll_mg_m3": 0.414,
+  "sst_c": 30.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.68,
+    "dir_deg": 68.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 86.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-25",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.1127,
+  "lat": -10.5512,
+  "depth_m": 707.0,
+  "relative_rise_m": 189.0,
+  "slope_m": 672.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU018",
+   "name": "Pelabuhan Seba",
+   "lon": 121.8079300131,
+   "lat": -10.46906050627,
+   "distance_km": 34.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 48.3,
+  "safety_score": 0.0,
+  "habitat_score": 60.9,
+  "access_score": 56.9,
+  "chlorophyll_mg_m3": 0.5498,
+  "sst_c": 30.87,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 2,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.71,
+    "dir_deg": 43.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.59,
+    "dir_deg": 38.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-26",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.2899,
+  "lat": -10.7008,
+  "depth_m": 633.0,
+  "relative_rise_m": 49.5,
+  "slope_m": 540.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 37.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 48.1,
+  "safety_score": 0.0,
+  "habitat_score": 61.1,
+  "access_score": 53.1,
+  "chlorophyll_mg_m3": 0.5438,
+  "sst_c": 30.82,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.89,
+    "dir_deg": 71.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 292.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-27",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.5143,
+  "lat": -10.9252,
+  "depth_m": 1141.0,
+  "relative_rise_m": -199.5,
+  "slope_m": 630.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 37.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 48.0,
+  "safety_score": 0.0,
+  "habitat_score": 61.0,
+  "access_score": 53.0,
+  "chlorophyll_mg_m3": 0.3673,
+  "sst_c": 30.93,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 186.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-28",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.5615,
+  "lat": -10.7008,
+  "depth_m": 322.0,
+  "relative_rise_m": 192.5,
+  "slope_m": 597.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU017",
+   "name": "Pelabuhan Rote",
+   "lon": 123.01464059267,
+   "lat": -10.70573959389,
+   "distance_km": 49.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 47.9,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 38.1,
+  "chlorophyll_mg_m3": 0.4832,
+  "sst_c": 30.7,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.54,
+    "dir_deg": 9.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.27,
+    "dir_deg": 301.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-29",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 121.2899,
+  "lat": -10.9252,
+  "depth_m": 876.0,
+  "relative_rise_m": 257.5,
+  "slope_m": 1005.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU019",
+   "name": "Pelabuhan Raijua",
+   "lon": 121.61773,
+   "lat": -10.602492,
+   "distance_km": 50.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 47.8,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 36.6,
+  "chlorophyll_mg_m3": 0.3685,
+  "sst_c": 30.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.63,
+    "dir_deg": 98.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 298.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.U.18-30",
+  "name": "Rekomendasi Perairan Selatan Sabu - Raijua #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-u",
+  "region_name": "Nusa Tenggara Timur",
+  "lon": 122.5615,
+  "lat": -10.626,
+  "depth_m": 802.0,
+  "relative_rise_m": 74.0,
+  "slope_m": 480.0,
+  "bmkg_area": {
+   "code": "P.U.18",
+   "name": "Perairan Selatan Sabu - Raijua",
+   "slug": null
+  },
+  "port": {
+   "code": "XU017",
+   "name": "Pelabuhan Rote",
+   "lon": 123.01464059267,
+   "lat": -10.70573959389,
+   "distance_km": 50.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 47.8,
+  "safety_score": 0.0,
+  "habitat_score": 63.0,
+  "access_score": 37.1,
+  "chlorophyll_mg_m3": 0.4982,
+  "sst_c": 30.76,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 2.8,
+   "mean_wave_m": 1.9692307692307691,
+   "max_wind_kn": 25,
+   "max_gust_kn": 37,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 9.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 334.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

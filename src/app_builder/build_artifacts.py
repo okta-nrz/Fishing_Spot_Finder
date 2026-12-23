@@ -63,7 +63,7 @@ def weather_series(spot_id: str, marine: dict, wind: dict, horizon_hours: int = 
 
 
 def build(bundle: dict) -> dict:
-    pilot = bundle["pilot"]
+    region = bundle["region"]
     spots = bundle["spots"]
     weather = {
         "updated_at": bundle.get("weather_updated_at") or iso_utc(),
@@ -81,15 +81,20 @@ def build(bundle: dict) -> dict:
     for name, filename in LAYERS.items():
         write_json(WEB_DATA_DIR / filename, bundle["layers"][name])
 
+    # Rekomendasi per area laut BMKG: file terpisah agar aplikasi hanya
+    # mengunduh area yang dipilih di filter (30+ spot per area).
+    recommendations = bundle.get("recommendations") or {}
+    rec_dir = WEB_DATA_DIR / "rec"
+    if rec_dir.exists():
+        for old in rec_dir.glob("*.json"):
+            old.unlink()
+    rec_dir.mkdir(parents=True, exist_ok=True)
+    for code, area_spots in recommendations.items():
+        write_json(rec_dir / f"{code}.json", area_spots)
+    rec_cfg = (bundle["thresholds"] or {}).get("recommendations") or {}
+
     warnings = bundle.get("warnings") or {}
-    warning_regions = {
-        key: value
-        for key, value in (warnings.get("regions") or {}).items()
-        if any(
-            token in key
-            for token in ("Jawa Timur", "Jawa", "Bali", "Nusa Tenggara")
-        )
-    }
+    warning_regions = warnings.get("regions") or {}
     bmkg_areas = []
     for area in bundle["bmkg_areas"]:
         bmkg_areas.append(
@@ -99,24 +104,28 @@ def build(bundle: dict) -> dict:
                 "issued": area["issued"],
                 "valid_from": area["valid_from"],
                 "valid_to": area["valid_to"],
-                "entries": area["entries"],
+                # 24 jam pertama cukup untuk info kondisi terkini di aplikasi;
+                # prakiraan penuh tetap tersimpan di bundle run.
+                "entries": (area["entries"] or [])[:24],
             }
         )
+    # Prakiraan pelabuhan tidak dipakai UI peta; simpan ringkas saja.
     bmkg_ports = [
-        {
-            "code": port["code"],
-            "name": port["name_id"],
-            "issued": port["issued"],
-            "entries": port["entries"],
-        }
+        {"code": port["code"], "name": port["name_id"], "issued": port["issued"]}
         for port in bundle["bmkg_ports"]
     ]
 
     app_data = {
         "meta": {
-            "region": pilot["name"],
-            "bbox": pilot["bbox"],
-            "subregions": pilot["subregions"],
+            "region": region["name"],
+            "bbox": region["bbox"],
+            "islands": region.get("islands") or [],
+            "subregions": region["subregions"],
+            "recommendations": {
+                "min_per_area": rec_cfg.get("min_per_area", 30),
+                "areas": len(recommendations),
+                "total": sum(len(items) for items in recommendations.values()),
+            },
             "data_version": bundle["data_version"],
             "weather_updated_at": bundle["weather_updated_at"],
             "full_updated_at": bundle["full_updated_at"],

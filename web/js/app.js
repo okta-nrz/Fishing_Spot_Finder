@@ -13,12 +13,19 @@
     app: null,
     weather: null,
     layers: {},
+    layerDrawn: new Set(),
+    layerPromises: {},
+    layerGeneration: 0,
     groups: {},
     markers: new Map(),
+    markerCache: new Map(),
+    listLimit: 40,
+    recSpots: [],
     windMarkers: [],
     chart: null,
     activeSpot: null,
     filters: {
+      island: "",
       region: "",
       fish: "",
       statuses: new Set(Object.keys(STATUS_COLORS)),
@@ -28,7 +35,7 @@
     },
     visible: {
       spots: true,
-      areas: true,
+      areas: false,
       contours: true,
       reefs: true,
       ports: true,
@@ -55,8 +62,8 @@
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 
-  async function fetchJson(url) {
-    const options = {};
+  async function fetchJson(url, cache = "default") {
+    const options = { cache };
     if (typeof AbortSignal !== "undefined" && AbortSignal.timeout) {
       options.signal = AbortSignal.timeout(45000);
     }
@@ -127,6 +134,69 @@
     return km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(1)} km`;
   }
 
+  // Open-Meteo mengirim arus dalam km/h; tampilan memakai knot.
+  function kmhToKn(value) {
+    return value === null || value === undefined ? null : value / 1.852;
+  }
+
+  function currentText(current, withDepth = false) {
+    if (!current || current.speed_kn == null) return "–";
+    const depth = withDepth && current.depth_m != null ? ` @ ${fmt(current.depth_m, "m", 0)}` : "";
+    return `${fmt(current.speed_kn, "kn", 1)} ke ${compassLabel(current.dir_deg)} (${Math.round(current.dir_deg)}°)${depth}`;
+  }
+
+  function currentShort(spot) {
+    const current = spot.currents && spot.currents.surface;
+    if (!current || current.speed_kn == null) return "";
+    return ` · Arus ${fmt(current.speed_kn, "kn")} ${compassLabel(current.dir_deg)}`;
+  }
+
+  function fmtWib(iso) {
+    if (!iso) return "";
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return String(iso);
+    const text = date.toLocaleString("id-ID", {
+      timeZone: "Asia/Jakarta",
+      day: "numeric",
+      month: "short",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+    return `${text} WIB`;
+  }
+
+  function nearestTimeIndex(times) {
+    const now = Date.now();
+    let best = 0;
+    let bestDelta = Infinity;
+    (times || []).forEach((t, i) => {
+      const ms = Date.parse(t);
+      if (Number.isNaN(ms)) return;
+      const delta = Math.abs(ms - now);
+      if (delta < bestDelta) {
+        bestDelta = delta;
+        best = i;
+      }
+    });
+    return best;
+  }
+
+  function nearestBmkgEntry(area) {
+    const now = Date.now();
+    let best = null;
+    let bestDelta = Infinity;
+    for (const entry of area.entries || []) {
+      const ms = Date.parse(entry.time);
+      if (Number.isNaN(ms)) continue;
+      const delta = Math.abs(ms - now);
+      if (delta < bestDelta) {
+        bestDelta = delta;
+        best = entry;
+      }
+    }
+    return best;
+  }
+
   function fmtEta(minutes) {
     if (!Number.isFinite(minutes) || minutes <= 0) return "–";
     if (minutes < 60) return `${Math.max(1, Math.round(minutes))} mnt`;
@@ -157,7 +227,33 @@
       pill.className = "pill bad";
       return;
     }
+    const cfg = meta.thresholds || {};
+    if (cfg.window_source === "bmkg") {
+      // Status & keamanan mengikuti prakiraan BMKG -> kesegaran dari full refresh.
+      const mins = ageMinutes(meta.full_updated_at);
+      const limitMin = ((cfg.staleness || {}).full_hours || 24) * 60;
+      if (mins < 60) {
+        pill.textContent = `BMKG ${Math.max(1, Math.round(mins))} mnt lalu`;
+        pill.className = "pill";
+      } else if (mins < limitMin) {
+        pill.textContent = `BMKG ${Math.round(mins / 60)} jam lalu`;
+        pill.className = "pill stale";
+      } else {
+        pill.textContent = "data kedaluwarsa";
+        pill.className = "pill bad";
+      }
+      return;
+    }
     const mins = ageMinutes(meta.weather_updated_at);
+    const bmkgMins = ageMinutes(meta.bmkg_updated_at);
+    if (mins >= 180 && bmkgMins < 180) {
+      // Open-Meteo tertahan limit; prakiraan BMKG tetap diperbarui berkala.
+      const label =
+        bmkgMins < 60 ? `${Math.max(1, Math.round(bmkgMins))} mnt` : `${Math.round(bmkgMins / 60)} jam`;
+      pill.textContent = `BMKG ${label} lalu`;
+      pill.className = "pill stale";
+      return;
+    }
     if (mins < 30) {
       pill.textContent = `cuaca ${Math.max(1, Math.round(mins))} mnt lalu`;
       pill.className = "pill";
@@ -170,8 +266,107 @@
     }
   }
 
+  // Auto update ringan: pantau meta.json (file kecil) dan muat ulang hanya data
+  // yang berubah, tanpa reload halaman. Poll dihentikan saat tab tidak terlihat.
+  const POLL_MS = 120000;
+  let pollBusy = false;
+  let lastMeta = "";
+
+  function metaSignature(meta) {
+    return [meta.data_version || "", meta.full_updated_at || "", meta.weather_updated_at || ""].join("|");
+  }
+
+  function syncSelect(sel, entries, current) {
+    const wanted = new Map(entries);
+    for (const opt of Array.from(sel.options)) {
+      if (opt.value && !wanted.has(opt.value)) opt.remove();
+    }
+    const have = new Set(Array.from(sel.options).map((o) => o.value));
+    for (const [value, label] of wanted) {
+      if (have.has(value)) continue;
+      const opt = document.createElement("option");
+      opt.value = value;
+      opt.textContent = label;
+      sel.appendChild(opt);
+    }
+    if (current && !wanted.has(current)) sel.value = "";
+  }
+
+  function fishEntries() {
+    const names = new Map();
+    for (const spot of (state.app.spots || []).concat(state.recSpots)) {
+      for (const fish of spot.likely_fish || []) {
+        if (fish.id && !names.has(fish.id)) names.set(fish.id, fish.name);
+      }
+    }
+    return [...names.entries()].sort((a, b) => a[1].localeCompare(b[1], "id"));
+  }
+
+  async function applyUpdate(meta, fullChanged, weatherChanged) {
+    if (fullChanged) {
+      const app = await fetchJson("data/app_data.json", "no-cache");
+      state.app = app;
+      // Layer dibuang dari memori; dimuat ulang malas hanya bila ditampilkan.
+      state.layerGeneration += 1;
+      state.layerDrawn.clear();
+      state.layerPromises = {};
+      state.markerCache.clear();
+      setLayerVisibility();
+      renderInfo();
+      renderIslandSelect($("#f-island"), state.filters.island);
+      renderRegionSelect($("#f-region"), state.filters.region);
+      await loadAreaRecommendations();
+      syncSelect($("#f-fish"), fishEntries(), state.filters.fish);
+      drawSpots();
+      renderSpotList();
+    } else if (meta && state.app) {
+      // Hanya cuaca yang berubah: cukup perbarui metadata kecil,
+      // app_data.json (5 MB) tidak perlu diunduh ulang.
+      state.app.meta = { ...(state.app.meta || {}), ...meta };
+    }
+
+    if (weatherChanged && state.weather) {
+      state.weather = await fetchJson("data/weather.json", "no-cache");
+      weatherPromise = null;
+    }
+
+    if (state.activeSpot) {
+      const current = (state.app.spots || []).find((s) => s.id === state.activeSpot.id);
+      if (current && (fullChanged || weatherChanged)) openDetail(current, { keepTab: true });
+      else if (!current) closeDetail();
+    }
+    updateAgePill();
+    showToast("Data terbaru dari server sudah dimuat.");
+  }
+
+  async function pollMeta() {
+    if (pollBusy || !state.app || document.visibilityState !== "visible") return;
+    pollBusy = true;
+    try {
+      const resp = await fetch("data/meta.json", { cache: "no-cache" });
+      if (!resp.ok) return;
+      const meta = await resp.json();
+      const sig = metaSignature(meta);
+      if (sig === lastMeta) return;
+      const prev = state.app.meta || {};
+      lastMeta = sig;
+      await applyUpdate(
+        meta,
+        meta.full_updated_at !== prev.full_updated_at,
+        meta.weather_updated_at !== prev.weather_updated_at
+      );
+    } catch (_) {
+      /* offline / server sementara tidak merespons: coba lagi pada poll berikutnya */
+    } finally {
+      pollBusy = false;
+    }
+  }
+
   function initMap() {
-    const map = L.map("map", { zoomControl: false }).setView([-7.2, 113.4], 9);
+    // Tampilan awal: seluruh Indonesia (Sabang–Merauke).
+    // preferCanvas: ribuan titik/lines (reef, pelabuhan, kontur, spot) digambar
+    // di satu canvas, jauh lebih ringan daripada ribuan elemen SVG.
+    const map = L.map("map", { zoomControl: false, preferCanvas: true }).setView([-2.5, 118.0], 5);
     L.control.zoom({ position: "bottomleft" }).addTo(map);
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18,
@@ -227,23 +422,67 @@
     }).addTo(group);
   }
 
+  // Simbol karang untuk wreck: bentuk bercabang, bukan titik amber yang mirip
+  // warna status WASPADA. Garis putih di bawahnya agar tetap terlihat di peta.
+  const CORAL_PATH = `M12 22v-5
+M12 17c-2 0-4-1.6-4.4-4.2
+M12 17c2 0 4-1.6 4.4-4.2
+M7.6 12.8c-1.4-1-2-2.6-2-4.6
+M7.6 12.8c0-2 1-3.6 2.6-4.6
+M16.4 12.8c1.4-1 2-2.6 2-4.6
+M16.4 12.8c0-2-1-3.6-2.6-4.6
+M5.6 8.2C5.6 6.4 6.6 5 8 4.6
+M10.2 8.2C10.2 5.8 11 4.4 12 3.4
+M13.8 8.2c0-2.4.8-3.8 1.8-4.8
+M18.4 8.2c0-1.8-1-3.2-2.4-3.6`;
+  function coralIcon(color) {
+    return `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <g fill="none" stroke-linecap="round">
+        <path d="${CORAL_PATH}" stroke="#fff" stroke-width="3.6"/>
+        <path d="${CORAL_PATH}" stroke="${color}" stroke-width="2.2"/>
+      </g>
+    </svg>`;
+  }
+  // Warna per jenis: tidak ada lagi amber yang bersaing dengan status WASPADA.
+  const REEF_STYLES = {
+    reef: { color: "#0f766e", fill: "#2dd4bf" },
+    rock: { color: "#475569", fill: "#94a3b8" },
+    obstruction: { color: "#6d28d9", fill: "#c4b5fd" },
+  };
+
   function drawReefs() {
     const group = state.groups.reefs;
     group.clearLayers();
     const geojson = state.layers.reefs;
     if (!geojson) return;
     L.geoJSON(geojson, {
-      pointToLayer: (feature, latlng) =>
-        L.circleMarker(latlng, {
+      pointToLayer: (feature, latlng) => {
+        const kind = String((feature.properties || {}).kind || "").toLowerCase();
+        if (kind === "wreck") {
+          return L.marker(latlng, {
+            icon: L.divIcon({
+              className: "coral-icon",
+              html: coralIcon("#0d9488"),
+              iconSize: [18, 18],
+              iconAnchor: [9, 18],
+            }),
+          });
+        }
+        const style = REEF_STYLES[kind] || REEF_STYLES.reef;
+        return L.circleMarker(latlng, {
           radius: 5,
-          color: "#b45309",
-          fillColor: "#f59e0b",
+          color: style.color,
+          fillColor: style.fill,
           fillOpacity: 0.85,
           weight: 1,
-        }),
+        });
+      },
       onEachFeature: (feature, layer) => {
-        const p = feature.properties || {};
-        layer.bindPopup(`<b>${p.kind || "reef"}</b>${p.name ? "<br>" + p.name : ""}`);
+        // Konten popup dibuat saat dibuka, bukan untuk ribuan fitur sekaligus.
+        layer.bindPopup(() => {
+          const p = feature.properties || {};
+          return `<b>${p.kind || "reef"}</b>${p.name ? "<br>" + p.name : ""}`;
+        });
       },
     }).addTo(group);
   }
@@ -263,26 +502,227 @@
           weight: 1.5,
         }),
       onEachFeature: (feature, layer) => {
-        const p = feature.properties || {};
-        layer.bindPopup(`⚓ <b>${p.name || "Pelabuhan"}</b><br>${p.code || ""}`);
+        layer.bindPopup(() => {
+          const p = feature.properties || {};
+          return `⚓ <b>${p.name || "Pelabuhan"}</b><br>${p.code || ""}`;
+        });
       },
     }).addTo(group);
   }
 
-  function spotMatches(spot) {
+  // Grup BMKG efektif satu spot. Area BMKG diutamakan karena itulah yang
+  // ditampilkan di UI dan dipakai filter area; region_id hanya fallback.
+  function spotSubregion(spot) {
+    const subs = state.app.meta.subregions || [];
+    const code = spot.bmkg_area ? spot.bmkg_area.code : null;
+    return (
+      (code && subs.find((s) => (s.bmkg_areas || []).includes(code))) ||
+      subs.find((s) => s.id === spot.region_id) ||
+      null
+    );
+  }
+
+  function spotMatches(spot, opts = {}) {
     const f = state.filters;
     if (!f.statuses.has(spot.status)) return false;
     if (spot.score < f.score) return false;
     if (f.fish && !(spot.likely_fish || []).some((fish) => fish.id === f.fish)) return false;
-    const win = spot.window || {};
-    if (win.max_wave_m != null && win.max_wave_m > f.wave) return false;
-    if (win.max_wind_kn != null && win.max_wind_kn > f.wind) return false;
+    if (!opts.ignoreWeather) {
+      const win = spot.window || {};
+      if (win.max_wave_m != null && win.max_wave_m > f.wave) return false;
+      if (win.max_wind_kn != null && win.max_wind_kn > f.wind) return false;
+    }
     if (f.region) {
-      const sub = (state.app.meta.subregions || []).find((s) => s.id === f.region);
       const code = spot.bmkg_area ? spot.bmkg_area.code : null;
-      if (!sub || !code || !sub.bmkg_areas.includes(code)) return false;
+      if (f.region.startsWith("area:")) {
+        if (code !== f.region.slice(5)) return false;
+      } else if (f.region.startsWith("group:")) {
+        // Klasifikasi sama dengan filter pulau di bawah (satu sumber kebenaran).
+        const sub = spotSubregion(spot);
+        if (!sub || sub.id !== f.region.slice(6)) return false;
+      } else {
+        return false;
+      }
+    }
+    if (f.island) {
+      const sub = spotSubregion(spot);
+      if (!sub || sub.island !== f.island) return false;
     }
     return true;
+  }
+
+  // Spot yang lolos semua filter KECUALI ambang gelombang/angin: berapa yang
+  // sebenarnya hanya tertahan batas cuaca (bisa muncul bila slider dinaikkan).
+  function weatherBlocked(spots) {
+    const f = state.filters;
+    let wave = 0;
+    let wind = 0;
+    for (const spot of spots) {
+      if (!spotMatches(spot, { ignoreWeather: true })) continue;
+      const win = spot.window || {};
+      if (win.max_wave_m != null && win.max_wave_m > f.wave) wave += 1;
+      if (win.max_wind_kn != null && win.max_wind_kn > f.wind) wind += 1;
+    }
+    return { wave, wind };
+  }
+
+  function regionEntries() {
+    const areaNames = new Map((state.app.bmkg_areas || []).map((a) => [a.code, a.name]));
+    const island = state.filters.island;
+    return (state.app.meta.subregions || [])
+      .filter((sub) => !island || sub.island === island)
+      .map((sub) => ({
+        id: sub.id,
+        name: sub.name,
+        areas: (sub.bmkg_areas || [])
+          .filter((code) => areaNames.has(code))
+          .map((code) => [code, areaNames.get(code)]),
+      }));
+  }
+
+  function renderIslandSelect(sel, current) {
+    sel.innerHTML = "";
+    const all = document.createElement("option");
+    all.value = "";
+    all.textContent = "Semua pulau";
+    sel.appendChild(all);
+    for (const island of state.app.meta.islands || []) {
+      const opt = document.createElement("option");
+      opt.value = island.id;
+      opt.textContent = island.name;
+      sel.appendChild(opt);
+    }
+    sel.value = current || "";
+  }
+
+  function renderRegionSelect(sel, current) {
+    sel.innerHTML = "";
+    const all = document.createElement("option");
+    all.value = "";
+    all.textContent = "Semua wilayah";
+    sel.appendChild(all);
+    for (const sub of regionEntries()) {
+      const og = document.createElement("optgroup");
+      og.label = sub.name;
+      const groupOpt = document.createElement("option");
+      groupOpt.value = `group:${sub.id}`;
+      groupOpt.textContent = `Semua ${sub.name}`;
+      og.appendChild(groupOpt);
+      for (const [code, name] of sub.areas) {
+        const opt = document.createElement("option");
+        opt.value = `area:${code}`;
+        opt.textContent = `${code} · ${name}`;
+        og.appendChild(opt);
+      }
+      sel.appendChild(og);
+    }
+    sel.value = current || "";
+  }
+
+  function fitToFilteredSpots() {
+    const pts = (state.app.spots || [])
+      .concat(state.recSpots)
+      .filter(spotMatches)
+      .map((s) => [s.lat, s.lon]);
+    if (!pts.length) return;
+    state.map.fitBounds(L.latLngBounds(pts).pad(0.2), { maxZoom: 12 });
+  }
+
+  const recCache = new Map(); // kunci pilihan -> daftar spot rekomendasi
+  let recAbort = null;
+  let recToken = 0;
+  async function loadAreaRecommendations() {
+    // Spot rekomendasi dimuat untuk semua perairan BMKG yang sedang dipilih:
+    // satu area, satu grup wilayah, atau seluruh area satu pulau. Semua file
+    // digabung server dalam SATU request (/api/rec) lalu di-cache di memori.
+    const value = state.filters.region || "";
+    let codes = [];
+    let key = "";
+    if (value.startsWith("area:")) {
+      codes = [value.slice(5)];
+      key = value;
+    } else if (value.startsWith("group:")) {
+      const sub = (state.app.meta.subregions || []).find((s) => s.id === value.slice(6));
+      codes = (sub && sub.bmkg_areas) || [];
+      key = value;
+    } else if (state.filters.island) {
+      const subs = (state.app.meta.subregions || []).filter(
+        (s) => s.island === state.filters.island
+      );
+      codes = subs.flatMap((s) => s.bmkg_areas || []);
+      key = `island:${state.filters.island}`;
+    }
+    const token = ++recToken;
+    if (recAbort) {
+      recAbort.abort(); // batalkan unduhan pilihan sebelumnya
+      recAbort = null;
+    }
+    if (!key || !codes.length) {
+      state.recSpots = [];
+      return;
+    }
+    if (recCache.has(key)) {
+      state.recSpots = recCache.get(key);
+      return;
+    }
+    state.recSpots = [];
+    const controller = new AbortController();
+    recAbort = controller;
+    try {
+      const resp = await fetch(`api/rec?codes=${encodeURIComponent(codes.join(","))}`, {
+        signal: controller.signal,
+      });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const items = await resp.json();
+      const spots = Array.isArray(items) ? items : [];
+      recCache.set(key, spots);
+      if (token === recToken) state.recSpots = spots;
+    } catch (err) {
+      if (err.name === "AbortError" || token !== recToken) return;
+      // Fallback: endpoint tidak tersedia -> muat per file.
+      const results = await Promise.all(
+        codes.map((code) =>
+          fetchJson(`data/rec/${encodeURIComponent(code)}.json`).catch(() => [])
+        )
+      );
+      if (token !== recToken) return;
+      const seen = new Set();
+      state.recSpots = results
+        .flatMap((spots) => (Array.isArray(spots) ? spots : []))
+        .filter((spot) => spot.id && !seen.has(spot.id) && seen.add(spot.id));
+      recCache.set(key, state.recSpots);
+    } finally {
+      if (recAbort === controller) recAbort = null;
+    }
+  }
+
+  function spotPopupHtml(spot) {
+    return (
+      `<b>${spot.name}</b><br>${statusBadge(spot.status)} skor <b>${spot.score}</b>` +
+      `<br>Kedalaman ${fmt(spot.depth_m, "m")}` +
+      `<br>🧭 Arus atas ${currentText(spot.currents && spot.currents.surface)}` +
+      `<br>⬇️ Arus bawah ${currentText(spot.currents && spot.currents.bottom, true)}` +
+      `<br>📍 ${coordText(spot)}` +
+      `<br><a href="${gmapsUrl(spot)}" target="_blank" rel="noopener">Buka di Google Maps ↗</a>`
+    );
+  }
+
+  function spotMarker(spot) {
+    // Marker dipakai ulang antar-perubahan filter; dibuat ulang hanya bila
+    // objek spot berubah (mis. setelah refresh data).
+    const cached = state.markerCache.get(spot.id);
+    if (cached && cached.spot === spot) return cached.marker;
+    const marker = L.circleMarker([spot.lat, spot.lon], {
+      radius: 7,
+      color: "#fff",
+      weight: 1.5,
+      fillColor: STATUS_COLORS[spot.status] || "#6b7280",
+      fillOpacity: 0.95,
+    });
+    marker.bindPopup(() => spotPopupHtml(spot)); // HTML dibuat saat popup dibuka
+    marker.on("click", () => openDetail(spot));
+    state.markerCache.set(spot.id, { spot, marker });
+    return marker;
   }
 
   function drawSpots() {
@@ -291,23 +731,10 @@
     state.markers.clear();
     state.windMarkers.forEach((m) => m.remove());
     state.windMarkers = [];
-    const spots = state.app.spots || [];
+    const spots = (state.app.spots || []).concat(state.recSpots);
     for (const spot of spots) {
       if (!spotMatches(spot)) continue;
-      const marker = L.circleMarker([spot.lat, spot.lon], {
-        radius: 7,
-        color: "#fff",
-        weight: 1.5,
-        fillColor: STATUS_COLORS[spot.status] || "#6b7280",
-        fillOpacity: 0.95,
-      });
-      marker.bindPopup(
-        `<b>${spot.name}</b><br>${statusBadge(spot.status)} skor <b>${spot.score}</b>` +
-          `<br>Kedalaman ${fmt(spot.depth_m, "m")}` +
-          `<br>📍 ${coordText(spot)}` +
-          `<br><a href="${gmapsUrl(spot)}" target="_blank" rel="noopener">Buka di Google Maps ↗</a>`
-      );
-      marker.on("click", () => openDetail(spot));
+      const marker = spotMarker(spot);
       marker.addTo(group);
       state.markers.set(spot.id, marker);
       if (state.visible.wind) addWindArrow(spot);
@@ -328,9 +755,40 @@
     state.windMarkers.push(L.marker([spot.lat, spot.lon], { icon, interactive: false }).addTo(state.groups.wind));
   }
 
+  // ---- layer dimuat malas: hanya saat benar-benar ditampilkan ----
+  const LAYER_DRAWERS = {
+    areas: drawAreas,
+    contours: drawContours,
+    reefs: drawReefs,
+    ports: drawPorts,
+  };
+
+  function ensureLayer(name) {
+    const drawer = LAYER_DRAWERS[name];
+    if (!drawer || state.layerDrawn.has(name) || state.layerPromises[name]) return;
+    const path = (state.app.layers || {})[name];
+    if (!path) return;
+    const gen = state.layerGeneration;
+    const promise = fetchJson(path)
+      .then((data) => {
+        if (gen !== state.layerGeneration) return;
+        state.layers[name] = data;
+        drawer();
+        state.layerDrawn.add(name);
+      })
+      .catch((err) => {
+        console.warn(`layer ${name} gagal dimuat: ${err.message}`);
+      })
+      .finally(() => {
+        if (state.layerPromises[name] === promise) state.layerPromises[name] = null;
+      });
+    state.layerPromises[name] = promise;
+  }
+
   function setLayerVisibility() {
     for (const [name, group] of Object.entries(state.groups)) {
       const visible = state.visible[name];
+      if (visible) ensureLayer(name);
       if (visible && !state.map.hasLayer(group)) group.addTo(state.map);
       if (!visible && state.map.hasLayer(group)) group.removeFrom(state.map);
     }
@@ -367,6 +825,11 @@
 
   function toggleSatellite(key, on) {
     state.satLayers = state.satLayers || {};
+    if (!on) {
+      const existing = state.satLayers[key];
+      if (existing && state.map.hasLayer(existing)) state.map.removeLayer(existing);
+      return;
+    }
     if (!state.satLayers[key]) {
       const url = satelliteUrl(key);
       if (!url) {
@@ -379,10 +842,14 @@
         maxZoom: 18,
         attribution: "NASA GIBS",
       });
+      state.satLayers[key].on("tileerror", () => {
+        if (state.satErrorShown) return;
+        state.satErrorShown = true;
+        showToast("Sebagian tile satelit gagal dimuat (jaringan) atau data kosong di area ini.");
+      });
     }
     const layer = state.satLayers[key];
     if (on && !state.map.hasLayer(layer)) layer.addTo(state.map);
-    if (!on && state.map.hasLayer(layer)) state.map.removeLayer(layer);
   }
 
   function startGeoWatch() {
@@ -597,32 +1064,114 @@
     return fish ? ` · ${fish.name} ${fish.likelihood}%` : "";
   }
 
-  function renderSpotList() {
-    const list = $("#spot-list");
-    const spots = (state.app.spots || []).filter(spotMatches);
-    if (!spots.length) {
-      list.innerHTML = `<p style="font-size:13px;color:#64748b">Tidak ada spot yang cocok dengan filter.</p>`;
-      return;
-    }
-    list.innerHTML = spots
-      .map(
-        (spot) => `
+  function filterSummary(visible, total, blocked) {
+    const f = state.filters;
+    const bits = [];
+    if (f.island) bits.push("pulau");
+    if (f.region) bits.push("wilayah");
+    if (f.fish) bits.push("ikan");
+    if (f.wave < 3) bits.push(`gelombang ≤ ${f.wave.toFixed(1)} m`);
+    if (f.wind < 40) bits.push(`angin ≤ ${f.wind} kn`);
+    if (f.score > 0) bits.push(`skor ≥ ${f.score}`);
+    if (f.statuses.size < Object.keys(STATUS_COLORS).length) bits.push("status");
+    const extra = [];
+    if (blocked && blocked.wave) extra.push(`${blocked.wave} tertahan batas gelombang`);
+    if (blocked && blocked.wind) extra.push(`${blocked.wind} tertahan batas angin`);
+    if (!bits.length && !extra.length) return "";
+    const detail = bits.length ? `filter: ${bits.join(", ")}` : "";
+    const tail = [detail, ...extra].filter(Boolean).join(" · ");
+    return `<div class="filter-summary"><span>${visible} dari ${total} spot tampil · ${tail}</span><button type="button" id="reset-filters">Tampilkan semua</button></div>`;
+  }
+
+  function resetFilters() {
+    state.filters.island = "";
+    state.filters.region = "";
+    recToken += 1;
+    state.recSpots = [];
+    state.filters.fish = "";
+    state.filters.statuses = new Set(Object.keys(STATUS_COLORS));
+    state.filters.wave = 3;
+    state.filters.wind = 40;
+    state.filters.score = 0;
+    $("#f-island").value = "";
+    renderRegionSelect($("#f-region"), "");
+    $("#f-fish").value = "";
+    $("#f-wave").value = 3;
+    $("#f-wind").value = 40;
+    $("#f-score").value = 0;
+    $("#f-wave-val").textContent = "3.0 m";
+    $("#f-wind-val").textContent = "40 kn";
+    $("#f-score-val").textContent = "0";
+    $$("#f-status .chip").forEach((chip) => chip.classList.add("on"));
+    drawSpots();
+    renderSpotList();
+  }
+
+  function bindFilterSummary() {
+    const btn = $("#reset-filters");
+    if (btn) btn.addEventListener("click", resetFilters);
+  }
+
+  const LIST_PAGE = 40;
+
+  function spotCardHtml(spot) {
+    return `
       <button class="spot-card" data-spot="${spot.id}">
         <div>
           <h3>${spot.name}</h3>
           <p>${statusBadge(spot.status)} ${spot.bmkg_area ? spot.bmkg_area.name : "–"}</p>
-          <p>Gel ${fmt((spot.window || {}).max_wave_m, "m", 2)} · Angin ${fmt((spot.window || {}).max_wind_kn, "kn", 0)} · ${fmt(spot.depth_m, "m", 0)}${selectedFishText(spot)}</p>
+          <p>Gel ${fmt((spot.window || {}).max_wave_m, "m", 2)} · Angin ${fmt((spot.window || {}).max_wind_kn, "kn", 0)} · ${fmt(spot.depth_m, "m", 0)}${currentShort(spot)}${selectedFishText(spot)}</p>
         </div>
         <div class="score" style="color:${STATUS_COLORS[spot.status] || "#6b7280"}">${spot.score}</div>
-      </button>`
-      )
-      .join("");
+      </button>`;
+  }
+
+  function bindSpotCards() {
+    const list = $("#spot-list");
     list.querySelectorAll("[data-spot]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const spot = state.app.spots.find((s) => s.id === btn.dataset.spot);
+        const spot = (state.app.spots || [])
+          .concat(state.recSpots)
+          .find((s) => s.id === btn.dataset.spot);
         if (spot) openDetail(spot);
       });
     });
+  }
+
+  function renderSpotList(keepLimit = false) {
+    if (!keepLimit) state.listLimit = LIST_PAGE;
+    const list = $("#spot-list");
+    const all = (state.app.spots || []).concat(state.recSpots);
+    const spots = all.filter(spotMatches);
+    const summary = filterSummary(spots.length, all.length, weatherBlocked(all));
+    if (!spots.length) {
+      list.innerHTML =
+        summary +
+        `<p style="font-size:13px;color:#64748b">Tidak ada spot yang cocok dengan filter.</p>`;
+      bindFilterSummary();
+      return;
+    }
+    // Daftar dirender bertahap: ribuan kartu DOM sekaligus membuat HP tersendat.
+    const shown = spots.slice(0, state.listLimit);
+    const more = spots.length - shown.length;
+    list.innerHTML =
+      summary +
+      shown.map(spotCardHtml).join("") +
+      (more > 0
+        ? `<button type="button" id="more-spots" class="more-spots">Muat ${Math.min(
+            LIST_PAGE,
+            more
+          )} lagi · ${more} spot tersisa</button>`
+        : "");
+    bindFilterSummary();
+    const moreBtn = $("#more-spots");
+    if (moreBtn) {
+      moreBtn.addEventListener("click", () => {
+        state.listLimit += LIST_PAGE;
+        renderSpotList(true);
+      });
+    }
+    bindSpotCards();
   }
 
   function escapeHtml(value) {
@@ -672,7 +1221,7 @@
       <p class="fish-note">Perkiraan dari bobot habitat (kedalaman, relief, karang, klorofil, SST) dan data riset spesies. Bukan jaminan tangkapan.</p>`;
   }
 
-  function openDetail(spot) {
+  function openDetail(spot, opts = {}) {
     state.activeSpot = spot;
     $("#spot-list").style.display = "none";
     $("#detail").classList.remove("hidden");
@@ -685,12 +1234,23 @@
       ["Kenaikan relatif", fmt(spot.relative_rise_m, "m")],
       ["Kemiringan", fmt(spot.slope_m, "m")],
       ["Area BMKG", spot.bmkg_area ? `${spot.bmkg_area.name} (${spot.bmkg_area.code})` : "–"],
+      ["Wilayah BMKG", spot.region_name || "–"],
       ["Pelabuhan terdekat", spot.port ? `${spot.port.name} (${spot.port.distance_km} km)` : "–"],
       ["Gelombang maks 72j", fmt((spot.window || {}).max_wave_m, "m", 2)],
       ["Angin maks 72j", fmt((spot.window || {}).max_wind_kn, "kn", 0)],
       ["Gust maks 72j", fmt((spot.window || {}).max_gust_kn, "kn", 0)],
       ["Gel. BMKG area", fmt((spot.window_bmkg || {}).max_wave_m, "m", 2)],
       ["Gel. Open-Meteo", fmt((spot.window_openmeteo || {}).max_wave_m, "m", 2)],
+      ...(spot.window_openmeteo_source && spot.window_openmeteo_source.type === "neighbor"
+        ? [
+            [
+              "Sumber Open-Meteo",
+              `spot terdekat ${escapeHtml(spot.window_openmeteo_source.from_area || spot.window_openmeteo_source.from_id || "-")} · ${fmt(spot.window_openmeteo_source.distance_km, "km", 1)}`,
+            ],
+          ]
+        : []),
+      ["Arus atas (0 m)", currentText(spot.currents && spot.currents.surface)],
+      ["Arus bawah", currentText(spot.currents && spot.currents.bottom, true)],
       ["Skor keamanan", fmt(spot.safety_score)],
       ["Skor habitat", fmt(spot.habitat_score)],
       ["Skor akses", fmt(spot.access_score)],
@@ -702,16 +1262,35 @@
     $("#detail-note").textContent =
       "Spot otomatis adalah kandidat morfologi/OSM, bukan jaminan lokasi ikan. Prakiraan indikatif, bukan untuk navigasi.";
     renderChart(spot);
-    switchTab("spots");
+    if (!opts.keepTab) switchTab("spots");
     openSheet();
   }
 
+  let chartPromise = null;
+  function ensureChart() {
+    // Chart.js (~200 KB) baru dimuat saat detail spot pertama kali dibuka.
+    if (window.Chart) return Promise.resolve();
+    if (!chartPromise) {
+      chartPromise = new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = "vendor/chart.umd.min.js";
+        script.onload = () => resolve();
+        script.onerror = () => {
+          chartPromise = null;
+          reject(new Error("Chart.js gagal dimuat"));
+        };
+        document.head.appendChild(script);
+      });
+    }
+    return chartPromise;
+  }
+
   function renderChart(spot) {
-    if (state.weather) {
+    if (state.weather && window.Chart) {
       drawChart(spot);
       return;
     }
-    ensureWeather()
+    Promise.all([state.weather ? null : ensureWeather(), ensureChart()])
       .then(() => {
         if (state.activeSpot && state.activeSpot.id === spot.id) drawChart(spot);
       })
@@ -719,7 +1298,21 @@
   }
 
   function drawChart(spot) {
-    const series = (state.weather.spots || {})[spot.id] || {};
+    const wrap = $(".chart-wrap");
+    const series = (state.weather.spots || {})[spot.id];
+    if (!series) {
+      // Spot rekomendasi area BMKG tidak punya seri Open-Meteo per titik.
+      if (state.chart) {
+        state.chart.destroy();
+        state.chart = null;
+      }
+      if (wrap) wrap.style.display = "none";
+      renderWeatherInfo(spot, {});
+      $("#detail-note").textContent =
+        "Spot rekomendasi area BMKG: grafik seri 72 jam tidak tersedia; info memakai ringkasan Open-Meteo, arus HYCOM, dan prakiraan BMKG area.";
+      return;
+    }
+    if (wrap) wrap.style.display = "";
     const labels = (series.time || []).map((t) => (t || "").slice(11, 16));
     const ctx = $("#detail-chart");
     if (state.chart) state.chart.destroy();
@@ -753,6 +1346,15 @@
             borderColor: "#ef4444",
             borderDash: [4, 3],
             pointRadius: 0,
+            yAxisID: "y1",
+          },
+          {
+            label: "Arus atas (kn)",
+            data: (series.ocean_current_velocity || []).map(kmhToKn),
+            borderColor: "#06b6d4",
+            borderDash: [5, 3],
+            pointRadius: 0,
+            tension: 0.3,
             yAxisID: "y1",
           },
           {
@@ -802,6 +1404,52 @@
         },
       },
     });
+    renderWeatherInfo(spot, series);
+  }
+
+  function renderWeatherInfo(spot, series) {
+    const box = $("#detail-weather");
+    const cards = [];
+    const area = (state.app.bmkg_areas || []).find(
+      (a) => spot.bmkg_area && a.code === spot.bmkg_area.code
+    );
+    const entry = area ? nearestBmkgEntry(area) : null;
+    if (entry) {
+      const rows = [
+        `${escapeHtml(entry.weather || "–")} · ${fmt(entry.temp_c, "°C", 0)} · RH ${fmt(entry.rh_pct, "%", 0)}`,
+        `💨 Angin ${fmt(entry.wind_speed_kn, "kn", 0)}${entry.wind_from ? " dari " + escapeHtml(entry.wind_from) : ""}${entry.wind_gust_kn != null ? " · gust " + fmt(entry.wind_gust_kn, "kn", 0) : ""}`,
+        `🌊 Gelombang ${fmt(entry.wave_height_m, "m", 1)}${entry.wave_cat ? " (" + escapeHtml(entry.wave_cat) + ")" : ""}`,
+      ];
+      if (entry.current_speed_kn != null) {
+        rows.push(
+          `🧭 Arus ${fmt(entry.current_speed_kn, "kn", 1)}${entry.current_to ? " ke " + escapeHtml(entry.current_to) : ""}`
+        );
+      }
+      const extra = [];
+      if (entry.visibility_km != null) extra.push(`👁 ${fmt(entry.visibility_km, "km", 0)}`);
+      if (entry.tides_m != null) extra.push(`🌗 Pasut ${fmt(entry.tides_m, "m", 1)}`);
+      if (extra.length) rows.push(extra.join(" · "));
+      cards.push(
+        `<div class="wx-card"><div class="wx-head">🌦️ BMKG · ${escapeHtml(area.name || area.code)} <small>${fmtWib(entry.time)}</small></div>${rows
+          .map((row) => `<p>${row}</p>`)
+          .join("")}</div>`
+      );
+    }
+    if (series && series.time && series.time.length) {
+      const i = nearestTimeIndex(series.time);
+      const surfaceKn = series.ocean_current_velocity
+        ? kmhToKn(series.ocean_current_velocity[i])
+        : null;
+      const dir = series.ocean_current_direction ? series.ocean_current_direction[i] : null;
+      cards.push(
+        `<div class="wx-card"><div class="wx-head">🌐 Open-Meteo <small>${fmtWib(series.time[i])}</small></div>
+        <p>Gelombang ${fmt(series.wave_height && series.wave_height[i], "m", 1)} · Angin ${fmt(series.wind_speed && series.wind_speed[i], "kn", 0)} · SST ${fmt(series.sea_surface_temperature && series.sea_surface_temperature[i], "°C", 1)}</p>
+        <p>🧭 Arus atas ${fmt(surfaceKn, "kn", 1)}${dir != null ? " ke " + compassLabel(dir) + " (" + Math.round(dir) + "°)" : ""}</p></div>`
+      );
+    }
+    box.innerHTML = cards.length
+      ? `<h3 class="fish-title">Info cuaca</h3>${cards.join("")}`
+      : "";
   }
 
   function closeDetail() {
@@ -840,8 +1488,9 @@
       "<h3>Keterbatasan</h3>",
       `<p>${meta.disclaimer}</p>`,
       `<p class="warn">${(meta.missing_fields || []).length ? "Data belum tersedia: " + meta.missing_fields.join(", ") : "Semua sumber utama tersedia."}</p>`,
-      "<h3>Garmin</h3>",
-      `<p>${(meta.garmin_files || []).length ? "File GPX: " + meta.garmin_files.join(", ") : "Belum ada file GPX Garmin. Letakkan file .gpx di data/gpx lalu jalankan refresh penuh."}</p>`,
+      ...((meta.garmin_files || []).length
+        ? ["<h3>Garmin</h3>", `<p>File GPX: ${meta.garmin_files.join(", ")}</p>`]
+        : []),
       "<h3>Satelit</h3>",
       `<p>Klorofil: ${satelliteMeta().chlorophyll?.time || "–"}<br>SST: ${satelliteMeta().sst?.time || "–"}<br><small>NASA GIBS, overlay visual.</small></p>`,
       "<h3>Panduan layer</h3>",
@@ -850,6 +1499,9 @@
       "<p><b>Satelit klorofil</b> – sebaran klorofil-a (plankton). Area subur umumnya jadi tempat berkumpulnya ikan kecil dan pemangsanya. Nilai titiknya ikut menaikkan skor habitat.</p>",
       "<p><b>Satelit SST</b> – suhu permukaan laut. Membantu melihat batas massa air dan area hangat/dingin yang disukai ikan. SST di sekitar interval optimal ikut menaikkan skor habitat.</p>",
       "<p><small>Layer GEBCO hanya overlay visual; klorofil &amp; SST juga dipakai di skor habitat. Untuk keputusan memancing tetap pakai tab Spot.</small></p>",
+      "<h3>Arus &amp; info cuaca</h3>",
+      "<p><b>Arus atas</b> (permukaan 0 m) dan <b>arus bawah</b> (kedalaman dasar spot) berasal dari model HYCOM ESPC-D-V02 global 1/12° US Navy via tds.hycom.org. Nilai ditampilkan dalam knot (kn) dengan arah ke mana arus menuju; kurva arus permukaan per jam (Open-Meteo) tampil di grafik tiap spot.</p>",
+      "<p><b>Info cuaca per spot</b> menggabungkan prakiraan BMKG untuk area perairan spot (cuaca, angin, gelombang, arus) dengan kondisi Open-Meteo saat ini. Layer area perairan BMKG bisa dinyalakan lagi lewat tab Layer.</p>",
       "<h3>Kemungkinan ikan</h3>",
       "<p>Di tiap detail spot ada perkiraan spesies yang mungkin ada. Nilainya menggabungkan bobot habitat yang dipakai penilaian spot (kedalaman, kenaikan dasar, karang, klorofil, SST) dengan tabel riset spesies (BMKG · KKP · LIPI · PUSHIDROSAL), lalu disesuaikan dengan musim berjalan.</p>",
       "<p><small>Angka % adalah kecenderungan, bukan jaminan tangkapan. Patuhi aturan KKP, terutama untuk jenis yang dilindungi.</small></p>",
@@ -886,17 +1538,28 @@
       if (document.visibilityState === "visible" && state.geo.target) keepAwake(true);
     });
 
-    const region = $("#f-region");
-    for (const sub of state.app.meta.subregions || []) {
-      const opt = document.createElement("option");
-      opt.value = sub.id;
-      opt.textContent = sub.name;
-      region.appendChild(opt);
-    }
-    region.addEventListener("change", (e) => {
-      state.filters.region = e.target.value;
+    const island = $("#f-island");
+    renderIslandSelect(island, state.filters.island);
+    island.addEventListener("change", async (e) => {
+      state.filters.island = e.target.value;
+      state.filters.region = "";
+      renderRegionSelect($("#f-region"), "");
+      await loadAreaRecommendations();
+      syncSelect($("#f-fish"), fishEntries(), state.filters.fish);
       drawSpots();
       renderSpotList();
+      fitToFilteredSpots();
+    });
+
+    const region = $("#f-region");
+    renderRegionSelect(region, state.filters.region);
+    region.addEventListener("change", async (e) => {
+      state.filters.region = e.target.value;
+      await loadAreaRecommendations();
+      syncSelect($("#f-fish"), fishEntries(), state.filters.fish);
+      drawSpots();
+      renderSpotList();
+      fitToFilteredSpots();
     });
 
     const fishSelect = $("#f-fish");
@@ -968,27 +1631,25 @@
     initMap();
     try {
       state.app = await fetchJson("data/app_data.json");
-      const layerEntries = Object.entries(state.app.layers || {});
-      const layerData = await Promise.all(layerEntries.map(([, path]) => fetchJson(path)));
-      layerEntries.forEach(([name], i) => {
-        state.layers[name] = layerData[i];
-      });
     } catch (err) {
       $("#data-age").textContent = "data belum siap";
       $("#data-age").className = "pill bad";
       $("#spot-list").innerHTML = `<p style="font-size:13px">${err.message}. Jalankan pipeline refresh terlebih dahulu.</p>`;
       return;
     }
-    drawAreas();
-    drawContours();
-    drawReefs();
-    drawPorts();
+    bindUi();
     drawSpots();
     renderSpotList();
     renderInfo();
-    bindUi();
+    setLayerVisibility(); // memuat layer yang terlihat saja (area BMKG default mati)
     updateAgePill();
+    lastMeta = metaSignature(state.app.meta || {});
     setInterval(updateAgePill, 60000);
+    setInterval(pollMeta, POLL_MS);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") pollMeta();
+    });
+    window.addEventListener("online", pollMeta);
     window.__app = state; // used by QC
   }
 

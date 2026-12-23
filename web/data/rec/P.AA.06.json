@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AA.06-1",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.4406,
+  "lat": 0.4272,
+  "depth_m": 22.0,
+  "relative_rise_m": 60.5,
+  "slope_m": 829.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 15.4
+  },
+  "status": "WASPADA",
+  "score": 82.6,
+  "safety_score": 23.8,
+  "habitat_score": 99.6,
+  "access_score": 80.8,
+  "chlorophyll_mg_m3": 0.5085,
+  "sst_c": 29.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 66,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 247.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-2",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.5186,
+  "lat": 0.4272,
+  "depth_m": 60.0,
+  "relative_rise_m": 274.5,
+  "slope_m": 1135.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 23.9
+  },
+  "status": "WASPADA",
+  "score": 81.6,
+  "safety_score": 23.8,
+  "habitat_score": 99.7,
+  "access_score": 70.1,
+  "chlorophyll_mg_m3": 0.5067,
+  "sst_c": 29.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 208.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-3",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.8306,
+  "lat": 0.8952,
+  "depth_m": 37.0,
+  "relative_rise_m": 51.5,
+  "slope_m": 481.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA033",
+   "name": "Pelabuhan Belang",
+   "lon": 124.81516161324,
+   "lat": 0.92033183194,
+   "distance_km": 3.3
+  },
+  "status": "WASPADA",
+  "score": 75.4,
+  "safety_score": 23.8,
+  "habitat_score": 87.2,
+  "access_score": 95.9,
+  "chlorophyll_mg_m3": 0.6769,
+  "sst_c": 28.88,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 64,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.4,
+    "dir_deg": 192.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 191.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-4",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 123.7386,
+  "lat": 0.2712,
+  "depth_m": 79.0,
+  "relative_rise_m": 312.5,
+  "slope_m": 2372.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 64.5
+  },
+  "status": "WASPADA",
+  "score": 72.5,
+  "safety_score": 23.8,
+  "habitat_score": 94.0,
+  "access_score": 19.4,
+  "chlorophyll_mg_m3": 0.3424,
+  "sst_c": 29.8,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 148.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-5",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 123.6606,
+  "lat": 0.2712,
+  "depth_m": 49.0,
+  "relative_rise_m": 73.0,
+  "slope_m": 2192.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AB002",
+   "name": "Pelabuhan Ferry Gorontalo",
+   "lon": 123.070695,
+   "lat": 0.497361,
+   "distance_km": 70.2
+  },
+  "status": "WASPADA",
+  "score": 71.8,
+  "safety_score": 23.8,
+  "habitat_score": 94.0,
+  "access_score": 12.2,
+  "chlorophyll_mg_m3": 0.407,
+  "sst_c": 29.91,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.02,
+    "dir_deg": 214.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-6",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.9086,
+  "lat": 0.9732,
+  "depth_m": 12.0,
+  "relative_rise_m": 39.0,
+  "slope_m": 426.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA033",
+   "name": "Pelabuhan Belang",
+   "lon": 124.81516161324,
+   "lat": 0.92033183194,
+   "distance_km": 11.9
+  },
+  "status": "WASPADA",
+  "score": 71.0,
+  "safety_score": 23.8,
+  "habitat_score": 82.5,
+  "access_score": 85.1,
+  "chlorophyll_mg_m3": 0.8353,
+  "sst_c": 28.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 84,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 62,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.01,
+    "dir_deg": 207.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-7",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.9866,
+  "lat": 1.0512,
+  "depth_m": 65.0,
+  "relative_rise_m": -38.5,
+  "slope_m": 521.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA033",
+   "name": "Pelabuhan Belang",
+   "lon": 124.81516161324,
+   "lat": 0.92033183194,
+   "distance_km": 24.0
+  },
+  "status": "WASPADA",
+  "score": 69.3,
+  "safety_score": 23.8,
+  "habitat_score": 82.2,
+  "access_score": 70.0,
+  "chlorophyll_mg_m3": 0.7751,
+  "sst_c": 28.83,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 45,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 35,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.05,
+    "dir_deg": 72.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-8",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 125.0646,
+  "lat": 1.1292,
+  "depth_m": 41.0,
+  "relative_rise_m": 159.5,
+  "slope_m": 878.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA039",
+   "name": "PPS Bitung (offshore harbour)",
+   "lon": 125.14453189329,
+   "lat": 1.411130467,
+   "distance_km": 32.6
+  },
+  "status": "WASPADA",
+  "score": 64.1,
+  "safety_score": 23.8,
+  "habitat_score": 76.3,
+  "access_score": 59.2,
+  "chlorophyll_mg_m3": 1.1062,
+  "sst_c": 28.86,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 80,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 59,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 14.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 36.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-9",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.5966,
+  "lat": 0.6612,
+  "depth_m": 79.0,
+  "relative_rise_m": -48.5,
+  "slope_m": 900.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA036",
+   "name": "Pelabuhan Kotabunan",
+   "lon": 124.69262097572,
+   "lat": 0.81826487485,
+   "distance_km": 20.5
+  },
+  "status": "WASPADA",
+  "score": 62.1,
+  "safety_score": 23.8,
+  "habitat_score": 71.3,
+  "access_score": 74.4,
+  "chlorophyll_mg_m3": 1.2632,
+  "sst_c": 29.02,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 42,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 30,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.5,
+    "dir_deg": 215.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 221.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-10",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.3626,
+  "lat": 0.4272,
+  "depth_m": 6.0,
+  "relative_rise_m": -6.0,
+  "slope_m": 639.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 7.4
+  },
+  "status": "WASPADA",
+  "score": 59.8,
+  "safety_score": 23.8,
+  "habitat_score": 65.6,
+  "access_score": 90.8,
+  "chlorophyll_mg_m3": 1.0274,
+  "sst_c": 29.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 60,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 48,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.02,
+    "dir_deg": 42.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.04,
+    "dir_deg": 19.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-11",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 125.1426,
+  "lat": 1.3632,
+  "depth_m": 120.0,
+  "relative_rise_m": -110.5,
+  "slope_m": 665.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA039",
+   "name": "PPS Bitung (offshore harbour)",
+   "lon": 125.14453189329,
+   "lat": 1.411130467,
+   "distance_km": 5.3
+  },
+  "status": "WASPADA",
+  "score": 59.7,
+  "safety_score": 23.8,
+  "habitat_score": 65.2,
+  "access_score": 93.4,
+  "chlorophyll_mg_m3": 0.7233,
+  "sst_c": 28.79,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 4,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 170.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 338.0,
+    "depth_m": 90.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-12",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.3626,
+  "lat": 0.3492,
+  "depth_m": 275.0,
+  "relative_rise_m": 98.5,
+  "slope_m": 2054.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 7.8
+  },
+  "status": "WASPADA",
+  "score": 57.9,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 90.2,
+  "chlorophyll_mg_m3": 0.4957,
+  "sst_c": 29.18,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 67.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 254.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-13",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 125.2986,
+  "lat": 1.5192,
+  "depth_m": 132.0,
+  "relative_rise_m": 514.0,
+  "slope_m": 1112.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA043",
+   "name": "Pelabuhan Penyeberangan Bitung",
+   "lon": 125.200217,
+   "lat": 1.441017,
+   "distance_km": 14.0
+  },
+  "status": "WASPADA",
+  "score": 57.3,
+  "safety_score": 23.8,
+  "habitat_score": 63.3,
+  "access_score": 82.5,
+  "chlorophyll_mg_m3": 0.7689,
+  "sst_c": 28.83,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 32,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "hiu_botol",
+    "name": "Hiu Botol",
+    "latin": "Carcharhinus brevipinna",
+    "badge": "rare",
+    "likelihood": 4,
+    "habitat": "Pelagis Dalam",
+    "depth": "20–150 m",
+    "season": "Jun–Agu",
+    "technique": "Rawai"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.78,
+    "dir_deg": 192.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.43,
+    "dir_deg": 162.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-14",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.2846,
+  "lat": 0.2712,
+  "depth_m": 2145.0,
+  "relative_rise_m": 160.5,
+  "slope_m": 1870.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 13.5
+  },
+  "status": "WASPADA",
+  "score": 57.2,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 83.1,
+  "chlorophyll_mg_m3": 0.3679,
+  "sst_c": 29.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.32,
+    "dir_deg": 156.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.56,
+    "dir_deg": 279.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-15",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.4406,
+  "lat": 0.3492,
+  "depth_m": 267.0,
+  "relative_rise_m": 296.0,
+  "slope_m": 2062.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 15.6
+  },
+  "status": "WASPADA",
+  "score": 56.9,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 80.5,
+  "chlorophyll_mg_m3": 0.4746,
+  "sst_c": 29.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.56,
+    "dir_deg": 98.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.48,
+    "dir_deg": 254.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-16",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.2846,
+  "lat": 0.3492,
+  "depth_m": 480.0,
+  "relative_rise_m": -59.5,
+  "slope_m": 1853.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 5.2
+  },
+  "status": "WASPADA",
+  "score": 56.4,
+  "safety_score": 23.8,
+  "habitat_score": 60.4,
+  "access_score": 93.5,
+  "chlorophyll_mg_m3": 0.5125,
+  "sst_c": 29.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.03,
+    "dir_deg": 245.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 225.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-17",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.2066,
+  "lat": 0.3492,
+  "depth_m": 566.0,
+  "relative_rise_m": -19.5,
+  "slope_m": 1767.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 12.0
+  },
+  "status": "WASPADA",
+  "score": 56.0,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 85.0,
+  "chlorophyll_mg_m3": 0.4731,
+  "sst_c": 29.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 311.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-18",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.5186,
+  "lat": 0.3492,
+  "depth_m": 851.0,
+  "relative_rise_m": 27.5,
+  "slope_m": 1478.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 24.0
+  },
+  "status": "WASPADA",
+  "score": 55.9,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 70.0,
+  "chlorophyll_mg_m3": 0.4611,
+  "sst_c": 29.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.56,
+    "dir_deg": 98.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.48,
+    "dir_deg": 254.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-19",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.3626,
+  "lat": 0.2712,
+  "depth_m": 2278.0,
+  "relative_rise_m": -41.0,
+  "slope_m": 2011.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 14.7
+  },
+  "status": "WASPADA",
+  "score": 55.6,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 81.6,
+  "chlorophyll_mg_m3": 0.4394,
+  "sst_c": 29.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 130.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.6,
+    "dir_deg": 273.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-20",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.9866,
+  "lat": 0.9732,
+  "depth_m": 154.0,
+  "relative_rise_m": 74.0,
+  "slope_m": 434.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA033",
+   "name": "Pelabuhan Belang",
+   "lon": 124.81516161324,
+   "lat": 0.92033183194,
+   "distance_km": 19.9
+  },
+  "status": "WASPADA",
+  "score": 55.5,
+  "safety_score": 23.8,
+  "habitat_score": 61.8,
+  "access_score": 75.1,
+  "chlorophyll_mg_m3": 0.6712,
+  "sst_c": 28.83,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 33,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.19,
+    "dir_deg": 351.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 180.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-21",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.2066,
+  "lat": 0.2712,
+  "depth_m": 2333.0,
+  "relative_rise_m": -193.5,
+  "slope_m": 1853.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 17.3
+  },
+  "status": "WASPADA",
+  "score": 55.3,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 78.4,
+  "chlorophyll_mg_m3": 0.4421,
+  "sst_c": 29.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.21,
+    "dir_deg": 160.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.62,
+    "dir_deg": 277.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-22",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.4406,
+  "lat": 0.2712,
+  "depth_m": 2329.0,
+  "relative_rise_m": -70.5,
+  "slope_m": 2062.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 20.0
+  },
+  "status": "WASPADA",
+  "score": 55.0,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 75.0,
+  "chlorophyll_mg_m3": 0.4243,
+  "sst_c": 29.17,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.57,
+    "dir_deg": 116.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.6,
+    "dir_deg": 267.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-23",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.1286,
+  "lat": 0.3492,
+  "depth_m": 613.0,
+  "relative_rise_m": -333.5,
+  "slope_m": 1720.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 20.3
+  },
+  "status": "WASPADA",
+  "score": 54.9,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 74.6,
+  "chlorophyll_mg_m3": 0.4801,
+  "sst_c": 29.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.16,
+    "dir_deg": 296.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 203.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-24",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.5966,
+  "lat": 0.3492,
+  "depth_m": 1195.0,
+  "relative_rise_m": 581.0,
+  "slope_m": 1156.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 32.6
+  },
+  "status": "WASPADA",
+  "score": 54.8,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 59.2,
+  "chlorophyll_mg_m3": 0.4263,
+  "sst_c": 29.16,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.65,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.65,
+    "dir_deg": 236.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-25",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.1286,
+  "lat": 0.2712,
+  "depth_m": 2134.0,
+  "relative_rise_m": -96.0,
+  "slope_m": 2141.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 23.8
+  },
+  "status": "WASPADA",
+  "score": 54.5,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 70.2,
+  "chlorophyll_mg_m3": 0.4786,
+  "sst_c": 29.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.13,
+    "dir_deg": 131.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 279.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-26",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.0506,
+  "lat": 0.1932,
+  "depth_m": 2759.0,
+  "relative_rise_m": 94.5,
+  "slope_m": 1408.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 36.0
+  },
+  "status": "WASPADA",
+  "score": 54.4,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 55.0,
+  "chlorophyll_mg_m3": 0.384,
+  "sst_c": 29.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.28,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.55,
+    "dir_deg": 272.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-27",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 123.9726,
+  "lat": 0.2712,
+  "depth_m": 1351.0,
+  "relative_rise_m": 355.5,
+  "slope_m": 1482.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 39.4
+  },
+  "status": "WASPADA",
+  "score": 53.9,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 50.8,
+  "chlorophyll_mg_m3": 0.3784,
+  "sst_c": 29.3,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.17,
+    "dir_deg": 114.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 277.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-28",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 124.1286,
+  "lat": 0.1932,
+  "depth_m": 2994.0,
+  "relative_rise_m": -60.0,
+  "slope_m": 1251.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 29.6
+  },
+  "status": "WASPADA",
+  "score": 53.8,
+  "safety_score": 23.8,
+  "habitat_score": 61.0,
+  "access_score": 63.0,
+  "chlorophyll_mg_m3": 0.4137,
+  "sst_c": 29.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.25,
+    "dir_deg": 116.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.61,
+    "dir_deg": 276.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-29",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 125.2206,
+  "lat": 1.5972,
+  "depth_m": 676.0,
+  "relative_rise_m": -626.5,
+  "slope_m": 1047.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA043",
+   "name": "Pelabuhan Penyeberangan Bitung",
+   "lon": 125.200217,
+   "lat": 1.441017,
+   "distance_km": 17.5
+  },
+  "status": "WASPADA",
+  "score": 53.7,
+  "safety_score": 23.8,
+  "habitat_score": 58.7,
+  "access_score": 78.1,
+  "chlorophyll_mg_m3": 0.5547,
+  "sst_c": 28.87,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.52,
+    "dir_deg": 180.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 181.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AA.06-30",
+  "name": "Rekomendasi Perairan Selatan Sulawesi Utara #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-aa",
+  "region_name": "Sulawesi Utara",
+  "lon": 123.9726,
+  "lat": 0.1932,
+  "depth_m": 2713.0,
+  "relative_rise_m": 83.0,
+  "slope_m": 1362.0,
+  "bmkg_area": {
+   "code": "P.AA.06",
+   "name": "Perairan Selatan Sulawesi Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AA038",
+   "name": "Pelabuhan Torosik",
+   "lon": 124.30644950605,
+   "lat": 0.39100537442,
+   "distance_km": 43.1
+  },
+  "status": "WASPADA",
+  "score": 53.5,
+  "safety_score": 23.8,
+  "habitat_score": 63.0,
+  "access_score": 46.1,
+  "chlorophyll_mg_m3": 0.3912,
+  "sst_c": 29.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.5,
+   "mean_wave_m": 1.3307692307692307,
+   "max_wind_kn": 10,
+   "max_gust_kn": 25,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 135.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 283.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.N.02-1",
+  "name": "Rekomendasi Perairan Bantul #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2426,
+  "lat": -8.114,
+  "depth_m": 79.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 24.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.3,
+  "safety_score": 21.8,
+  "habitat_score": 65.7,
+  "access_score": 69.6,
+  "chlorophyll_mg_m3": 1.6271,
+  "sst_c": 29.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 41,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 29,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.15,
+    "dir_deg": 119.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.6,
+    "dir_deg": 113.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-2",
+  "name": "Rekomendasi Perairan Bantul #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2426,
+  "lat": -8.1014,
+  "depth_m": 61.0,
+  "relative_rise_m": -9.0,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 24.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.3,
+  "safety_score": 21.8,
+  "habitat_score": 65.7,
+  "access_score": 69.8,
+  "chlorophyll_mg_m3": 1.6271,
+  "sst_c": 29.97,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 42,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.15,
+    "dir_deg": 119.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.85,
+    "dir_deg": 109.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-3",
+  "name": "Rekomendasi Perairan Bantul #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2426,
+  "lat": -8.0888,
+  "depth_m": 50.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 24.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.3,
+  "safety_score": 21.8,
+  "habitat_score": 65.7,
+  "access_score": 69.8,
+  "chlorophyll_mg_m3": 1.6271,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.55,
+    "dir_deg": 111.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-4",
+  "name": "Rekomendasi Perairan Bantul #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2301,
+  "lat": -8.0888,
+  "depth_m": 70.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 24.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.2,
+  "safety_score": 21.8,
+  "habitat_score": 65.7,
+  "access_score": 68.9,
+  "chlorophyll_mg_m3": 1.6271,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 41,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 29,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 106.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-5",
+  "name": "Rekomendasi Perairan Bantul #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1673,
+  "lat": -8.0888,
+  "depth_m": 47.0,
+  "relative_rise_m": 15.0,
+  "slope_m": 22.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 21.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 56.8,
+  "safety_score": 21.8,
+  "habitat_score": 64.4,
+  "access_score": 73.5,
+  "chlorophyll_mg_m3": 1.8858,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.01,
+    "dir_deg": 115.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-6",
+  "name": "Rekomendasi Perairan Bantul #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1673,
+  "lat": -8.1014,
+  "depth_m": 62.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 37.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 22.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 56.2,
+  "safety_score": 21.8,
+  "habitat_score": 63.8,
+  "access_score": 71.9,
+  "chlorophyll_mg_m3": 1.8858,
+  "sst_c": 29.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 44,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 41,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.95,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.96,
+    "dir_deg": 101.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-7",
+  "name": "Rekomendasi Perairan Bantul #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2301,
+  "lat": -8.0386,
+  "depth_m": 56.0,
+  "relative_rise_m": 21.0,
+  "slope_m": 93.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 20.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.9,
+  "safety_score": 21.8,
+  "habitat_score": 63.1,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 1.9991,
+  "sst_c": 29.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-8",
+  "name": "Rekomendasi Perairan Bantul #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1673,
+  "lat": -8.0763,
+  "depth_m": 38.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 16.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 19.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.9,
+  "safety_score": 21.8,
+  "habitat_score": 62.9,
+  "access_score": 75.1,
+  "chlorophyll_mg_m3": 1.9789,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.12,
+    "dir_deg": 116.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-9",
+  "name": "Rekomendasi Perairan Bantul #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1799,
+  "lat": -8.0888,
+  "depth_m": 54.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 21.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.3,
+  "safety_score": 21.8,
+  "habitat_score": 62.4,
+  "access_score": 72.8,
+  "chlorophyll_mg_m3": 1.8858,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.95,
+    "dir_deg": 112.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-10",
+  "name": "Rekomendasi Perairan Bantul #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1799,
+  "lat": -8.1014,
+  "depth_m": 69.0,
+  "relative_rise_m": -7.0,
+  "slope_m": 27.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 23.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.2,
+  "safety_score": 21.8,
+  "habitat_score": 62.4,
+  "access_score": 71.2,
+  "chlorophyll_mg_m3": 1.8858,
+  "sst_c": 29.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.95,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.96,
+    "dir_deg": 101.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-11",
+  "name": "Rekomendasi Perairan Bantul #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1799,
+  "lat": -8.0512,
+  "depth_m": 76.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 18.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.0,
+  "safety_score": 21.8,
+  "habitat_score": 61.3,
+  "access_score": 77.2,
+  "chlorophyll_mg_m3": 1.9789,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.16,
+    "dir_deg": 102.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 97.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-12",
+  "name": "Rekomendasi Perairan Bantul #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1799,
+  "lat": -8.0637,
+  "depth_m": 48.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 19.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.8,
+  "safety_score": 21.8,
+  "habitat_score": 61.3,
+  "access_score": 75.8,
+  "chlorophyll_mg_m3": 1.9789,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.01,
+    "dir_deg": 115.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-13",
+  "name": "Rekomendasi Perairan Bantul #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1924,
+  "lat": -8.0637,
+  "depth_m": 78.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 20.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.8,
+  "safety_score": 21.8,
+  "habitat_score": 61.3,
+  "access_score": 74.8,
+  "chlorophyll_mg_m3": 1.9789,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 99.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-14",
+  "name": "Rekomendasi Perairan Bantul #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2301,
+  "lat": -8.0009,
+  "depth_m": 48.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 18.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.8,
+  "safety_score": 21.8,
+  "habitat_score": 61.1,
+  "access_score": 76.9,
+  "chlorophyll_mg_m3": 1.9991,
+  "sst_c": 29.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 180.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-15",
+  "name": "Rekomendasi Perairan Bantul #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1799,
+  "lat": -8.0763,
+  "depth_m": 46.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 20.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.7,
+  "safety_score": 21.8,
+  "habitat_score": 61.3,
+  "access_score": 74.2,
+  "chlorophyll_mg_m3": 1.9789,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.01,
+    "dir_deg": 115.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-16",
+  "name": "Rekomendasi Perairan Bantul #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2301,
+  "lat": -8.0135,
+  "depth_m": 73.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 19.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.7,
+  "safety_score": 21.8,
+  "habitat_score": 61.1,
+  "access_score": 76.0,
+  "chlorophyll_mg_m3": 1.9991,
+  "sst_c": 29.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 180.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-17",
+  "name": "Rekomendasi Perairan Bantul #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1924,
+  "lat": -8.0763,
+  "depth_m": 76.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 21.3
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.6,
+  "safety_score": 21.8,
+  "habitat_score": 61.3,
+  "access_score": 73.4,
+  "chlorophyll_mg_m3": 1.9789,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.13,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.54,
+    "dir_deg": 99.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-18",
+  "name": "Rekomendasi Perairan Bantul #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2301,
+  "lat": -8.026,
+  "depth_m": 77.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 20.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.6,
+  "safety_score": 21.8,
+  "habitat_score": 61.1,
+  "access_score": 75.0,
+  "chlorophyll_mg_m3": 1.9991,
+  "sst_c": 29.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-19",
+  "name": "Rekomendasi Perairan Bantul #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2426,
+  "lat": -8.026,
+  "depth_m": 30.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 21.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.5,
+  "safety_score": 21.8,
+  "habitat_score": 61.1,
+  "access_score": 73.6,
+  "chlorophyll_mg_m3": 1.9991,
+  "sst_c": 29.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-20",
+  "name": "Rekomendasi Perairan Bantul #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2426,
+  "lat": -8.0386,
+  "depth_m": 36.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 13.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 22.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.4,
+  "safety_score": 21.8,
+  "habitat_score": 61.1,
+  "access_score": 72.5,
+  "chlorophyll_mg_m3": 1.9991,
+  "sst_c": 29.94,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-21",
+  "name": "Rekomendasi Perairan Bantul #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.1547,
+  "lat": -8.1014,
+  "depth_m": 69.0,
+  "relative_rise_m": -7.0,
+  "slope_m": 30.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 21.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.3,
+  "safety_score": 21.8,
+  "habitat_score": 61.0,
+  "access_score": 72.6,
+  "chlorophyll_mg_m3": 2.0009,
+  "sst_c": 29.98,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 28,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.95,
+    "dir_deg": 111.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.96,
+    "dir_deg": 101.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-22",
+  "name": "Rekomendasi Perairan Bantul #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2552,
+  "lat": -8.0637,
+  "depth_m": 33.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 23.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.9,
+  "safety_score": 21.8,
+  "habitat_score": 60.6,
+  "access_score": 71.0,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.08,
+    "dir_deg": 122.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-23",
+  "name": "Rekomendasi Perairan Bantul #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.205,
+  "lat": -7.9884,
+  "depth_m": 64.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 15.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.8,
+  "safety_score": 21.8,
+  "habitat_score": 59.1,
+  "access_score": 80.8,
+  "chlorophyll_mg_m3": 2.1813,
+  "sst_c": 29.92,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 39,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 103.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 180.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-24",
+  "name": "Rekomendasi Perairan Bantul #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2552,
+  "lat": -8.0763,
+  "depth_m": 36.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 23.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.5,
+  "safety_score": 21.8,
+  "habitat_score": 60.0,
+  "access_score": 71.2,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.92,
+    "dir_deg": 118.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-25",
+  "name": "Rekomendasi Perairan Bantul #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2552,
+  "lat": -8.0512,
+  "depth_m": 44.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 25.0,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 23.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.4,
+  "safety_score": 21.8,
+  "habitat_score": 60.0,
+  "access_score": 70.8,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-26",
+  "name": "Rekomendasi Perairan Bantul #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2803,
+  "lat": -8.0763,
+  "depth_m": 57.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 20.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.1,
+  "safety_score": 21.8,
+  "habitat_score": 59.0,
+  "access_score": 74.8,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.85,
+    "dir_deg": 118.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 90.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-27",
+  "name": "Rekomendasi Perairan Bantul #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2803,
+  "lat": -8.0637,
+  "depth_m": 54.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 20.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.1,
+  "safety_score": 21.8,
+  "habitat_score": 59.0,
+  "access_score": 74.5,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.85,
+    "dir_deg": 118.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 90.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-28",
+  "name": "Rekomendasi Perairan Bantul #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2678,
+  "lat": -8.0763,
+  "depth_m": 44.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 21.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.0,
+  "safety_score": 21.8,
+  "habitat_score": 59.0,
+  "access_score": 73.0,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.77,
+    "dir_deg": 115.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-29",
+  "name": "Rekomendasi Perairan Bantul #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2175,
+  "lat": -8.0512,
+  "depth_m": 65.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN003",
+   "name": "Pelabuhan PP Adikarto",
+   "lon": 110.085781254,
+   "lat": -7.916327834,
+   "distance_km": 20.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.0,
+  "safety_score": 21.8,
+  "habitat_score": 58.9,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 2.2046,
+  "sst_c": 29.95,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 39,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 30,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 110.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.N.02-30",
+  "name": "Rekomendasi Perairan Bantul #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-n",
+  "region_name": "DI Yogyakarta",
+  "lon": 110.2678,
+  "lat": -8.0637,
+  "depth_m": 44.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.N.02",
+   "name": "Perairan Bantul",
+   "slug": null
+  },
+  "port": {
+   "code": "XN002",
+   "name": "Pelabuhan PPP Gesing",
+   "lon": 110.462590061,
+   "lat": -8.098704441,
+   "distance_km": 21.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.9,
+  "safety_score": 21.8,
+  "habitat_score": 59.0,
+  "access_score": 72.8,
+  "chlorophyll_mg_m3": 2.1907,
+  "sst_c": 29.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7564102564102564,
+   "max_wind_kn": 8,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 113.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.77,
+    "dir_deg": 115.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

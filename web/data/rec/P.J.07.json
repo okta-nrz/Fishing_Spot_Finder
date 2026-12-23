@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.J.07-1",
+  "name": "Rekomendasi Perairan Cirebon #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8941,
+  "lat": -6.582,
+  "depth_m": 13.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 14.6
+  },
+  "status": "WASPADA",
+  "score": 63.2,
+  "safety_score": 39.5,
+  "habitat_score": 67.3,
+  "access_score": 81.8,
+  "chlorophyll_mg_m3": 1.2769,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-2",
+  "name": "Rekomendasi Perairan Cirebon #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.878,
+  "lat": -6.582,
+  "depth_m": 15.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 15.3
+  },
+  "status": "WASPADA",
+  "score": 62.8,
+  "safety_score": 39.5,
+  "habitat_score": 66.9,
+  "access_score": 80.9,
+  "chlorophyll_mg_m3": 1.2769,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-3",
+  "name": "Rekomendasi Perairan Cirebon #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8941,
+  "lat": -6.5659,
+  "depth_m": 12.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 16.3
+  },
+  "status": "WASPADA",
+  "score": 62.7,
+  "safety_score": 39.5,
+  "habitat_score": 66.9,
+  "access_score": 79.6,
+  "chlorophyll_mg_m3": 1.2769,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 47.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 110.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-4",
+  "name": "Rekomendasi Perairan Cirebon #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.878,
+  "lat": -6.5659,
+  "depth_m": 15.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 16.9
+  },
+  "status": "WASPADA",
+  "score": 62.6,
+  "safety_score": 39.5,
+  "habitat_score": 66.9,
+  "access_score": 78.9,
+  "chlorophyll_mg_m3": 1.2769,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 47.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 147.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-5",
+  "name": "Rekomendasi Perairan Cirebon #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.878,
+  "lat": -6.5981,
+  "depth_m": 12.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 13.6
+  },
+  "status": "WASPADA",
+  "score": 60.9,
+  "safety_score": 39.5,
+  "habitat_score": 63.9,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 1.4976,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 75,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-6",
+  "name": "Rekomendasi Perairan Cirebon #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8941,
+  "lat": -6.5981,
+  "depth_m": 15.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 12.9
+  },
+  "status": "WASPADA",
+  "score": 60.7,
+  "safety_score": 39.5,
+  "habitat_score": 63.4,
+  "access_score": 83.9,
+  "chlorophyll_mg_m3": 1.4976,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 75,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-7",
+  "name": "Rekomendasi Perairan Cirebon #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8941,
+  "lat": -6.6142,
+  "depth_m": 16.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 11.3
+  },
+  "status": "WASPADA",
+  "score": 60.6,
+  "safety_score": 39.5,
+  "habitat_score": 63.0,
+  "access_score": 85.9,
+  "chlorophyll_mg_m3": 1.4976,
+  "sst_c": 31.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-8",
+  "name": "Rekomendasi Perairan Cirebon #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.878,
+  "lat": -6.6142,
+  "depth_m": 12.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 12.1
+  },
+  "status": "WASPADA",
+  "score": 60.5,
+  "safety_score": 39.5,
+  "habitat_score": 63.0,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 1.4976,
+  "sst_c": 31.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-9",
+  "name": "Rekomendasi Perairan Cirebon #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8619,
+  "lat": -6.582,
+  "depth_m": 16.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 16.1
+  },
+  "status": "WASPADA",
+  "score": 58.4,
+  "safety_score": 39.5,
+  "habitat_score": 60.7,
+  "access_score": 79.9,
+  "chlorophyll_mg_m3": 1.6859,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-10",
+  "name": "Rekomendasi Perairan Cirebon #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8457,
+  "lat": -6.582,
+  "depth_m": 15.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 17.0
+  },
+  "status": "WASPADA",
+  "score": 58.3,
+  "safety_score": 39.5,
+  "habitat_score": 60.8,
+  "access_score": 78.8,
+  "chlorophyll_mg_m3": 1.6859,
+  "sst_c": 31.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-11",
+  "name": "Rekomendasi Perairan Cirebon #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8619,
+  "lat": -6.5659,
+  "depth_m": 18.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 17.6
+  },
+  "status": "WASPADA",
+  "score": 58.2,
+  "safety_score": 39.5,
+  "habitat_score": 60.7,
+  "access_score": 78.0,
+  "chlorophyll_mg_m3": 1.6859,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 47.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 147.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-12",
+  "name": "Rekomendasi Perairan Cirebon #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8457,
+  "lat": -6.5659,
+  "depth_m": 16.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 18.5
+  },
+  "status": "WASPADA",
+  "score": 58.1,
+  "safety_score": 39.5,
+  "habitat_score": 60.8,
+  "access_score": 76.9,
+  "chlorophyll_mg_m3": 1.6859,
+  "sst_c": 31.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 47.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 147.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-13",
+  "name": "Rekomendasi Perairan Cirebon #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8619,
+  "lat": -6.5981,
+  "depth_m": 14.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 14.5
+  },
+  "status": "WASPADA",
+  "score": 57.9,
+  "safety_score": 39.5,
+  "habitat_score": 59.7,
+  "access_score": 81.9,
+  "chlorophyll_mg_m3": 1.7697,
+  "sst_c": 31.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-14",
+  "name": "Rekomendasi Perairan Cirebon #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8619,
+  "lat": -6.6142,
+  "depth_m": 11.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 13.1
+  },
+  "status": "WASPADA",
+  "score": 57.8,
+  "safety_score": 39.5,
+  "habitat_score": 59.4,
+  "access_score": 83.6,
+  "chlorophyll_mg_m3": 1.7697,
+  "sst_c": 31.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 104.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-15",
+  "name": "Rekomendasi Perairan Cirebon #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8457,
+  "lat": -6.5981,
+  "depth_m": 13.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 15.6
+  },
+  "status": "WASPADA",
+  "score": 57.7,
+  "safety_score": 39.5,
+  "habitat_score": 59.7,
+  "access_score": 80.5,
+  "chlorophyll_mg_m3": 1.7697,
+  "sst_c": 31.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-16",
+  "name": "Rekomendasi Perairan Cirebon #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8457,
+  "lat": -6.6142,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 14.2
+  },
+  "status": "WASPADA",
+  "score": 57.6,
+  "safety_score": 39.5,
+  "habitat_score": 59.3,
+  "access_score": 82.2,
+  "chlorophyll_mg_m3": 1.7697,
+  "sst_c": 31.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 56.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 104.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-17",
+  "name": "Rekomendasi Perairan Cirebon #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8296,
+  "lat": -6.5497,
+  "depth_m": 14.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 21.0
+  },
+  "status": "WASPADA",
+  "score": 57.4,
+  "safety_score": 39.5,
+  "habitat_score": 60.2,
+  "access_score": 73.8,
+  "chlorophyll_mg_m3": 1.781,
+  "sst_c": 31.52,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-18",
+  "name": "Rekomendasi Perairan Cirebon #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8296,
+  "lat": -6.582,
+  "depth_m": 11.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 18.1
+  },
+  "status": "WASPADA",
+  "score": 57.4,
+  "safety_score": 39.5,
+  "habitat_score": 59.7,
+  "access_score": 77.4,
+  "chlorophyll_mg_m3": 1.781,
+  "sst_c": 31.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 85.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-19",
+  "name": "Rekomendasi Perairan Cirebon #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8135,
+  "lat": -6.5497,
+  "depth_m": 11.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 22.0
+  },
+  "status": "WASPADA",
+  "score": 57.3,
+  "safety_score": 39.5,
+  "habitat_score": 60.2,
+  "access_score": 72.5,
+  "chlorophyll_mg_m3": 1.781,
+  "sst_c": 31.52,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-20",
+  "name": "Rekomendasi Perairan Cirebon #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8296,
+  "lat": -6.5659,
+  "depth_m": 12.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 19.5
+  },
+  "status": "WASPADA",
+  "score": 57.2,
+  "safety_score": 39.5,
+  "habitat_score": 59.6,
+  "access_score": 75.6,
+  "chlorophyll_mg_m3": 1.781,
+  "sst_c": 31.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-21",
+  "name": "Rekomendasi Perairan Cirebon #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7974,
+  "lat": -6.5497,
+  "depth_m": 12.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 23.1
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 39.5,
+  "habitat_score": 60.1,
+  "access_score": 71.1,
+  "chlorophyll_mg_m3": 1.781,
+  "sst_c": 31.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-22",
+  "name": "Rekomendasi Perairan Cirebon #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8941,
+  "lat": -6.6303,
+  "depth_m": 11.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 9.6
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 39.5,
+  "habitat_score": 57.7,
+  "access_score": 88.0,
+  "chlorophyll_mg_m3": 1.8925,
+  "sst_c": 31.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 59.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 85.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-23",
+  "name": "Rekomendasi Perairan Cirebon #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7974,
+  "lat": -6.5659,
+  "depth_m": 10.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 21.8
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 39.5,
+  "habitat_score": 59.8,
+  "access_score": 72.8,
+  "chlorophyll_mg_m3": 1.781,
+  "sst_c": 31.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-24",
+  "name": "Rekomendasi Perairan Cirebon #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8296,
+  "lat": -6.5981,
+  "depth_m": 11.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 16.7
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 39.5,
+  "habitat_score": 58.9,
+  "access_score": 79.1,
+  "chlorophyll_mg_m3": 1.8368,
+  "sst_c": 31.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 85.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-25",
+  "name": "Rekomendasi Perairan Cirebon #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.8296,
+  "lat": -6.6142,
+  "depth_m": 10.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XL001",
+   "name": "Pelabuhan Kluwut (Brebes)",
+   "lon": 108.93383927957,
+   "lat": -6.70746310867,
+   "distance_km": 15.5
+  },
+  "status": "WASPADA",
+  "score": 56.9,
+  "safety_score": 39.5,
+  "habitat_score": 58.5,
+  "access_score": 80.6,
+  "chlorophyll_mg_m3": 1.8368,
+  "sst_c": 31.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 85.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-26",
+  "name": "Rekomendasi Perairan Cirebon #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7651,
+  "lat": -6.5497,
+  "depth_m": 10.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ024",
+   "name": "Pelabuhan Kejawanan (Cirebon)",
+   "lon": 108.63315241026,
+   "lat": -6.69902547103,
+   "distance_km": 22.1
+  },
+  "status": "WASPADA",
+  "score": 55.5,
+  "safety_score": 39.5,
+  "habitat_score": 57.7,
+  "access_score": 72.4,
+  "chlorophyll_mg_m3": 1.9851,
+  "sst_c": 31.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-27",
+  "name": "Rekomendasi Perairan Cirebon #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7812,
+  "lat": -6.582,
+  "depth_m": 14.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ024",
+   "name": "Pelabuhan Kejawanan (Cirebon)",
+   "lon": 108.63315241026,
+   "lat": -6.69902547103,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 55.5,
+  "safety_score": 39.5,
+  "habitat_score": 57.4,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 1.9851,
+  "sst_c": 31.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 74.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 85.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-28",
+  "name": "Rekomendasi Perairan Cirebon #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7651,
+  "lat": -6.5659,
+  "depth_m": 10.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ024",
+   "name": "Pelabuhan Kejawanan (Cirebon)",
+   "lon": 108.63315241026,
+   "lat": -6.69902547103,
+   "distance_km": 20.8
+  },
+  "status": "WASPADA",
+  "score": 55.5,
+  "safety_score": 39.5,
+  "habitat_score": 57.4,
+  "access_score": 74.0,
+  "chlorophyll_mg_m3": 1.9851,
+  "sst_c": 31.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-29",
+  "name": "Rekomendasi Perairan Cirebon #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7812,
+  "lat": -6.5497,
+  "depth_m": 17.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ024",
+   "name": "Pelabuhan Kejawanan (Cirebon)",
+   "lon": 108.63315241026,
+   "lat": -6.69902547103,
+   "distance_km": 23.3
+  },
+  "status": "WASPADA",
+  "score": 55.4,
+  "safety_score": 39.5,
+  "habitat_score": 57.7,
+  "access_score": 70.9,
+  "chlorophyll_mg_m3": 1.9851,
+  "sst_c": 31.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.J.07-30",
+  "name": "Rekomendasi Perairan Cirebon #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-j",
+  "region_name": "DKI Jakarta & Jawa Barat",
+  "lon": 108.7812,
+  "lat": -6.5659,
+  "depth_m": 16.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.J.07",
+   "name": "Perairan Cirebon",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ024",
+   "name": "Pelabuhan Kejawanan (Cirebon)",
+   "lon": 108.63315241026,
+   "lat": -6.69902547103,
+   "distance_km": 22.1
+  },
+  "status": "WASPADA",
+  "score": 55.3,
+  "safety_score": 39.5,
+  "habitat_score": 57.4,
+  "access_score": 72.4,
+  "chlorophyll_mg_m3": 1.9851,
+  "sst_c": 31.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.1,
+   "mean_wave_m": 0.5743589743589743,
+   "max_wind_kn": 9,
+   "max_gust_kn": 22,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.31,
+    "dir_deg": 79.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 94.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

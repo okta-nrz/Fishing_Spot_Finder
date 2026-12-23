@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.I.01-1",
+  "name": "Rekomendasi Perairan Utara Tangerang #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.8845,
+  "depth_m": 24.0,
+  "relative_rise_m": 12.0,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ010",
+   "name": "Pelabuhan P. Tidung",
+   "lon": 106.49963,
+   "lat": -5.7995,
+   "distance_km": 12.4
+  },
+  "status": "WASPADA",
+  "score": 75.2,
+  "safety_score": 35.0,
+  "habitat_score": 85.3,
+  "access_score": 84.5,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 303.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 253.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-2",
+  "name": "Rekomendasi Perairan Utara Tangerang #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.8699,
+  "depth_m": 36.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ010",
+   "name": "Pelabuhan P. Tidung",
+   "lon": 106.49963,
+   "lat": -5.7995,
+   "distance_km": 11.2
+  },
+  "status": "WASPADA",
+  "score": 74.9,
+  "safety_score": 35.0,
+  "habitat_score": 84.7,
+  "access_score": 86.0,
+  "chlorophyll_mg_m3": 0.6788,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 303.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 267.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-3",
+  "name": "Rekomendasi Perairan Utara Tangerang #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.8553,
+  "depth_m": 51.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ010",
+   "name": "Pelabuhan P. Tidung",
+   "lon": 106.49963,
+   "lat": -5.7995,
+   "distance_km": 10.2
+  },
+  "status": "WASPADA",
+  "score": 74.9,
+  "safety_score": 35.0,
+  "habitat_score": 84.5,
+  "access_score": 87.2,
+  "chlorophyll_mg_m3": 0.6788,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 86,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.12,
+    "dir_deg": 312.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 247.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-4",
+  "name": "Rekomendasi Perairan Utara Tangerang #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.9138,
+  "depth_m": 17.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 11.3
+  },
+  "status": "WASPADA",
+  "score": 74.4,
+  "safety_score": 35.0,
+  "habitat_score": 84.0,
+  "access_score": 85.9,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 303.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 258.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-5",
+  "name": "Rekomendasi Perairan Utara Tangerang #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4563,
+  "lat": -5.9138,
+  "depth_m": 12.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 10.9
+  },
+  "status": "WASPADA",
+  "score": 74.2,
+  "safety_score": 35.0,
+  "habitat_score": 83.6,
+  "access_score": 86.4,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 261.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 255.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-6",
+  "name": "Rekomendasi Perairan Utara Tangerang #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.8992,
+  "depth_m": 19.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI006",
+   "name": "Pelabuhan Lontar",
+   "lon": 106.31204708843,
+   "lat": -5.90615696443,
+   "distance_km": 12.7
+  },
+  "status": "WASPADA",
+  "score": 74.0,
+  "safety_score": 35.0,
+  "habitat_score": 83.7,
+  "access_score": 84.1,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.33,
+    "dir_deg": 303.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 259.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-7",
+  "name": "Rekomendasi Perairan Utara Tangerang #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -5.9138,
+  "depth_m": 21.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 11.0
+  },
+  "status": "WASPADA",
+  "score": 74.0,
+  "safety_score": 35.0,
+  "habitat_score": 83.4,
+  "access_score": 86.2,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 261.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 270.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-8",
+  "name": "Rekomendasi Perairan Utara Tangerang #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -5.8845,
+  "depth_m": 19.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ010",
+   "name": "Pelabuhan P. Tidung",
+   "lon": 106.49963,
+   "lat": -5.7995,
+   "distance_km": 11.4
+  },
+  "status": "WASPADA",
+  "score": 73.9,
+  "safety_score": 35.0,
+  "habitat_score": 83.3,
+  "access_score": 85.8,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 273.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 249.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-9",
+  "name": "Rekomendasi Perairan Utara Tangerang #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -5.8992,
+  "depth_m": 15.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 12.6
+  },
+  "status": "WASPADA",
+  "score": 73.7,
+  "safety_score": 35.0,
+  "habitat_score": 83.3,
+  "access_score": 84.2,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 85,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 63,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 273.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 249.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-10",
+  "name": "Rekomendasi Perairan Utara Tangerang #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4709,
+  "lat": -5.9138,
+  "depth_m": 15.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 11.1
+  },
+  "status": "WASPADA",
+  "score": 66.6,
+  "safety_score": 35.0,
+  "habitat_score": 72.8,
+  "access_score": 86.1,
+  "chlorophyll_mg_m3": 1.1467,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 80,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 58,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 261.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 266.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-11",
+  "name": "Rekomendasi Perairan Utara Tangerang #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4563,
+  "lat": -5.8992,
+  "depth_m": 7.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XJ010",
+   "name": "Pelabuhan P. Tidung",
+   "lon": 106.49963,
+   "lat": -5.7995,
+   "distance_km": 12.1
+  },
+  "status": "WASPADA",
+  "score": 66.5,
+  "safety_score": 35.0,
+  "habitat_score": 72.9,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 0.7137,
+  "sst_c": 31.12,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 59,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "cakalang",
+    "name": "Cakalang",
+    "latin": "Katsuwonus pelamis",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Oseanik",
+    "depth": "0–50 m",
+    "season": "Mei–Sep",
+    "technique": "Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 273.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.2,
+    "dir_deg": 258.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-12",
+  "name": "Rekomendasi Perairan Utara Tangerang #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4855,
+  "lat": -5.943,
+  "depth_m": 10.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 8.5
+  },
+  "status": "WASPADA",
+  "score": 61.6,
+  "safety_score": 35.0,
+  "habitat_score": 65.2,
+  "access_score": 89.4,
+  "chlorophyll_mg_m3": 1.6143,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.32,
+    "dir_deg": 262.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 270.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-13",
+  "name": "Rekomendasi Perairan Utara Tangerang #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4709,
+  "lat": -5.9284,
+  "depth_m": 13.0,
+  "relative_rise_m": -0.5,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 9.5
+  },
+  "status": "WASPADA",
+  "score": 61.5,
+  "safety_score": 35.0,
+  "habitat_score": 65.2,
+  "access_score": 88.1,
+  "chlorophyll_mg_m3": 1.6143,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 261.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 255.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-14",
+  "name": "Rekomendasi Perairan Utara Tangerang #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.9284,
+  "depth_m": 13.0,
+  "relative_rise_m": 9.0,
+  "slope_m": 41.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 9.7
+  },
+  "status": "WASPADA",
+  "score": 58.1,
+  "safety_score": 35.0,
+  "habitat_score": 60.4,
+  "access_score": 87.9,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.47,
+    "dir_deg": 303.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.36,
+    "dir_deg": 265.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-15",
+  "name": "Rekomendasi Perairan Utara Tangerang #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -5.9577,
+  "depth_m": 11.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 6.1
+  },
+  "status": "WASPADA",
+  "score": 57.4,
+  "safety_score": 35.0,
+  "habitat_score": 58.8,
+  "access_score": 92.4,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.32,
+    "dir_deg": 262.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 270.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-16",
+  "name": "Rekomendasi Perairan Utara Tangerang #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.9577,
+  "depth_m": 23.0,
+  "relative_rise_m": -12.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 6.6
+  },
+  "status": "WASPADA",
+  "score": 57.3,
+  "safety_score": 35.0,
+  "habitat_score": 58.8,
+  "access_score": 91.8,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.43,
+    "dir_deg": 301.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 184.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-17",
+  "name": "Rekomendasi Perairan Utara Tangerang #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -6.0162,
+  "depth_m": 15.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 1.2
+  },
+  "status": "WASPADA",
+  "score": 57.2,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 98.5,
+  "chlorophyll_mg_m3": 4.9022,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 263.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-18",
+  "name": "Rekomendasi Perairan Utara Tangerang #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4563,
+  "lat": -6.0015,
+  "depth_m": 12.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 1.3
+  },
+  "status": "WASPADA",
+  "score": 57.2,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 98.4,
+  "chlorophyll_mg_m3": 4.9022,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 263.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-19",
+  "name": "Rekomendasi Perairan Utara Tangerang #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -5.943,
+  "depth_m": 15.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 7.7
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 35.0,
+  "habitat_score": 58.6,
+  "access_score": 90.4,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.32,
+    "dir_deg": 262.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 270.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-20",
+  "name": "Rekomendasi Perairan Utara Tangerang #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4563,
+  "lat": -5.943,
+  "depth_m": 12.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 7.7
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 35.0,
+  "habitat_score": 58.6,
+  "access_score": 90.4,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.32,
+    "dir_deg": 262.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 270.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-21",
+  "name": "Rekomendasi Perairan Utara Tangerang #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4709,
+  "lat": -6.0162,
+  "depth_m": 10.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 2.2
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 97.2,
+  "chlorophyll_mg_m3": 4.1985,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 263.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-22",
+  "name": "Rekomendasi Perairan Utara Tangerang #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4709,
+  "lat": -6.0015,
+  "depth_m": 11.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 2.4
+  },
+  "status": "WASPADA",
+  "score": 57.1,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 97.0,
+  "chlorophyll_mg_m3": 4.1985,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 263.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-23",
+  "name": "Rekomendasi Perairan Utara Tangerang #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4416,
+  "lat": -5.9284,
+  "depth_m": 16.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 9.4
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 35.0,
+  "habitat_score": 58.8,
+  "access_score": 88.2,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 261.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 266.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-24",
+  "name": "Rekomendasi Perairan Utara Tangerang #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -5.943,
+  "depth_m": 24.0,
+  "relative_rise_m": -8.0,
+  "slope_m": 30.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 8.1
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 35.0,
+  "habitat_score": 58.6,
+  "access_score": 89.9,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.43,
+    "dir_deg": 301.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.06,
+    "dir_deg": 184.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-25",
+  "name": "Rekomendasi Perairan Utara Tangerang #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -6.0162,
+  "depth_m": 23.0,
+  "relative_rise_m": -8.0,
+  "slope_m": 25.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 2.8
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 96.5,
+  "chlorophyll_mg_m3": 4.9022,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 312.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 270.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-26",
+  "name": "Rekomendasi Perairan Utara Tangerang #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.427,
+  "lat": -6.0015,
+  "depth_m": 10.0,
+  "relative_rise_m": -3.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 3.0
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 96.2,
+  "chlorophyll_mg_m3": 4.9022,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 312.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 270.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-27",
+  "name": "Rekomendasi Perairan Utara Tangerang #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4563,
+  "lat": -5.9869,
+  "depth_m": 11.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 3.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 2.8
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 35.0,
+  "habitat_score": 57.6,
+  "access_score": 96.5,
+  "chlorophyll_mg_m3": 4.5441,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 263.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-28",
+  "name": "Rekomendasi Perairan Utara Tangerang #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4563,
+  "lat": -5.9284,
+  "depth_m": 13.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 9.3
+  },
+  "status": "WASPADA",
+  "score": 56.9,
+  "safety_score": 35.0,
+  "habitat_score": 58.6,
+  "access_score": 88.4,
+  "chlorophyll_mg_m3": 2.1693,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.27,
+    "dir_deg": 261.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 255.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-29",
+  "name": "Rekomendasi Perairan Utara Tangerang #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4709,
+  "lat": -5.9869,
+  "depth_m": 10.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 2.0,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 3.5
+  },
+  "status": "WASPADA",
+  "score": 56.9,
+  "safety_score": 35.0,
+  "habitat_score": 57.6,
+  "access_score": 95.6,
+  "chlorophyll_mg_m3": 4.9261,
+  "sst_c": 31.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 263.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.I.01-30",
+  "name": "Rekomendasi Perairan Utara Tangerang #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-i",
+  "region_name": "Banten & Selat Sunda",
+  "lon": 106.4124,
+  "lat": -6.0162,
+  "depth_m": 22.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.I.01",
+   "name": "Perairan Utara Tangerang",
+   "slug": null
+  },
+  "port": {
+   "code": "XI002",
+   "name": "Pelabuhan Kronjo",
+   "lon": 106.45193521284,
+   "lat": -6.01191219316,
+   "distance_km": 4.4
+  },
+  "status": "WASPADA",
+  "score": 56.8,
+  "safety_score": 35.0,
+  "habitat_score": 57.7,
+  "access_score": 94.5,
+  "chlorophyll_mg_m3": 6.5551,
+  "sst_c": 31.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 46,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.5410256410256411,
+   "max_wind_kn": 14,
+   "max_gust_kn": 28,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.09,
+    "dir_deg": 312.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 270.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

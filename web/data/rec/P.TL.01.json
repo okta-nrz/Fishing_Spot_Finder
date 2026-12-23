@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.TL.01-1",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.0811,
+  "lat": -9.3235,
+  "depth_m": 110.0,
+  "relative_rise_m": -63.0,
+  "slope_m": 833.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU025",
+   "name": "Pelabuhan Naikliu",
+   "lon": 123.8120688769,
+   "lat": -9.49127276357,
+   "distance_km": 34.9
+  },
+  "status": "WASPADA",
+  "score": 63.1,
+  "safety_score": 24.3,
+  "habitat_score": 75.2,
+  "access_score": 56.4,
+  "chlorophyll_mg_m3": 0.5061,
+  "sst_c": 30.43,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 17,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.02,
+    "dir_deg": 41.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-2",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4123,
+  "lat": -9.1395,
+  "depth_m": 496.0,
+  "relative_rise_m": 256.0,
+  "slope_m": 1675.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 9.7
+  },
+  "status": "WASPADA",
+  "score": 57.7,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 87.9,
+  "chlorophyll_mg_m3": 0.4833,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.0,
+    "dir_deg": 52.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-3",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4491,
+  "lat": -9.1395,
+  "depth_m": 353.0,
+  "relative_rise_m": 14.0,
+  "slope_m": 1617.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 6.3
+  },
+  "status": "WASPADA",
+  "score": 57.3,
+  "safety_score": 24.3,
+  "habitat_score": 61.8,
+  "access_score": 92.1,
+  "chlorophyll_mg_m3": 0.5272,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 24.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 68.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-4",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3755,
+  "lat": -9.1027,
+  "depth_m": 2171.0,
+  "relative_rise_m": 145.0,
+  "slope_m": 1675.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 15.3
+  },
+  "status": "WASPADA",
+  "score": 57.0,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 80.9,
+  "chlorophyll_mg_m3": 0.414,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.0,
+    "dir_deg": 52.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-5",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4491,
+  "lat": -9.0291,
+  "depth_m": 2996.0,
+  "relative_rise_m": 75.0,
+  "slope_m": 771.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 17.2
+  },
+  "status": "WASPADA",
+  "score": 56.8,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.3831,
+  "sst_c": 30.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.63,
+    "dir_deg": 43.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.95,
+    "dir_deg": 50.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-6",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4491,
+  "lat": -9.1027,
+  "depth_m": 1771.0,
+  "relative_rise_m": -121.0,
+  "slope_m": 1533.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 9.6
+  },
+  "status": "WASPADA",
+  "score": 56.4,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 88.0,
+  "chlorophyll_mg_m3": 0.4431,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 24.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 68.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-7",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3387,
+  "lat": -9.0659,
+  "depth_m": 3124.0,
+  "relative_rise_m": 44.5,
+  "slope_m": 953.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 56.3,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.3616,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.06,
+    "dir_deg": 76.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 106.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-8",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4123,
+  "lat": -8.9923,
+  "depth_m": 3285.0,
+  "relative_rise_m": 12.0,
+  "slope_m": 289.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 22.4
+  },
+  "status": "WASPADA",
+  "score": 56.2,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 72.0,
+  "chlorophyll_mg_m3": 0.3789,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.01,
+    "dir_deg": 53.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-9",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4123,
+  "lat": -9.1027,
+  "depth_m": 1970.0,
+  "relative_rise_m": 1.0,
+  "slope_m": 1617.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 12.1
+  },
+  "status": "WASPADA",
+  "score": 56.2,
+  "safety_score": 24.3,
+  "habitat_score": 61.2,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 0.414,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.0,
+    "dir_deg": 52.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-10",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.1547,
+  "lat": -9.2867,
+  "depth_m": 155.0,
+  "relative_rise_m": -214.0,
+  "slope_m": 1380.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 39.0
+  },
+  "status": "WASPADA",
+  "score": 56.0,
+  "safety_score": 24.3,
+  "habitat_score": 65.7,
+  "access_score": 51.2,
+  "chlorophyll_mg_m3": 0.5103,
+  "sst_c": 30.54,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 27,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 55.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 0.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-11",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3755,
+  "lat": -9.1395,
+  "depth_m": 1151.0,
+  "relative_rise_m": -38.0,
+  "slope_m": 1511.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 13.5
+  },
+  "status": "WASPADA",
+  "score": 55.9,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 83.1,
+  "chlorophyll_mg_m3": 0.4833,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 62.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.0,
+    "dir_deg": 52.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-12",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4491,
+  "lat": -9.0659,
+  "depth_m": 2732.0,
+  "relative_rise_m": -290.0,
+  "slope_m": 1402.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 13.3
+  },
+  "status": "WASPADA",
+  "score": 55.9,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 83.4,
+  "chlorophyll_mg_m3": 0.3695,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.39,
+    "dir_deg": 60.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.99,
+    "dir_deg": 60.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-13",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.2651,
+  "lat": -9.1027,
+  "depth_m": 2844.0,
+  "relative_rise_m": 173.0,
+  "slope_m": 710.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 26.3
+  },
+  "status": "WASPADA",
+  "score": 55.7,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 67.1,
+  "chlorophyll_mg_m3": 0.3759,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.19,
+    "dir_deg": 134.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.73,
+    "dir_deg": 123.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-14",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4123,
+  "lat": -9.0659,
+  "depth_m": 3036.0,
+  "relative_rise_m": -172.0,
+  "slope_m": 1265.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 15.2
+  },
+  "status": "WASPADA",
+  "score": 55.7,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 81.0,
+  "chlorophyll_mg_m3": 0.3659,
+  "sst_c": 30.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.18,
+    "dir_deg": 63.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.93,
+    "dir_deg": 51.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-15",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3019,
+  "lat": -9.1763,
+  "depth_m": 796.0,
+  "relative_rise_m": 79.0,
+  "slope_m": 1562.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 55.6,
+  "safety_score": 24.3,
+  "habitat_score": 61.9,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.5262,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 82.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 85.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-16",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3387,
+  "lat": -9.1763,
+  "depth_m": 529.0,
+  "relative_rise_m": 19.0,
+  "slope_m": 1605.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 16.8
+  },
+  "status": "WASPADA",
+  "score": 55.6,
+  "safety_score": 24.3,
+  "habitat_score": 61.2,
+  "access_score": 79.0,
+  "chlorophyll_mg_m3": 0.5427,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 82.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 85.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-17",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.2651,
+  "lat": -9.0659,
+  "depth_m": 3169.0,
+  "relative_rise_m": 54.5,
+  "slope_m": 325.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 27.8
+  },
+  "status": "WASPADA",
+  "score": 55.5,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 65.2,
+  "chlorophyll_mg_m3": 0.3644,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.16,
+    "dir_deg": 142.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.9,
+    "dir_deg": 138.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-18",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3387,
+  "lat": -9.1395,
+  "depth_m": 1697.0,
+  "relative_rise_m": -54.5,
+  "slope_m": 1397.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 17.4
+  },
+  "status": "WASPADA",
+  "score": 55.4,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 78.2,
+  "chlorophyll_mg_m3": 0.4478,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 88.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-19",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3755,
+  "lat": -9.0659,
+  "depth_m": 3105.0,
+  "relative_rise_m": -25.0,
+  "slope_m": 1135.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 17.8
+  },
+  "status": "WASPADA",
+  "score": 55.3,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 77.8,
+  "chlorophyll_mg_m3": 0.3659,
+  "sst_c": 30.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.18,
+    "dir_deg": 63.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.93,
+    "dir_deg": 51.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-20",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3387,
+  "lat": -9.1027,
+  "depth_m": 2662.0,
+  "relative_rise_m": -74.5,
+  "slope_m": 1511.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 18.8
+  },
+  "status": "WASPADA",
+  "score": 55.2,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 76.5,
+  "chlorophyll_mg_m3": 0.3822,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 88.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-21",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4123,
+  "lat": -9.0291,
+  "depth_m": 3240.0,
+  "relative_rise_m": -49.5,
+  "slope_m": 508.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 18.7
+  },
+  "status": "WASPADA",
+  "score": 55.2,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 76.6,
+  "chlorophyll_mg_m3": 0.3925,
+  "sst_c": 30.65,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.09,
+    "dir_deg": 58.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-22",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.2283,
+  "lat": -9.0659,
+  "depth_m": 3215.0,
+  "relative_rise_m": 13.5,
+  "slope_m": 514.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 31.5
+  },
+  "status": "WASPADA",
+  "score": 55.0,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 60.6,
+  "chlorophyll_mg_m3": 0.3784,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.16,
+    "dir_deg": 142.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.9,
+    "dir_deg": 138.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-23",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3019,
+  "lat": -9.1395,
+  "depth_m": 2134.0,
+  "relative_rise_m": -106.5,
+  "slope_m": 1605.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 21.3
+  },
+  "status": "WASPADA",
+  "score": 54.9,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 73.4,
+  "chlorophyll_mg_m3": 0.4253,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 88.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-24",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3755,
+  "lat": -9.0291,
+  "depth_m": 3287.0,
+  "relative_rise_m": -24.5,
+  "slope_m": 251.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 20.9
+  },
+  "status": "WASPADA",
+  "score": 54.9,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 73.9,
+  "chlorophyll_mg_m3": 0.3925,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.09,
+    "dir_deg": 58.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.66,
+    "dir_deg": 54.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-25",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.4491,
+  "lat": -8.9923,
+  "depth_m": 3276.0,
+  "relative_rise_m": -13.5,
+  "slope_m": 617.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 21.1
+  },
+  "status": "WASPADA",
+  "score": 54.9,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 73.6,
+  "chlorophyll_mg_m3": 0.3861,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.86,
+    "dir_deg": 30.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 33.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-26",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.1915,
+  "lat": -9.2131,
+  "depth_m": 618.0,
+  "relative_rise_m": 487.0,
+  "slope_m": 1236.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 33.2
+  },
+  "status": "WASPADA",
+  "score": 54.8,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 58.5,
+  "chlorophyll_mg_m3": 0.428,
+  "sst_c": 30.56,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.73,
+    "dir_deg": 129.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 172.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-27",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.1915,
+  "lat": -9.1763,
+  "depth_m": 1426.0,
+  "relative_rise_m": 199.0,
+  "slope_m": 1033.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 33.0
+  },
+  "status": "WASPADA",
+  "score": 54.8,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 58.8,
+  "chlorophyll_mg_m3": 0.3843,
+  "sst_c": 30.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 148.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 145.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-28",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.1915,
+  "lat": -9.1395,
+  "depth_m": 2140.0,
+  "relative_rise_m": 166.5,
+  "slope_m": 890.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 33.3
+  },
+  "status": "WASPADA",
+  "score": 54.8,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 58.4,
+  "chlorophyll_mg_m3": 0.3977,
+  "sst_c": 30.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.18,
+    "dir_deg": 158.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.84,
+    "dir_deg": 151.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-29",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.2283,
+  "lat": -9.0291,
+  "depth_m": 3347.0,
+  "relative_rise_m": 21.5,
+  "slope_m": 178.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 33.3
+  },
+  "status": "WASPADA",
+  "score": 54.8,
+  "safety_score": 24.3,
+  "habitat_score": 63.0,
+  "access_score": 58.4,
+  "chlorophyll_mg_m3": 0.3778,
+  "sst_c": 30.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.17,
+    "dir_deg": 149.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.91,
+    "dir_deg": 142.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.TL.01-30",
+  "name": "Rekomendasi Perairan Oekusi Timor Leste #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-tl",
+  "region_name": "Timor Leste",
+  "lon": 124.3019,
+  "lat": -9.1027,
+  "depth_m": 3004.0,
+  "relative_rise_m": -251.0,
+  "slope_m": 1307.0,
+  "bmkg_area": {
+   "code": "P.TL.01",
+   "name": "Perairan Oekusi Timor Leste",
+   "slug": "perairan-oekusi-timor-leste"
+  },
+  "port": {
+   "code": "XU026",
+   "name": "Pelabuhan Wini",
+   "lon": 124.4921508732,
+   "lat": -9.1773981241,
+   "distance_km": 22.5
+  },
+  "status": "WASPADA",
+  "score": 54.8,
+  "safety_score": 24.3,
+  "habitat_score": 61.0,
+  "access_score": 71.9,
+  "chlorophyll_mg_m3": 0.3794,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.4,
+   "mean_wave_m": 1.0743589743589743,
+   "max_wind_kn": 20,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.24,
+    "dir_deg": 77.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 88.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

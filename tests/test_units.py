@@ -36,6 +36,14 @@ def test_safety_score_order():
     assert calm > rough
 
 
+def test_total_score_weights():
+    weights = {"safety": 0.2, "habitat": 0.7, "access": 0.1}
+    assert scoring.total_score(100, 100, 100, weights) == 100
+    assert scoring.total_score(0, 100, 0, weights) == 70
+    # tanpa komponen keamanan: habitat dan akses dibagi rata
+    assert scoring.total_score(None, 80, 40, weights) == 60.0
+
+
 def test_habitat_prefers_target_depth():
     hcfg = {"depth_target_min_m": 10, "depth_target_max_m": 80, "reef_proximity_deg": 0.05}
     target = scoring.habitat_score({"lon": 0, "lat": 0, "depth_m": 40}, hcfg, [])
@@ -70,6 +78,17 @@ def test_chlorophyll_score_curve():
     assert 0 < scoring.chlorophyll_score(0.2, HCFG) < 15
     assert 0 < scoring.chlorophyll_score(4.0, HCFG) < 15
     assert scoring.chlorophyll_score(6.0, HCFG) == 0
+
+
+def test_chlorophyll_curve_matches_research_optimum():
+    from src.util import thresholds
+
+    hcfg = thresholds()["habitat"]
+    # 0.2 mg/m3 adalah puncak studi skipjack/mackerel di perairan Indonesia.
+    assert scoring.chlorophyll_score(0.2, hcfg) == 15
+    # Perairan sangat keruh tidak boleh dianggap optimal.
+    assert scoring.chlorophyll_score(2.5, hcfg) < scoring.chlorophyll_score(0.6, hcfg)
+    assert scoring.chlorophyll_score(hcfg["chlorophyll_max_mg_m3"], hcfg) == 0
 
 
 def test_sst_score_curve():

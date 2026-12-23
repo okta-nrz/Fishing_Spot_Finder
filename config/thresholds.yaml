@@ -8,31 +8,41 @@ limits:
   waspada_multiplier: 1.5
 
 weights:
-  safety: 0.4
-  habitat: 0.5
+  safety: 0.2
+  habitat: 0.7
   access: 0.1
+
+# Sumber jendela keamanan spot: bmkg (resmi Indonesia, per area) | openmeteo | worst.
+# worst = keduanya (nilai terburuk dipakai); saat Open-Meteo kena limit, data BMKG
+# tetap diperbarui tiap 15 menit oleh scheduler.
+window_source: worst
 
 habitat:
   # Bobot komponen habitat (total 100), sintesis studi HSI/ZPPI: SST dan
-  # klorofil-a paling dominan untuk daerah penangkapan, struktur/depth sebagai
+  # klorofil paling dominan untuk daerah penangkapan, struktur/depth sebagai
   # pembatas lokal.
+  # Disesuaikan 2026-12-22 dengan analisis porsi pengaruh pada 269 spot:
+  # klorofil 41,7% · kedalaman 32,9% · SST 22,7% · karang 6,0% · relief 1,9%
+  # (dinormalisasi ke 100). Catatan: porsi itu diukur dari model, bukan
+  # observasi lapangan, jadi penyesuaian ini menyelaraskan bobot dengan
+  # perilaku model saat ini.
   weights:
-    depth: 20
-    rise: 10
-    reef: 15
-    chlorophyll: 25
-    sst: 30
+    depth: 31
+    rise: 2
+    reef: 6
+    chlorophyll: 40
+    sst: 21
   depth_target_min_m: 10
   depth_target_max_m: 80
   reef_proximity_deg: 0.05
-  # Kurva klorofil-a (mg/m3): naik 0.05 -> 0.3, dataran 0.3-2.5, lalu turun
-  # 2.5 -> 5.0. Mengikuti klasifikasi DPI Indonesia (Prayitno et al.) dan
-  # rentang HSI pelagis (mackerel 0.15-0.50).
+  # Kurva klorofil-a (mg/m3): naik 0.05 -> 0.2, dataran 0.2-0.5, lalu turun
+  # ke 0 di 3.0. Penelitian perairan Indonesia: skipjack 0.15-0.35 (puncak
+  # ~0.2), mackerel 0.20-0.30, chub mackerel 0.15-0.50 mg/m3.
   chlorophyll_min_mg_m3: 0.05
-  chlorophyll_good_min_mg_m3: 0.3
-  chlorophyll_good_max_mg_m3: 2.5
-  chlorophyll_max_mg_m3: 5.0
-  chlorophyll_max_distance_deg: 0.15
+  chlorophyll_good_min_mg_m3: 0.2
+  chlorophyll_good_max_mg_m3: 0.5
+  chlorophyll_max_mg_m3: 3.0
+  chlorophyll_max_distance_deg: 0.7   # sel ERDDAP terdekat; 0.15 menyisakan banyak spot kosong
   # SST optimal 28-31 C: gabungan studi Laut Jawa (28-30) dan ikan karang
   # Maluku (29.7-31.0). Turun linear 3 C di luar rentang (nol di 25 / 34 C).
   sst_optimal_min_c: 28
@@ -54,10 +64,45 @@ candidates:
   max_depth_m: 120
   min_relative_rise_m: 3.0
   max_slope_m: 25.0
+  # Dipakai bila sebuah wilayah tidak menghasilkan kandidat sama sekali
+  # (umumnya pantai curam di luar Selat Madura): drop-off tajam tetap layak.
+  relax_when_empty:
+    min_relative_rise_m: 1.0
+    max_slope_m: 150.0
+
+# Batas beban untuk cakupan nasional (satu proses = banyak wilayah BMKG).
+regions:
+  # Titik GEBCO maksimum per wilayah; spacing otomatis diperbesar bila bbox
+  # wilayah terlalu luas (mis. NTT atau Maluku).
+  max_grid_points: 4000
+  # Batas spot per kelompok wilayah BMKG dan total nasional.
+  max_spots_per_region: 16
+  max_spots_total: 800
+  # Request paralel ke API BMKG saat mengambil prakiraan semua area/pelabuhan.
+  bmkg_workers: 4
+
+# Rekomendasi per area laut BMKG: dipilih dari kandidat yang diskor analitik
+# (relief dasar laut, kedalaman, klorofil, SST, karang, pelabuhan, prakiraan
+# BMKG area), lalu dimuat di aplikasi hanya saat area dipilih di filter.
+recommendations:
+  min_per_area: 10          # minimal titik bagus per area
+  max_per_area: 30
+  min_habitat_score: 25     # ambang kualitas; bila kurang, tetap tampil 10 terbaik
+  start_spacing_deg: 0.05
+  min_spacing_deg: 0.005
+  min_grid_cells: 120       # pakai grid kelompok bila cukup rapat
+  grid_target_points: 400   # target titik saat perlu grid khusus area
+  max_points_per_area: 900
+  min_distance_km: 0.3
+  # Bila ringkasan Open-Meteo sebuah spot gagal diambil (mis. batas laju API),
+  # spot memakai ringkasan spot terdekat yang berhasil dalam radius ini.
+  # Nilai disalin apa adanya dan diberi label sumber (bukan angka karangan).
+  neighbor_max_km: 150
 
 contours:
   levels_m: [-10, -25, -50, -100, -200]
 
 refresh:
-  full_hour_wib: 7
-  full_minute_wib: 15
+  weather_interval_minutes: 5
+  full_interval_hours: 12
+  bmkg_interval_minutes: 15   # saat Open-Meteo kena limit, BMKG tetap diperbarui

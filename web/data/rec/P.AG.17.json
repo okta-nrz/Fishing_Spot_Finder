@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AG.17-1",
+  "name": "Rekomendasi Perairan Timur Obi #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6791,
+  "lat": -1.4477,
+  "depth_m": 118.0,
+  "relative_rise_m": 251.5,
+  "slope_m": 714.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 114.3
+  },
+  "status": "LAYAK",
+  "score": 62.8,
+  "safety_score": 48.8,
+  "habitat_score": 75.8,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2597,
+  "sst_c": 29.37,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 34,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 7,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 230.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 253.0,
+    "depth_m": 100.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-2",
+  "name": "Rekomendasi Perairan Timur Obi #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.768,
+  "lat": -2.07,
+  "depth_m": 1214.0,
+  "relative_rise_m": 146.0,
+  "slope_m": 1067.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 109.1
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3131,
+  "sst_c": 29.66,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.03,
+    "dir_deg": 296.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.03,
+    "dir_deg": 305.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-3",
+  "name": "Rekomendasi Perairan Timur Obi #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.8569,
+  "lat": -2.07,
+  "depth_m": 678.0,
+  "relative_rise_m": 352.0,
+  "slope_m": 1104.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 101.8
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3782,
+  "sst_c": 29.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.14,
+    "dir_deg": 294.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.13,
+    "dir_deg": 311.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-4",
+  "name": "Rekomendasi Perairan Timur Obi #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -2.07,
+  "depth_m": 751.0,
+  "relative_rise_m": 141.0,
+  "slope_m": 304.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 95.0
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3389,
+  "sst_c": 29.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.06,
+    "dir_deg": 294.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.33,
+    "dir_deg": 310.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-5",
+  "name": "Rekomendasi Perairan Timur Obi #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -1.9811,
+  "depth_m": 770.0,
+  "relative_rise_m": 36.5,
+  "slope_m": 345.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 102.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3522,
+  "sst_c": 29.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.98,
+    "dir_deg": 295.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.74,
+    "dir_deg": 319.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-6",
+  "name": "Rekomendasi Perairan Timur Obi #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.0347,
+  "lat": -1.9811,
+  "depth_m": 447.0,
+  "relative_rise_m": 313.5,
+  "slope_m": 475.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 96.7
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.347,
+  "sst_c": 29.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.0,
+    "dir_deg": 321.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.7,
+    "dir_deg": 332.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-7",
+  "name": "Rekomendasi Perairan Timur Obi #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.1236,
+  "lat": -1.9811,
+  "depth_m": 448.0,
+  "relative_rise_m": 129.0,
+  "slope_m": 474.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 91.6
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3824,
+  "sst_c": 29.64,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.42,
+    "dir_deg": 317.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 285.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-8",
+  "name": "Rekomendasi Perairan Timur Obi #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5013,
+  "lat": -1.8922,
+  "depth_m": 1695.0,
+  "relative_rise_m": 540.0,
+  "slope_m": 1898.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 112.1
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3638,
+  "sst_c": 29.62,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.11,
+    "dir_deg": 196.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 243.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-9",
+  "name": "Rekomendasi Perairan Timur Obi #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -1.8922,
+  "depth_m": 862.0,
+  "relative_rise_m": 44.5,
+  "slope_m": 415.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 110.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3393,
+  "sst_c": 29.54,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.11,
+    "dir_deg": 232.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 245.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-10",
+  "name": "Rekomendasi Perairan Timur Obi #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.0347,
+  "lat": -1.8922,
+  "depth_m": 629.0,
+  "relative_rise_m": 131.5,
+  "slope_m": 430.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 105.1
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3927,
+  "sst_c": 29.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.3,
+    "dir_deg": 337.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.39,
+    "dir_deg": 244.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-11",
+  "name": "Rekomendasi Perairan Timur Obi #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5013,
+  "lat": -1.8033,
+  "depth_m": 1611.0,
+  "relative_rise_m": 233.5,
+  "slope_m": 810.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 107.1
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.4078,
+  "sst_c": 29.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.15,
+    "dir_deg": 193.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.29,
+    "dir_deg": 235.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-12",
+  "name": "Rekomendasi Perairan Timur Obi #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5902,
+  "lat": -1.8033,
+  "depth_m": 1358.0,
+  "relative_rise_m": 350.5,
+  "slope_m": 548.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 115.8
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.375,
+  "sst_c": 29.58,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.03,
+    "dir_deg": 189.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.13,
+    "dir_deg": 214.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-13",
+  "name": "Rekomendasi Perairan Timur Obi #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6791,
+  "lat": -1.8033,
+  "depth_m": 1454.0,
+  "relative_rise_m": 157.0,
+  "slope_m": 452.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 124.8
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.38,
+  "sst_c": 29.57,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.9,
+    "dir_deg": 182.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 218.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-14",
+  "name": "Rekomendasi Perairan Timur Obi #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.768,
+  "lat": -1.8033,
+  "depth_m": 1348.0,
+  "relative_rise_m": 124.0,
+  "slope_m": 558.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 130.3
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.4389,
+  "sst_c": 29.51,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 166.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 248.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-15",
+  "name": "Rekomendasi Perairan Timur Obi #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.8569,
+  "lat": -1.7144,
+  "depth_m": 980.0,
+  "relative_rise_m": 275.5,
+  "slope_m": 706.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 132.4
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.4546,
+  "sst_c": 29.5,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.75,
+    "dir_deg": 166.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.09,
+    "dir_deg": 159.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-16",
+  "name": "Rekomendasi Perairan Timur Obi #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -1.7144,
+  "depth_m": 916.0,
+  "relative_rise_m": 195.0,
+  "slope_m": 770.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 127.1
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.4444,
+  "sst_c": 29.51,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.9,
+    "dir_deg": 167.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 186.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-17",
+  "name": "Rekomendasi Perairan Timur Obi #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.0347,
+  "lat": -1.7144,
+  "depth_m": 719.0,
+  "relative_rise_m": 268.5,
+  "slope_m": 967.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 122.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.4164,
+  "sst_c": 29.54,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.09,
+    "dir_deg": 182.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.82,
+    "dir_deg": 196.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-18",
+  "name": "Rekomendasi Perairan Timur Obi #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.1236,
+  "lat": -1.7144,
+  "depth_m": 548.0,
+  "relative_rise_m": 187.0,
+  "slope_m": 1097.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 118.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.4641,
+  "sst_c": 29.55,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.16,
+    "dir_deg": 190.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.9,
+    "dir_deg": 198.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-19",
+  "name": "Rekomendasi Perairan Timur Obi #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5902,
+  "lat": -1.6255,
+  "depth_m": 735.0,
+  "relative_rise_m": 277.5,
+  "slope_m": 1171.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 108.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.42,
+  "sst_c": 29.56,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 214.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.05,
+    "dir_deg": 35.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-20",
+  "name": "Rekomendasi Perairan Timur Obi #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5902,
+  "lat": -1.5366,
+  "depth_m": 216.0,
+  "relative_rise_m": 633.0,
+  "slope_m": 829.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 106.1
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3519,
+  "sst_c": 29.47,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 12,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.53,
+    "dir_deg": 271.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.3,
+    "dir_deg": 194.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-21",
+  "name": "Rekomendasi Perairan Timur Obi #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.768,
+  "lat": -1.5366,
+  "depth_m": 241.0,
+  "relative_rise_m": 363.5,
+  "slope_m": 1151.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 125.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2906,
+  "sst_c": 29.38,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.74,
+    "dir_deg": 185.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.72,
+    "dir_deg": 144.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-22",
+  "name": "Rekomendasi Perairan Timur Obi #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.8569,
+  "lat": -1.5366,
+  "depth_m": 580.0,
+  "relative_rise_m": 222.5,
+  "slope_m": 1106.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 135.2
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2613,
+  "sst_c": 29.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.63,
+    "dir_deg": 209.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 68.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-23",
+  "name": "Rekomendasi Perairan Timur Obi #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -1.5366,
+  "depth_m": 976.0,
+  "relative_rise_m": 177.5,
+  "slope_m": 710.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 144.6
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2692,
+  "sst_c": 29.42,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.6,
+    "dir_deg": 203.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 110.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-24",
+  "name": "Rekomendasi Perairan Timur Obi #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.5902,
+  "lat": -1.4477,
+  "depth_m": 287.0,
+  "relative_rise_m": 508.0,
+  "slope_m": 693.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 104.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3161,
+  "sst_c": 29.38,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.66,
+    "dir_deg": 233.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.63,
+    "dir_deg": 252.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-25",
+  "name": "Rekomendasi Perairan Timur Obi #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.768,
+  "lat": -1.4477,
+  "depth_m": 393.0,
+  "relative_rise_m": 211.5,
+  "slope_m": 439.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 124.2
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2517,
+  "sst_c": 29.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.91,
+    "dir_deg": 228.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.78,
+    "dir_deg": 210.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-26",
+  "name": "Rekomendasi Perairan Timur Obi #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -1.4477,
+  "depth_m": 607.0,
+  "relative_rise_m": 172.5,
+  "slope_m": 708.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG049",
+   "name": "Pelabuhan Obi",
+   "lon": 127.656004,
+   "lat": -1.341875,
+   "distance_km": 143.9
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3424,
+  "sst_c": 29.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.85,
+    "dir_deg": 196.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.55,
+    "dir_deg": 178.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-27",
+  "name": "Rekomendasi Perairan Timur Obi #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.1236,
+  "lat": -1.4477,
+  "depth_m": 1091.0,
+  "relative_rise_m": 32.5,
+  "slope_m": 398.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AH007",
+   "name": "Pelabuhan Penyeberangan Wahai",
+   "lon": 129.51701804531,
+   "lat": -2.70519707254,
+   "distance_km": 146.5
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2706,
+  "sst_c": 29.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.54,
+    "dir_deg": 181.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 254.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-28",
+  "name": "Rekomendasi Perairan Timur Obi #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.9458,
+  "lat": -1.3588,
+  "depth_m": 578.0,
+  "relative_rise_m": 176.5,
+  "slope_m": 414.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG038",
+   "name": "Pelabuhan Bisui",
+   "lon": 128.083071,
+   "lat": -0.471146,
+   "distance_km": 137.6
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.3025,
+  "sst_c": 29.39,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 229.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.12,
+    "dir_deg": 160.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-29",
+  "name": "Rekomendasi Perairan Timur Obi #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 129.1236,
+  "lat": -1.3588,
+  "depth_m": 727.0,
+  "relative_rise_m": 136.0,
+  "slope_m": 528.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG019",
+   "name": "Pelabuhan Gebe",
+   "lon": 129.429435637,
+   "lat": -0.079631321,
+   "distance_km": 146.2
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2716,
+  "sst_c": 29.33,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.51,
+    "dir_deg": 188.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 238.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AG.17-30",
+  "name": "Rekomendasi Perairan Timur Obi #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-ag",
+  "region_name": "Maluku Utara",
+  "lon": 128.6791,
+  "lat": -1.2699,
+  "depth_m": 724.0,
+  "relative_rise_m": 18.5,
+  "slope_m": 286.0,
+  "bmkg_area": {
+   "code": "P.AG.17",
+   "name": "Perairan Timur Obi",
+   "slug": null
+  },
+  "port": {
+   "code": "AG038",
+   "name": "Pelabuhan Bisui",
+   "lon": 128.083071,
+   "lat": -0.471146,
+   "distance_km": 110.8
+  },
+  "status": "LAYAK",
+  "score": 53.9,
+  "safety_score": 48.8,
+  "habitat_score": 63.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 0.2483,
+  "sst_c": 29.37,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 4,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 3,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 3,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.0,
+   "mean_wave_m": 0.7923076923076924,
+   "max_wind_kn": 10,
+   "max_gust_kn": 17,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.71,
+    "dir_deg": 181.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.33,
+    "dir_deg": 107.0,
+    "depth_m": 125.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

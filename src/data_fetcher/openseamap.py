@@ -1,6 +1,7 @@
 """OpenSeaMap / OSM seamark fetcher via Overpass (cached, backoff)."""
 from __future__ import annotations
 
+import hashlib
 import time
 
 import requests
@@ -8,6 +9,12 @@ import requests
 from src.util import CACHE_DIR, iso_utc, read_json, regions, write_json
 
 TTL = 7 * 24 * 3600
+
+
+def _cache_path(bbox: list):
+    """Satu cache per bbox wilayah supaya hasil antarwilayah tidak saling timpa."""
+    key = hashlib.sha1("|".join(f"{v:.3f}" for v in bbox).encode()).hexdigest()[:12]
+    return CACHE_DIR / "osm" / f"seamark_{key}.json"
 
 
 def _query(bbox: list) -> str:
@@ -69,7 +76,7 @@ def _normalize(elements: list) -> list[dict]:
 
 
 def fetch(bbox: list) -> dict:
-    cache = CACHE_DIR / "osm" / "seamark.json"
+    cache = _cache_path(bbox)
     if cache.exists() and time.time() - cache.stat().st_mtime < TTL:
         data = read_json(cache, {}) or {}
         return {**data, "cached": True}
@@ -80,7 +87,7 @@ def fetch(bbox: list) -> dict:
             resp = requests.post(
                 endpoint,
                 data={"data": query},
-                headers={"User-Agent": "fishing-spot-finder/0.1 (pilot)"},
+                headers={"User-Agent": "fishing-spot-finder/0.1 (Indonesia)"},
                 timeout=100,
             )
             if resp.status_code == 200 and resp.text.lstrip().startswith("{"):

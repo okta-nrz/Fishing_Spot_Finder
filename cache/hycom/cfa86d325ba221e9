@@ -1,0 +1,45 @@
+Dataset {
+    Grid {
+     ARRAY:
+        Float32 water_u[time = 1][depth = 6][lat = 3][lon = 3];
+     MAPS:
+        Float64 time[time = 1];
+        Float64 depth[depth = 6];
+        Float64 lat[lat = 3];
+        Float64 lon[lon = 3];
+    } water_u;
+} FMRC_ESPC-D-V02_u3z/runs/FMRC_ESPC-D-V02_u3z_RUN_2026-12-20T12%3a00%3a00Z;
+---------------------------------------------
+water_u.water_u[1][6][3][3]
+[0][0][0], NaN, NaN, NaN
+[0][0][1], NaN, NaN, NaN
+[0][0][2], NaN, NaN, NaN
+[0][1][0], NaN, NaN, NaN
+[0][1][1], NaN, NaN, NaN
+[0][1][2], NaN, NaN, NaN
+[0][2][0], NaN, NaN, NaN
+[0][2][1], NaN, NaN, NaN
+[0][2][2], NaN, NaN, NaN
+[0][3][0], NaN, NaN, NaN
+[0][3][1], NaN, NaN, NaN
+[0][3][2], NaN, NaN, NaN
+[0][4][0], NaN, NaN, NaN
+[0][4][1], NaN, NaN, NaN
+[0][4][2], NaN, NaN, NaN
+[0][5][0], NaN, NaN, NaN
+[0][5][1], NaN, NaN, NaN
+[0][5][2], NaN, NaN, NaN
+
+water_u.time[1]
+183.0
+
+water_u.depth[6]
+0.0, 2.0, 4.0, 6.0, 8.0, 10.0
+
+water_u.lat[3]
+-2.200000047683716, -2.1600000858306885, -2.119999885559082
+
+water_u.lon[3]
+133.760009765625, 133.8399658203125, 133.9200439453125
+
+

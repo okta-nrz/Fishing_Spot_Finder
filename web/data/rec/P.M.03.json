@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.M.03-1",
+  "name": "Rekomendasi Perairan Purworejo #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8272,
+  "lat": -7.9813,
+  "depth_m": 71.0,
+  "relative_rise_m": 13.0,
+  "slope_m": 45.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 16.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 63.6,
+  "safety_score": 20.5,
+  "habitat_score": 73.6,
+  "access_score": 79.4,
+  "chlorophyll_mg_m3": 1.2451,
+  "sst_c": 30.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 79,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 44,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 31,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.49,
+    "dir_deg": 94.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.5,
+    "dir_deg": 119.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-2",
+  "name": "Rekomendasi Perairan Purworejo #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9772,
+  "lat": -7.8913,
+  "depth_m": 42.0,
+  "relative_rise_m": 45.0,
+  "slope_m": 71.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 10.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 62.3,
+  "safety_score": 20.5,
+  "habitat_score": 70.7,
+  "access_score": 87.2,
+  "chlorophyll_mg_m3": 1.4211,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.08,
+    "dir_deg": 106.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.0,
+    "dir_deg": 180.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-3",
+  "name": "Rekomendasi Perairan Purworejo #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9472,
+  "lat": -7.9813,
+  "depth_m": 22.0,
+  "relative_rise_m": 63.0,
+  "slope_m": 77.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 15.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 62.2,
+  "safety_score": 20.5,
+  "habitat_score": 71.5,
+  "access_score": 80.2,
+  "chlorophyll_mg_m3": 1.3691,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 78,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 57,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.52,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.21,
+    "dir_deg": 101.0,
+    "depth_m": 20.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-4",
+  "name": "Rekomendasi Perairan Purworejo #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8272,
+  "lat": -7.9213,
+  "depth_m": 27.0,
+  "relative_rise_m": 26.0,
+  "slope_m": 78.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 11.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.7,
+  "safety_score": 20.5,
+  "habitat_score": 70.0,
+  "access_score": 86.2,
+  "chlorophyll_mg_m3": 1.4647,
+  "sst_c": 30.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 56,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.24,
+    "dir_deg": 116.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-5",
+  "name": "Rekomendasi Perairan Purworejo #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8272,
+  "lat": -7.9513,
+  "depth_m": 49.0,
+  "relative_rise_m": 20.5,
+  "slope_m": 67.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 13.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.4,
+  "safety_score": 20.5,
+  "habitat_score": 70.0,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 1.4647,
+  "sst_c": 30.08,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.43,
+    "dir_deg": 95.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.45,
+    "dir_deg": 108.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-6",
+  "name": "Rekomendasi Perairan Purworejo #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7972,
+  "lat": -7.9213,
+  "depth_m": 43.0,
+  "relative_rise_m": 19.0,
+  "slope_m": 42.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 13.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.4,
+  "safety_score": 20.5,
+  "habitat_score": 70.0,
+  "access_score": 83.1,
+  "chlorophyll_mg_m3": 1.4647,
+  "sst_c": 30.13,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.15,
+    "dir_deg": 99.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 92.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-7",
+  "name": "Rekomendasi Perairan Purworejo #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9472,
+  "lat": -7.9513,
+  "depth_m": 46.0,
+  "relative_rise_m": 44.5,
+  "slope_m": 93.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 12.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.3,
+  "safety_score": 20.5,
+  "habitat_score": 69.7,
+  "access_score": 84.1,
+  "chlorophyll_mg_m3": 1.4843,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.3,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 127.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-8",
+  "name": "Rekomendasi Perairan Purworejo #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9172,
+  "lat": -7.8613,
+  "depth_m": 66.0,
+  "relative_rise_m": -24.5,
+  "slope_m": 141.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 2.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 61.1,
+  "safety_score": 20.5,
+  "habitat_score": 67.7,
+  "access_score": 96.5,
+  "chlorophyll_mg_m3": 1.4848,
+  "sst_c": 30.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 41,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 29,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 98.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 117.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-9",
+  "name": "Rekomendasi Perairan Purworejo #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8572,
+  "lat": -8.0413,
+  "depth_m": 57.0,
+  "relative_rise_m": 74.5,
+  "slope_m": 249.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 21.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 60.9,
+  "safety_score": 20.5,
+  "habitat_score": 70.7,
+  "access_score": 72.8,
+  "chlorophyll_mg_m3": 1.4214,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.38,
+    "dir_deg": 91.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.93,
+    "dir_deg": 101.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-10",
+  "name": "Rekomendasi Perairan Purworejo #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9172,
+  "lat": -8.0413,
+  "depth_m": 45.0,
+  "relative_rise_m": 41.5,
+  "slope_m": 179.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 21.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 60.8,
+  "safety_score": 20.5,
+  "habitat_score": 70.5,
+  "access_score": 73.1,
+  "chlorophyll_mg_m3": 1.4329,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 57,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.44,
+    "dir_deg": 92.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.96,
+    "dir_deg": 114.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-11",
+  "name": "Rekomendasi Perairan Purworejo #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8872,
+  "lat": -8.0413,
+  "depth_m": 67.0,
+  "relative_rise_m": 27.0,
+  "slope_m": 183.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 21.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 60.6,
+  "safety_score": 20.5,
+  "habitat_score": 70.2,
+  "access_score": 73.2,
+  "chlorophyll_mg_m3": 1.4518,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 43,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.44,
+    "dir_deg": 92.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.97,
+    "dir_deg": 117.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-12",
+  "name": "Rekomendasi Perairan Purworejo #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8572,
+  "lat": -7.9213,
+  "depth_m": 68.0,
+  "relative_rise_m": 8.5,
+  "slope_m": 139.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 9.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 60.6,
+  "safety_score": 20.5,
+  "habitat_score": 68.0,
+  "access_score": 88.6,
+  "chlorophyll_mg_m3": 1.5806,
+  "sst_c": 30.1,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 42,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.99,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.03,
+    "dir_deg": 90.0,
+    "depth_m": 40.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-13",
+  "name": "Rekomendasi Perairan Purworejo #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8572,
+  "lat": -7.9513,
+  "depth_m": 50.0,
+  "relative_rise_m": 37.0,
+  "slope_m": 101.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 12.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 60.4,
+  "safety_score": 20.5,
+  "habitat_score": 68.3,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 1.5806,
+  "sst_c": 30.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 76,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 56,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.43,
+    "dir_deg": 95.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 112.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-14",
+  "name": "Rekomendasi Perairan Purworejo #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9172,
+  "lat": -8.0113,
+  "depth_m": 80.0,
+  "relative_rise_m": -10.0,
+  "slope_m": 58.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 18.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 59.8,
+  "safety_score": 20.5,
+  "habitat_score": 68.5,
+  "access_score": 77.2,
+  "chlorophyll_mg_m3": 1.4329,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 77,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 42,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.52,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 151.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-15",
+  "name": "Rekomendasi Perairan Purworejo #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8272,
+  "lat": -7.8913,
+  "depth_m": 42.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 63.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 8.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.4,
+  "safety_score": 20.5,
+  "habitat_score": 63.4,
+  "access_score": 89.0,
+  "chlorophyll_mg_m3": 1.9174,
+  "sst_c": 30.12,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 211.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-16",
+  "name": "Rekomendasi Perairan Purworejo #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8272,
+  "lat": -7.8613,
+  "depth_m": 32.0,
+  "relative_rise_m": 10.0,
+  "slope_m": 73.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 7.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 57.0,
+  "safety_score": 20.5,
+  "habitat_score": 62.7,
+  "access_score": 90.5,
+  "chlorophyll_mg_m3": 2.0317,
+  "sst_c": 30.12,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 54,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 211.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-17",
+  "name": "Rekomendasi Perairan Purworejo #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7972,
+  "lat": -7.8913,
+  "depth_m": 56.0,
+  "relative_rise_m": -7.0,
+  "slope_m": 29.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 11.8
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 56.0,
+  "safety_score": 20.5,
+  "habitat_score": 62.0,
+  "access_score": 85.2,
+  "chlorophyll_mg_m3": 1.9174,
+  "sst_c": 30.14,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.57,
+    "dir_deg": 100.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.1,
+    "dir_deg": 90.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-18",
+  "name": "Rekomendasi Perairan Purworejo #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7972,
+  "lat": -7.9813,
+  "depth_m": 81.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 81.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 18.2
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.1,
+  "safety_score": 20.5,
+  "habitat_score": 61.9,
+  "access_score": 77.2,
+  "chlorophyll_mg_m3": 1.2451,
+  "sst_c": 30.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 40,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 31,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.38,
+    "dir_deg": 93.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.49,
+    "dir_deg": 98.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-19",
+  "name": "Rekomendasi Perairan Purworejo #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8572,
+  "lat": -7.8613,
+  "depth_m": 42.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 165.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 4.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 55.0,
+  "safety_score": 20.5,
+  "habitat_score": 59.2,
+  "access_score": 94.5,
+  "chlorophyll_mg_m3": 2.1778,
+  "sst_c": 30.11,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.36,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 211.0,
+    "depth_m": 25.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-20",
+  "name": "Rekomendasi Perairan Purworejo #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7972,
+  "lat": -8.0113,
+  "depth_m": 86.0,
+  "relative_rise_m": 42.5,
+  "slope_m": 177.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 21.0
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 54.4,
+  "safety_score": 20.5,
+  "habitat_score": 61.3,
+  "access_score": 73.8,
+  "chlorophyll_mg_m3": 1.2865,
+  "sst_c": 30.04,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 31,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 30,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.38,
+    "dir_deg": 93.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.49,
+    "dir_deg": 98.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-21",
+  "name": "Rekomendasi Perairan Purworejo #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8272,
+  "lat": -8.0113,
+  "depth_m": 87.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 103.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 19.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.5,
+  "safety_score": 20.5,
+  "habitat_score": 59.8,
+  "access_score": 75.6,
+  "chlorophyll_mg_m3": 1.2865,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 45,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 31,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 29,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.49,
+    "dir_deg": 94.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 97.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-22",
+  "name": "Rekomendasi Perairan Purworejo #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9472,
+  "lat": -7.9213,
+  "depth_m": 87.0,
+  "relative_rise_m": 9.5,
+  "slope_m": 104.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 9.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 53.3,
+  "safety_score": 20.5,
+  "habitat_score": 57.8,
+  "access_score": 87.6,
+  "chlorophyll_mg_m3": 1.4843,
+  "sst_c": 30.06,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 44,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 29,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.77,
+    "dir_deg": 99.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.01,
+    "dir_deg": 162.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-23",
+  "name": "Rekomendasi Perairan Purworejo #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9172,
+  "lat": -7.9513,
+  "depth_m": 90.0,
+  "relative_rise_m": 9.0,
+  "slope_m": 68.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 11.6
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.6,
+  "safety_score": 20.5,
+  "habitat_score": 57.1,
+  "access_score": 85.5,
+  "chlorophyll_mg_m3": 1.4843,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 31,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 29,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.3,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.23,
+    "dir_deg": 143.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-24",
+  "name": "Rekomendasi Perairan Purworejo #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7972,
+  "lat": -7.9513,
+  "depth_m": 82.0,
+  "relative_rise_m": -12.5,
+  "slope_m": 55.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 15.7
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 52.2,
+  "safety_score": 20.5,
+  "habitat_score": 57.3,
+  "access_score": 80.4,
+  "chlorophyll_mg_m3": 1.4647,
+  "sst_c": 30.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 67,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 36,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.43,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 98.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-25",
+  "name": "Rekomendasi Perairan Purworejo #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7672,
+  "lat": -7.9513,
+  "depth_m": 84.0,
+  "relative_rise_m": -19.5,
+  "slope_m": 41.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 18.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.9,
+  "safety_score": 20.5,
+  "habitat_score": 57.2,
+  "access_score": 77.4,
+  "chlorophyll_mg_m3": 1.4405,
+  "sst_c": 30.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 58,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 30,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.43,
+    "dir_deg": 97.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.14,
+    "dir_deg": 98.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-26",
+  "name": "Rekomendasi Perairan Purworejo #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9172,
+  "lat": -7.9813,
+  "depth_m": 95.0,
+  "relative_rise_m": -10.0,
+  "slope_m": 73.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 14.9
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.5,
+  "safety_score": 20.5,
+  "habitat_score": 56.1,
+  "access_score": 81.4,
+  "chlorophyll_mg_m3": 1.3691,
+  "sst_c": 30.05,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 29,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 29,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.52,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 151.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-27",
+  "name": "Rekomendasi Perairan Purworejo #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.7672,
+  "lat": -7.9813,
+  "depth_m": 95.0,
+  "relative_rise_m": -12.0,
+  "slope_m": 78.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 20.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 51.0,
+  "safety_score": 20.5,
+  "habitat_score": 56.3,
+  "access_score": 74.5,
+  "chlorophyll_mg_m3": 1.3582,
+  "sst_c": 30.09,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 29,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 29,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.38,
+    "dir_deg": 93.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.3,
+    "dir_deg": 93.0,
+    "depth_m": 90.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-28",
+  "name": "Rekomendasi Perairan Purworejo #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8872,
+  "lat": -8.0113,
+  "depth_m": 93.0,
+  "relative_rise_m": -5.5,
+  "slope_m": 48.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 18.1
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.5,
+  "safety_score": 20.5,
+  "habitat_score": 55.2,
+  "access_score": 77.4,
+  "chlorophyll_mg_m3": 1.4518,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 29,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 28,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.52,
+    "dir_deg": 96.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 151.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-29",
+  "name": "Rekomendasi Perairan Purworejo #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.8572,
+  "lat": -8.0113,
+  "depth_m": 95.0,
+  "relative_rise_m": -5.0,
+  "slope_m": 73.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 18.5
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.4,
+  "safety_score": 20.5,
+  "habitat_score": 55.2,
+  "access_score": 76.9,
+  "chlorophyll_mg_m3": 1.4214,
+  "sst_c": 30.03,
+  "likely_fish": [
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 30,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 29,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 28,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.49,
+    "dir_deg": 94.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 97.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.M.03-30",
+  "name": "Rekomendasi Perairan Purworejo #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-m",
+  "region_name": "Jawa Tengah – Pantai Selatan",
+  "lon": 109.9472,
+  "lat": -7.8913,
+  "depth_m": 102.0,
+  "relative_rise_m": -25.5,
+  "slope_m": 116.0,
+  "bmkg_area": {
+   "code": "P.M.03",
+   "name": "Perairan Purworejo",
+   "slug": null
+  },
+  "port": {
+   "code": "XM004",
+   "name": "Jetis Purworejo",
+   "lon": 109.89531,
+   "lat": -7.84908,
+   "distance_km": 7.4
+  },
+  "status": "TIDAK_LAYAK",
+  "score": 50.1,
+  "safety_score": 20.5,
+  "habitat_score": 52.8,
+  "access_score": 90.8,
+  "chlorophyll_mg_m3": 1.4848,
+  "sst_c": 30.06,
+  "likely_fish": [
+   {
+    "id": "tuna_sirip_kuning",
+    "name": "Tuna Sirip Kuning",
+    "latin": "Thunnus albacares",
+    "badge": "seasonal",
+    "likelihood": 29,
+    "habitat": "Oseanik Dalam",
+    "depth": "30–150 m",
+    "season": "Jul–Sep",
+    "technique": "Trolling Jig"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 29,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   },
+   {
+    "id": "kerapu_sunu",
+    "name": "Kerapu Sunu",
+    "latin": "Plectropomus leopardus",
+    "badge": "rare",
+    "likelihood": 25,
+    "habitat": "Demersal Karang",
+    "depth": "10–100 m",
+    "season": "Apr–Jun",
+    "technique": "Handline / Pancing"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.9,
+   "mean_wave_m": 1.7589743589743587,
+   "max_wind_kn": 8,
+   "max_gust_kn": 18,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.22,
+    "dir_deg": 98.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 117.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

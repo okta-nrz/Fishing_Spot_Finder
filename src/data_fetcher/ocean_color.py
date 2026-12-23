@@ -1,7 +1,7 @@
 """Numeric chlorophyll-a from ERDDAP (ESA OC CCI 8-day composite).
 
 ERDDAP menyajikan grid global 4 km sebagai tabel JSON. Satu query bbox
-mengambil seluruh grid pilot, lalu tiap spot memakai sel valid terdekat.
+mengambil seluruh grid wilayah, lalu tiap spot memakai sel valid terdekat.
 """
 from __future__ import annotations
 

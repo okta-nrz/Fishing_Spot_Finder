@@ -1,0 +1,136 @@
+{
+ "run_id": "run-nasional-pn-03",
+ "status": "PASS",
+ "attempts_used": 1,
+ "attempts_max": 3,
+ "findings": [
+  {
+   "check": "schema",
+   "status": "PASS",
+   "owner": "app_builder",
+   "message": "30 spot; field kurang: []"
+  },
+  {
+   "check": "schema",
+   "status": "PASS",
+   "owner": "app_builder",
+   "message": "panjang seri tidak konsisten: []"
+  },
+  {
+   "check": "schema",
+   "status": "PASS",
+   "owner": "app_builder",
+   "message": "likely_fish kurang: []"
+  },
+  {
+   "check": "units",
+   "status": "PASS",
+   "owner": "data_fetcher",
+   "message": "nilai di luar satuan wajar: []"
+  },
+  {
+   "check": "timestamps",
+   "status": "PASS",
+   "owner": "data_fetcher",
+   "message": "timestamp tidak valid: []"
+  },
+  {
+   "check": "timestamps",
+   "status": "PASS",
+   "owner": "data_fetcher",
+   "message": "usia data cuaca 0.0 menit (batas 30 menit)"
+  },
+  {
+   "check": "data_consistency",
+   "status": "PASS",
+   "owner": "app_builder",
+   "message": "selisih nilai gelombang web vs sumber: []"
+  },
+  {
+   "check": "mapping",
+   "status": "PASS",
+   "owner": "map_mapper",
+   "message": "spot di luar bbox: []"
+  },
+  {
+   "check": "mapping",
+   "status": "PASS",
+   "owner": "map_mapper",
+   "message": "spot di darat: []"
+  },
+  {
+   "check": "mapping",
+   "status": "PASS",
+   "owner": "map_mapper",
+   "message": "spot di luar polygon BMKG: []"
+  },
+  {
+   "check": "mapping",
+   "status": "PASS",
+   "owner": "map_mapper",
+   "message": "spot terlalu dekat: []"
+  },
+  {
+   "check": "spots",
+   "status": "PASS",
+   "owner": "map_mapper",
+   "message": "jumlah spot: 30"
+  },
+  {
+   "check": "layers",
+   "status": "PASS",
+   "owner": "app_builder",
+   "message": "layer hilang: []"
+  },
+  {
+   "check": "layers",
+   "status": "PASS",
+   "owner": "app_builder",
+   "message": "layer kosong: []"
+  }
+ ],
+ "sources": {
+  "bmkg": {
+   "status": "ok",
+   "retrieved_at": "2026-12-20T05:01:58Z",
+   "areas": 4,
+   "ports": 3,
+   "note": "MCP BMKG tidak tersedia; memakai API FISP publik"
+  },
+  "open_meteo": {
+   "status": "ok",
+   "retrieved_at": "2026-12-20T05:02:10Z"
+  },
+  "gebco": {
+   "status": "ok",
+   "retrieved_at": "2026-12-20T05:02:20Z"
+  },
+  "osm": {
+   "status": "partial",
+   "items": 0
+  },
+  "satellite": {
+   "status": "ok",
+   "chlorophyll": {
+    "layer": "MODIS_Aqua_L2_Chlorophyll_A",
+    "time": "2026-12-19"
+   },
+   "sst": {
+    "layer": "GHRSST_L4_MUR_Sea_Surface_Temperature",
+    "time": "2026-12-18"
+   }
+  },
+  "ocean_color": {
+   "status": "ok",
+   "dataset": "esa-cci-chla-8d-v6-0",
+   "points": 245
+  },
+  "hycom_currents": {
+   "status": "ok",
+   "retrieved_at": "2026-12-20T05:02:20Z",
+   "run": "2026-12-19T12:00:00Z",
+   "note": "arus atas & bawah (model global 1/12°, indikatif)"
+  }
+ },
+ "spots": 4
+}

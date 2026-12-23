@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.AM.03-1",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 139.035,
+  "lat": -7.544,
+  "depth_m": 15.0,
+  "relative_rise_m": -24.0,
+  "slope_m": 35.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 7.2
+  },
+  "status": "WASPADA",
+  "score": 72.8,
+  "safety_score": 15.3,
+  "habitat_score": 86.7,
+  "access_score": 91.0,
+  "chlorophyll_mg_m3": null,
+  "sst_c": 30.42,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 90,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 66,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 63,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 268.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-2",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.9912,
+  "lat": -7.237,
+  "depth_m": 10.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 127.1
+  },
+  "status": "WASPADA",
+  "score": 48.1,
+  "safety_score": 15.3,
+  "habitat_score": 64.4,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 1.7537,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 75,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 55,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 53,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.21,
+    "dir_deg": 273.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.08,
+    "dir_deg": 272.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-3",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.9298,
+  "lat": -7.237,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.0,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 133.6
+  },
+  "status": "WASPADA",
+  "score": 46.3,
+  "safety_score": 15.3,
+  "habitat_score": 61.8,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 1.9372,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 74,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 54,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 52,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.27,
+    "dir_deg": 276.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.09,
+    "dir_deg": 276.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-4",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.8684,
+  "lat": -7.237,
+  "depth_m": 10.0,
+  "relative_rise_m": 0.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 140.2
+  },
+  "status": "WASPADA",
+  "score": 45.3,
+  "safety_score": 15.3,
+  "habitat_score": 60.4,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.0686,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.4,
+    "dir_deg": 281.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 1.15,
+    "dir_deg": 282.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-5",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.8508,
+  "lat": -7.3598,
+  "depth_m": 12.0,
+  "relative_rise_m": -19.5,
+  "slope_m": 27.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 34.7
+  },
+  "status": "WASPADA",
+  "score": 45.1,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 56.6,
+  "chlorophyll_mg_m3": 3.8194,
+  "sst_c": 30.38,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 268.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-6",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.1754,
+  "lat": -7.237,
+  "depth_m": 24.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 107.7
+  },
+  "status": "WASPADA",
+  "score": 45.0,
+  "safety_score": 15.3,
+  "habitat_score": 59.9,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.104,
+  "sst_c": 30.6,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 73,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.29,
+    "dir_deg": 299.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.64,
+    "dir_deg": 310.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-7",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.1754,
+  "lat": -7.2984,
+  "depth_m": 20.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 105.7
+  },
+  "status": "WASPADA",
+  "score": 44.4,
+  "safety_score": 15.3,
+  "habitat_score": 59.1,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.1815,
+  "sst_c": 30.68,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.23,
+    "dir_deg": 294.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.44,
+    "dir_deg": 307.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-8",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.7894,
+  "lat": -7.3598,
+  "depth_m": 10.0,
+  "relative_rise_m": -11.0,
+  "slope_m": 25.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 40.3
+  },
+  "status": "WASPADA",
+  "score": 44.4,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 49.6,
+  "chlorophyll_mg_m3": 3.8194,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 268.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-9",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.0526,
+  "lat": -7.237,
+  "depth_m": 22.0,
+  "relative_rise_m": -9.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 120.6
+  },
+  "status": "WASPADA",
+  "score": 44.2,
+  "safety_score": 15.3,
+  "habitat_score": 58.8,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.2166,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 72,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 53,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 51,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.23,
+    "dir_deg": 289.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.48,
+    "dir_deg": 311.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-10",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.728,
+  "lat": -7.3598,
+  "depth_m": 16.0,
+  "relative_rise_m": -11.0,
+  "slope_m": 31.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 46.2
+  },
+  "status": "WASPADA",
+  "score": 43.7,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 42.2,
+  "chlorophyll_mg_m3": 3.8194,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.35,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.15,
+    "dir_deg": 268.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-11",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.728,
+  "lat": -7.2984,
+  "depth_m": 11.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 24.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 49.7
+  },
+  "status": "WASPADA",
+  "score": 43.2,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 37.9,
+  "chlorophyll_mg_m3": 3.8194,
+  "sst_c": 30.33,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.19,
+    "dir_deg": 251.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.16,
+    "dir_deg": 274.0,
+    "depth_m": 4.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-12",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.2368,
+  "lat": -7.237,
+  "depth_m": 20.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 101.4
+  },
+  "status": "WASPADA",
+  "score": 42.9,
+  "safety_score": 15.3,
+  "habitat_score": 56.9,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.4128,
+  "sst_c": 30.59,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.25,
+    "dir_deg": 299.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.57,
+    "dir_deg": 313.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-13",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.114,
+  "lat": -7.237,
+  "depth_m": 19.0,
+  "relative_rise_m": 2.5,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 114.2
+  },
+  "status": "WASPADA",
+  "score": 42.6,
+  "safety_score": 15.3,
+  "habitat_score": 56.5,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.511,
+  "sst_c": 30.61,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 71,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 52,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 50,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.23,
+    "dir_deg": 289.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.48,
+    "dir_deg": 311.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-14",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.6842,
+  "lat": -7.7282,
+  "depth_m": 17.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 141.5
+  },
+  "status": "WASPADA",
+  "score": 42.1,
+  "safety_score": 15.3,
+  "habitat_score": 55.7,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.6203,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.06,
+    "dir_deg": 272.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.49,
+    "dir_deg": 289.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-15",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.2982,
+  "lat": -7.2984,
+  "depth_m": 14.0,
+  "relative_rise_m": 3.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 92.7
+  },
+  "status": "WASPADA",
+  "score": 42.1,
+  "safety_score": 15.3,
+  "habitat_score": 55.7,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.6066,
+  "sst_c": 30.63,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.2,
+    "dir_deg": 288.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.32,
+    "dir_deg": 272.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-16",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.114,
+  "lat": -7.3598,
+  "depth_m": 14.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 110.7
+  },
+  "status": "WASPADA",
+  "score": 42.0,
+  "safety_score": 15.3,
+  "habitat_score": 55.6,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.5923,
+  "sst_c": 30.86,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.94,
+    "dir_deg": 271.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 274.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-17",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.6228,
+  "lat": -7.851,
+  "depth_m": 22.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 14.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 145.2
+  },
+  "status": "WASPADA",
+  "score": 41.8,
+  "safety_score": 15.3,
+  "habitat_score": 55.3,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.5711,
+  "sst_c": 31.02,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.85,
+    "dir_deg": 281.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.59,
+    "dir_deg": 288.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-18",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.7456,
+  "lat": -7.7896,
+  "depth_m": 15.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 133.3
+  },
+  "status": "WASPADA",
+  "score": 41.8,
+  "safety_score": 15.3,
+  "habitat_score": 55.3,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.5288,
+  "sst_c": 31.07,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.66,
+    "dir_deg": 271.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 291.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-19",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.6052,
+  "lat": -7.2984,
+  "depth_m": 19.0,
+  "relative_rise_m": -11.5,
+  "slope_m": 16.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 61.3
+  },
+  "status": "WASPADA",
+  "score": 41.8,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 23.4,
+  "chlorophyll_mg_m3": 3.6215,
+  "sst_c": 30.35,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.62,
+    "dir_deg": 281.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.17,
+    "dir_deg": 327.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-20",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.807,
+  "lat": -7.6668,
+  "depth_m": 10.0,
+  "relative_rise_m": 8.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 130.7
+  },
+  "status": "WASPADA",
+  "score": 41.3,
+  "safety_score": 15.3,
+  "habitat_score": 54.6,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.7921,
+  "sst_c": 31.09,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.68,
+    "dir_deg": 253.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.51,
+    "dir_deg": 262.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-21",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.6842,
+  "lat": -7.7896,
+  "depth_m": 16.0,
+  "relative_rise_m": 3.5,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 139.9
+  },
+  "status": "WASPADA",
+  "score": 41.1,
+  "safety_score": 15.3,
+  "habitat_score": 54.3,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.789,
+  "sst_c": 31.01,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.87,
+    "dir_deg": 282.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.34,
+    "dir_deg": 318.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-22",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.7456,
+  "lat": -7.6668,
+  "depth_m": 20.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 137.0
+  },
+  "status": "WASPADA",
+  "score": 41.0,
+  "safety_score": 15.3,
+  "habitat_score": 54.2,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.7227,
+  "sst_c": 30.96,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.92,
+    "dir_deg": 259.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.64,
+    "dir_deg": 266.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-23",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.5438,
+  "lat": -7.2984,
+  "depth_m": 14.0,
+  "relative_rise_m": -5.5,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 67.4
+  },
+  "status": "WASPADA",
+  "score": 41.0,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 15.7,
+  "chlorophyll_mg_m3": 3.4586,
+  "sst_c": 30.4,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.76,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.56,
+    "dir_deg": 285.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-24",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 137.7456,
+  "lat": -7.7282,
+  "depth_m": 22.0,
+  "relative_rise_m": -7.5,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM003",
+   "name": "Pelabuhan Kimaam",
+   "lon": 138.92366482251,
+   "lat": -8.06326697824,
+   "distance_km": 135.0
+  },
+  "status": "WASPADA",
+  "score": 40.9,
+  "safety_score": 15.3,
+  "habitat_score": 54.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.7137,
+  "sst_c": 31.03,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.82,
+    "dir_deg": 260.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.47,
+    "dir_deg": 273.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-25",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.114,
+  "lat": -7.2984,
+  "depth_m": 21.0,
+  "relative_rise_m": -3.5,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 112.3
+  },
+  "status": "WASPADA",
+  "score": 40.9,
+  "safety_score": 15.3,
+  "habitat_score": 54.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.7439,
+  "sst_c": 30.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 70,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.23,
+    "dir_deg": 280.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 302.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-26",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.5438,
+  "lat": -7.237,
+  "depth_m": 10.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 70.6
+  },
+  "status": "WASPADA",
+  "score": 40.8,
+  "safety_score": 15.3,
+  "habitat_score": 52.3,
+  "access_score": 11.8,
+  "chlorophyll_mg_m3": 3.5659,
+  "sst_c": 30.36,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.72,
+    "dir_deg": 285.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.37,
+    "dir_deg": 307.0,
+    "depth_m": 6.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-27",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.2368,
+  "lat": -7.2984,
+  "depth_m": 18.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 99.2
+  },
+  "status": "WASPADA",
+  "score": 40.7,
+  "safety_score": 15.3,
+  "habitat_score": 53.8,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.767,
+  "sst_c": 30.67,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.18,
+    "dir_deg": 293.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.63,
+    "dir_deg": 305.0,
+    "depth_m": 15.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-28",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.0526,
+  "lat": -7.2984,
+  "depth_m": 13.0,
+  "relative_rise_m": 1.5,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 118.8
+  },
+  "status": "WASPADA",
+  "score": 40.5,
+  "safety_score": 15.3,
+  "habitat_score": 53.5,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.8464,
+  "sst_c": 30.69,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 48,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 1.23,
+    "dir_deg": 280.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.35,
+    "dir_deg": 302.0,
+    "depth_m": 12.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-29",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.4824,
+  "lat": -7.2984,
+  "depth_m": 10.0,
+  "relative_rise_m": -1.5,
+  "slope_m": 7.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 73.6
+  },
+  "status": "WASPADA",
+  "score": 40.3,
+  "safety_score": 15.3,
+  "habitat_score": 52.0,
+  "access_score": 8.0,
+  "chlorophyll_mg_m3": 3.3136,
+  "sst_c": 30.44,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 68,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 50,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 49,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.83,
+    "dir_deg": 286.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.4,
+    "dir_deg": 301.0,
+    "depth_m": 10.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.AM.03-30",
+  "name": "Rekomendasi Perairan Yos Sudarso Bagian Utara #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-am",
+  "region_name": "Papua Selatan",
+  "lon": 138.0526,
+  "lat": -7.3598,
+  "depth_m": 15.0,
+  "relative_rise_m": -2.0,
+  "slope_m": 11.0,
+  "bmkg_area": {
+   "code": "P.AM.03",
+   "name": "Perairan Yos Sudarso Bagian Utara",
+   "slug": null
+  },
+  "port": {
+   "code": "AM002",
+   "name": "Pelabuhan Wanam",
+   "lon": 139.09951386019,
+   "lat": -7.55148020269,
+   "distance_km": 117.4
+  },
+  "status": "WASPADA",
+  "score": 40.2,
+  "safety_score": 15.3,
+  "habitat_score": 53.0,
+  "access_score": 0.0,
+  "chlorophyll_mg_m3": 2.8717,
+  "sst_c": 30.87,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 69,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 51,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 47,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 1.7,
+   "mean_wave_m": 1.2435897435897436,
+   "max_wind_kn": 15,
+   "max_gust_kn": 27,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.94,
+    "dir_deg": 271.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 274.0,
+    "depth_m": 8.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

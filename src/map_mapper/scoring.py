@@ -75,6 +75,23 @@ def combine_windows(primary: dict, secondary: dict) -> dict:
     }
 
 
+def select_window(primary: dict, secondary: dict, source: str | None = None) -> dict:
+    """Pilih sumber jendela keamanan sesuai `window_source` di thresholds.
+
+    ``bmkg`` memakai prakiraan BMKG bila tersedia (resmi untuk perairan
+    Indonesia), ``openmeteo`` memakai Open-Meteo, selain itu kombinasi
+    terburuk dari keduanya.
+    """
+    def has(window: dict) -> bool:
+        return window.get("max_wave_m") is not None or window.get("max_wind_kn") is not None
+
+    if source == "bmkg" and has(secondary):
+        return dict(secondary)
+    if source == "openmeteo" and has(primary):
+        return dict(primary)
+    return combine_windows(primary, secondary)
+
+
 def safety_score(limit: dict, window: dict) -> float | None:
     if window.get("max_wave_m") is None and window.get("max_wind_kn") is None:
         return None
@@ -224,6 +241,20 @@ def status_for(limit: dict, window: dict) -> str:
     return "TIDAK_LAYAK"
 
 
+def total_score(
+    safety: float | None, habitat: float, access: float, weights: dict
+) -> float:
+    """Skor akhir 0-100; tanpa komponen keamanan, habitat & akses dibagi rata."""
+    if safety is None:
+        return round(0.5 * habitat + 0.5 * access, 1)
+    return round(
+        weights["safety"] * safety
+        + weights["habitat"] * habitat
+        + weights["access"] * access,
+        1,
+    )
+
+
 def score_spot(
     candidate: dict,
     *,
@@ -240,15 +271,7 @@ def score_spot(
     safety = safety_score(limit, window)
     habitat = habitat_score(candidate, hcfg, reef_points, chlorophyll=chlorophyll, sst=sst)
     access = access_score(port, acfg["max_port_distance_km"])
-    if safety is None:
-        total = round(0.5 * habitat + 0.5 * access, 1)
-    else:
-        total = round(
-            weights["safety"] * safety
-            + weights["habitat"] * habitat
-            + weights["access"] * access,
-            1,
-        )
+    total = total_score(safety, habitat, access, weights)
     return {
         "score": total,
         "safety_score": safety,

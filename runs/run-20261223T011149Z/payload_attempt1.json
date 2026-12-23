@@ -1,0 +1,98 @@
+{
+ "run_id": "run-20261223T011149Z",
+ "attempt": 1,
+ "status": "PASS",
+ "data_or_artifacts": {
+  "spots": 269,
+  "layers": {
+   "spots": 269,
+   "contours": 3454,
+   "reefs": 4456,
+   "ports": 676,
+   "areas": 379
+  },
+  "rejected": [
+   {
+    "id": "osm-way-43711456",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-12224048421",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-way-1547859710",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-8829516265",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-12224048421",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-way-26945643",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-14089582017",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-way-26945643",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-way-585945369",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-2902132030",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-6815961588",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-2017650336",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-2872620354",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-8755290365",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-10296322336",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-way-44278279",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-10656957280",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-10605882739",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-2013625121",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-2017650336",
+    "reason": "di luar polygon perairan BMKG"
+   }
+  ]
+ },
+ "notes": "wilayah diproses: 42 kelompok BMKG; p-a: grid 0.0639° (bbox luas, dibatasi 4000 titik); p-aa: grid 0.078° (bbox luas, dibatasi 4000 titik); p-ac: grid 0.0819° (bbox luas, dibatasi 4000 titik); tidak ada kandidat di p-ad; memakai titik referensi area BMKG; p-ae: grid 0.0679° (bbox luas, dibatasi 4000 titik); p-af: grid 0.0617° (bbox luas, dibatasi 4000 titik); p-ag: grid 0.0889° (bbox luas, dibatasi 4000 titik); p-ah: grid 0.1213° (bbox luas, dibatasi 4000 titik); p-ai: grid 0.0602° (bbox luas, dibatasi 4000 titik); p-aj: grid 0.0625° (bbox luas, dibatasi 4000 titik); p-ak: grid 0.0507° (bbox luas, dibatasi 4000 titik); p-al: grid 0.0815° (bbox luas, dibatasi 4000 titik); p-am: grid 0.0614° (bbox luas, dibatasi 4000 titik); p-b: grid 0.0749° (bbox luas, dibatasi 4000 titik); p-c: grid 0.0606° (bbox luas, dibatasi 4000 titik); p-d: grid 0.0576° (bbox luas, dibatasi 4000 titik); p-f: grid 0.0355° (bbox luas, dibatasi 4000 titik); p-g: grid 0.0487° (bbox luas, dibatasi 4000 titik); p-h: grid 0.043° (bbox luas, dibatasi 4000 titik); p-i: grid 0.0317° (bbox luas, dibatasi 4000 titik); p-j: grid 0.0479° (bbox luas, dibatasi 4000 titik); kandidat kosong di p-n; ambang morfologi dilonggarkan; p-o: grid 0.0764° (bbox luas, dibatasi 4000 titik); p-q: grid 0.06° (bbox luas, dibatasi 4000 titik); p-r: grid 0.0533° (bbox luas, dibatasi 4000 titik); p-s: grid 0.0508° (bbox luas, dibatasi 4000 titik); p-t: grid 0.0357° (bbox luas, dibatasi 4000 titik); p-tl: grid 0.0368° (bbox luas, dibatasi 4000 titik); p-u: grid 0.0748° (bbox luas, dibatasi 4000 titik); p-v: grid 0.0581° (bbox luas, dibatasi 4000 titik); p-x: grid 0.0357° (bbox luas, dibatasi 4000 titik); p-y: grid 0.0611° (bbox luas, dibatasi 4000 titik); ringkasan Open-Meteo rekomendasi gagal: 1 batch; ringkasan Open-Meteo tetangga: 6001 spot (median 32.0 km, terjauh 150.0 km, batas 150 km); ringkasan Open-Meteo tidak tersedia: 391 spot (tetangga > 150 km); memakai prakiraan BMKG area"
+}

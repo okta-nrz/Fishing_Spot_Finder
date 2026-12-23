@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0f172a">
-  <title>Spot Mancing - Situbondo &amp; Selat Madura</title>
+  <title>Spot Mancing - Indonesia</title>
   <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/app.css?v=20261215a">
+  <link rel="stylesheet" href="css/app.css?v=20261220b">
 </head>
 <body>
   <header id="topbar">
@@ -68,6 +68,7 @@
         </div>
         <button id="detail-nav" class="nav-btn">➤ Arahkan dari lokasi saya</button>
         <div class="chart-wrap"><canvas id="detail-chart"></canvas></div>
+        <div id="detail-weather"></div>
         <dl id="detail-list"></dl>
         <div id="detail-fish"></div>
         <p id="detail-note"></p>
@@ -76,7 +77,11 @@
 
     <div id="tab-filters" class="tab">
       <div class="field">
-        <label for="f-region">Wilayah</label>
+        <label for="f-island">Pulau</label>
+        <select id="f-island"><option value="">Semua pulau</option></select>
+      </div>
+      <div class="field">
+        <label for="f-region">Wilayah BMKG</label>
         <select id="f-region"><option value="">Semua wilayah</option></select>
       </div>
       <div class="field">
@@ -108,7 +113,7 @@
 
     <div id="tab-layers" class="tab">
       <label class="layer-row">Spot mancing <input type="checkbox" data-layer="spots" checked></label>
-      <label class="layer-row">Area perairan BMKG <input type="checkbox" data-layer="areas" checked></label>
+      <label class="layer-row">Area perairan BMKG <input type="checkbox" data-layer="areas"></label>
       <label class="layer-row">Kontur kedalaman <input type="checkbox" data-layer="contours" checked></label>
       <label class="layer-row">Reef / wreck OSM <input type="checkbox" data-layer="reefs" checked></label>
       <label class="layer-row">Pelabuhan <input type="checkbox" data-layer="ports" checked></label>
@@ -124,7 +129,6 @@
   </section>
 
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="vendor/chart.umd.min.js"></script>
-  <script src="js/app.js?v=20261215b"></script>
+  <script src="js/app.js?v=20261223b"></script>
 </body>
 </html>

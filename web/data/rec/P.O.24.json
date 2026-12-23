@@ -1,0 +1,3062 @@
+[
+ {
+  "id": "rec-P.O.24-1",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #1",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.5789,
+  "depth_m": 68.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 12.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 14.0
+  },
+  "status": "LAYAK",
+  "score": 83.7,
+  "safety_score": 56.0,
+  "habitat_score": 91.8,
+  "access_score": 82.5,
+  "chlorophyll_mg_m3": 0.4117,
+  "sst_c": 31.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.51,
+    "dir_deg": 275.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-2",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #2",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.6579,
+  "depth_m": 63.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 12.3
+  },
+  "status": "LAYAK",
+  "score": 83.7,
+  "safety_score": 56.0,
+  "habitat_score": 91.5,
+  "access_score": 84.6,
+  "chlorophyll_mg_m3": 0.4384,
+  "sst_c": 31.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 48,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 293.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 287.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-3",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #3",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.6382,
+  "depth_m": 73.0,
+  "relative_rise_m": 4.0,
+  "slope_m": 15.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 12.1
+  },
+  "status": "LAYAK",
+  "score": 83.7,
+  "safety_score": 56.0,
+  "habitat_score": 91.5,
+  "access_score": 84.9,
+  "chlorophyll_mg_m3": 0.4384,
+  "sst_c": 31.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 293.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.02,
+    "dir_deg": 90.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-4",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #4",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.5592,
+  "depth_m": 68.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 8.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 15.2
+  },
+  "status": "LAYAK",
+  "score": 83.6,
+  "safety_score": 56.0,
+  "habitat_score": 91.8,
+  "access_score": 81.0,
+  "chlorophyll_mg_m3": 0.4117,
+  "sst_c": 31.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.51,
+    "dir_deg": 275.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-5",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #5",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6176,
+  "lat": -7.5987,
+  "depth_m": 80.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 11.0
+  },
+  "status": "LAYAK",
+  "score": 83.2,
+  "safety_score": 56.0,
+  "habitat_score": 90.6,
+  "access_score": 86.2,
+  "chlorophyll_mg_m3": 0.4202,
+  "sst_c": 31.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.24,
+    "dir_deg": 288.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.08,
+    "dir_deg": 292.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-6",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #6",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.6184,
+  "depth_m": 77.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 19.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 12.4
+  },
+  "status": "LAYAK",
+  "score": 83.1,
+  "safety_score": 56.0,
+  "habitat_score": 90.7,
+  "access_score": 84.5,
+  "chlorophyll_mg_m3": 0.402,
+  "sst_c": 31.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.24,
+    "dir_deg": 288.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 292.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-7",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #7",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6176,
+  "lat": -7.5789,
+  "depth_m": 70.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 12.2
+  },
+  "status": "LAYAK",
+  "score": 83.1,
+  "safety_score": 56.0,
+  "habitat_score": 90.6,
+  "access_score": 84.8,
+  "chlorophyll_mg_m3": 0.4408,
+  "sst_c": 31.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.38,
+    "dir_deg": 273.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-8",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #8",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6176,
+  "lat": -7.6579,
+  "depth_m": 67.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 10.1
+  },
+  "status": "LAYAK",
+  "score": 83.1,
+  "safety_score": 56.0,
+  "habitat_score": 90.3,
+  "access_score": 87.4,
+  "chlorophyll_mg_m3": 0.5087,
+  "sst_c": 31.19,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 293.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.21,
+    "dir_deg": 287.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-9",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #9",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.8152,
+  "lat": -7.5987,
+  "depth_m": 66.0,
+  "relative_rise_m": 6.0,
+  "slope_m": 18.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO023",
+   "name": "Pelabuhan Panarukan",
+   "lon": 113.91619476986,
+   "lat": -7.67951782086,
+   "distance_km": 14.3
+  },
+  "status": "LAYAK",
+  "score": 83.0,
+  "safety_score": 56.0,
+  "habitat_score": 90.8,
+  "access_score": 82.1,
+  "chlorophyll_mg_m3": 0.4107,
+  "sst_c": 31.34,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.34,
+    "dir_deg": 279.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.18,
+    "dir_deg": 250.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-10",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #10",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.5987,
+  "depth_m": 74.0,
+  "relative_rise_m": -4.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 13.0
+  },
+  "status": "LAYAK",
+  "score": 83.0,
+  "safety_score": 56.0,
+  "habitat_score": 90.6,
+  "access_score": 83.8,
+  "chlorophyll_mg_m3": 0.402,
+  "sst_c": 31.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.24,
+    "dir_deg": 288.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.25,
+    "dir_deg": 292.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-11",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #11",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.9732,
+  "lat": -7.4604,
+  "depth_m": 71.0,
+  "relative_rise_m": 7.0,
+  "slope_m": 9.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO024",
+   "name": "Pelabuhan Kalbut",
+   "lon": 114.00916134913,
+   "lat": -7.61628930768,
+   "distance_km": 17.8
+  },
+  "status": "LAYAK",
+  "score": 82.9,
+  "safety_score": 56.0,
+  "habitat_score": 91.3,
+  "access_score": 77.8,
+  "chlorophyll_mg_m3": 0.407,
+  "sst_c": 31.3,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.4,
+    "dir_deg": 302.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.46,
+    "dir_deg": 266.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-12",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #12",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6176,
+  "lat": -7.5592,
+  "depth_m": 69.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 13.6
+  },
+  "status": "LAYAK",
+  "score": 82.9,
+  "safety_score": 56.0,
+  "habitat_score": 90.6,
+  "access_score": 83.0,
+  "chlorophyll_mg_m3": 0.4408,
+  "sst_c": 31.2,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.15,
+    "dir_deg": 328.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.51,
+    "dir_deg": 275.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-13",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #13",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.5394,
+  "depth_m": 72.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 4.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 16.6
+  },
+  "status": "LAYAK",
+  "score": 82.8,
+  "safety_score": 56.0,
+  "habitat_score": 90.9,
+  "access_score": 79.2,
+  "chlorophyll_mg_m3": 0.4041,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 357.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 258.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-14",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #14",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.4999,
+  "depth_m": 66.0,
+  "relative_rise_m": 5.0,
+  "slope_m": 10.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 19.9
+  },
+  "status": "LAYAK",
+  "score": 82.7,
+  "safety_score": 56.0,
+  "habitat_score": 91.4,
+  "access_score": 75.1,
+  "chlorophyll_mg_m3": 0.3965,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 49,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 35,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.14,
+    "dir_deg": 356.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.59,
+    "dir_deg": 250.0,
+    "depth_m": 60.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-15",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #15",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6176,
+  "lat": -7.5394,
+  "depth_m": 76.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 15.1
+  },
+  "status": "LAYAK",
+  "score": 82.7,
+  "safety_score": 56.0,
+  "habitat_score": 90.5,
+  "access_score": 81.1,
+  "chlorophyll_mg_m3": 0.4571,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 357.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 258.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-16",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #16",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6572,
+  "lat": -7.6579,
+  "depth_m": 58.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 14.4
+  },
+  "status": "LAYAK",
+  "score": 82.7,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 82.0,
+  "chlorophyll_mg_m3": 0.4384,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 292.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 244.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-17",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #17",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6572,
+  "lat": -7.6382,
+  "depth_m": 58.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 14.3
+  },
+  "status": "LAYAK",
+  "score": 82.7,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 82.1,
+  "chlorophyll_mg_m3": 0.4384,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 292.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 244.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-18",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #18",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6572,
+  "lat": -7.6184,
+  "depth_m": 65.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 14.5
+  },
+  "status": "LAYAK",
+  "score": 82.7,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 81.9,
+  "chlorophyll_mg_m3": 0.402,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 37,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 246.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-19",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #19",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6572,
+  "lat": -7.5987,
+  "depth_m": 70.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 15.1
+  },
+  "status": "LAYAK",
+  "score": 82.6,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 81.1,
+  "chlorophyll_mg_m3": 0.402,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 246.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-20",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #20",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6176,
+  "lat": -7.5197,
+  "depth_m": 76.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 16.8
+  },
+  "status": "LAYAK",
+  "score": 82.5,
+  "safety_score": 56.0,
+  "habitat_score": 90.5,
+  "access_score": 79.0,
+  "chlorophyll_mg_m3": 0.4571,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 357.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 258.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-21",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #21",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6572,
+  "lat": -7.5789,
+  "depth_m": 74.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 15.9
+  },
+  "status": "LAYAK",
+  "score": 82.5,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 80.1,
+  "chlorophyll_mg_m3": 0.4117,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 257.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 275.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-22",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #22",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 114.0325,
+  "lat": -7.4604,
+  "depth_m": 80.0,
+  "relative_rise_m": 2.0,
+  "slope_m": 6.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO024",
+   "name": "Pelabuhan Kalbut",
+   "lon": 114.00916134913,
+   "lat": -7.61628930768,
+   "distance_km": 17.5
+  },
+  "status": "LAYAK",
+  "score": 82.4,
+  "safety_score": 56.0,
+  "habitat_score": 90.6,
+  "access_score": 78.1,
+  "chlorophyll_mg_m3": 0.403,
+  "sst_c": 31.26,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.4,
+    "dir_deg": 302.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.19,
+    "dir_deg": 270.0,
+    "depth_m": 80.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-23",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #23",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6769,
+  "lat": -7.6777,
+  "depth_m": 39.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 16.9
+  },
+  "status": "LAYAK",
+  "score": 82.4,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 78.9,
+  "chlorophyll_mg_m3": 0.45,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 295.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.31,
+    "dir_deg": 252.0,
+    "depth_m": 35.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-24",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #24",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6769,
+  "lat": -7.6579,
+  "depth_m": 49.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 16.6
+  },
+  "status": "LAYAK",
+  "score": 82.4,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 79.2,
+  "chlorophyll_mg_m3": 0.415,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 292.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 244.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-25",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #25",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6769,
+  "lat": -7.6382,
+  "depth_m": 49.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 16.5
+  },
+  "status": "LAYAK",
+  "score": 82.4,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 79.4,
+  "chlorophyll_mg_m3": 0.415,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "cumi_cumi",
+    "name": "Cumi-cumi",
+    "latin": "Loligo spp.",
+    "badge": "common",
+    "likelihood": 55,
+    "habitat": "Demersal",
+    "depth": "10–60 m",
+    "season": "Sepanjang tahun",
+    "technique": "Squid Jigging"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.49,
+    "dir_deg": 292.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.12,
+    "dir_deg": 244.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-26",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #26",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6769,
+  "lat": -7.6184,
+  "depth_m": 63.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 16.7
+  },
+  "status": "LAYAK",
+  "score": 82.4,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 79.1,
+  "chlorophyll_mg_m3": 0.3813,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 48,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 246.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-27",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #27",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6572,
+  "lat": -7.5592,
+  "depth_m": 75.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 17.0
+  },
+  "status": "LAYAK",
+  "score": 82.4,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 78.8,
+  "chlorophyll_mg_m3": 0.4117,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.29,
+    "dir_deg": 257.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.11,
+    "dir_deg": 275.0,
+    "depth_m": 50.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-28",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #28",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6374,
+  "lat": -7.5197,
+  "depth_m": 71.0,
+  "relative_rise_m": -1.0,
+  "slope_m": 5.0,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 18.2
+  },
+  "status": "LAYAK",
+  "score": 82.3,
+  "safety_score": 56.0,
+  "habitat_score": 90.5,
+  "access_score": 77.2,
+  "chlorophyll_mg_m3": 0.4041,
+  "sst_c": 31.21,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.18,
+    "dir_deg": 357.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.53,
+    "dir_deg": 258.0,
+    "depth_m": 70.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-29",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #29",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6769,
+  "lat": -7.6974,
+  "depth_m": 33.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 17.6
+  },
+  "status": "LAYAK",
+  "score": 82.3,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 78.0,
+  "chlorophyll_mg_m3": 0.45,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "lemuru",
+    "name": "Lemuru",
+    "latin": "Sardinella lemuru",
+    "badge": "seasonal",
+    "likelihood": 65,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–60 m",
+    "season": "Nov–Mar",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "tongkol_komo",
+    "name": "Tongkol Komo",
+    "latin": "Euthynnus affinis",
+    "badge": "common",
+    "likelihood": 61,
+    "habitat": "Pelagis Dangkal",
+    "depth": "5–40 m",
+    "season": "Apr–Sep",
+    "technique": "Trolling / Pole & Line"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.37,
+    "dir_deg": 295.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.36,
+    "dir_deg": 255.0,
+    "depth_m": 30.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ },
+ {
+  "id": "rec-P.O.24-30",
+  "name": "Rekomendasi Perairan Situbondo Bagian Barat #30",
+  "source": "bmkg_area_grid",
+  "kind": "rekomendasi",
+  "region_id": "p-o",
+  "region_name": "Jawa Timur",
+  "lon": 113.6769,
+  "lat": -7.5987,
+  "depth_m": 73.0,
+  "relative_rise_m": null,
+  "slope_m": null,
+  "bmkg_area": {
+   "code": "P.O.24",
+   "name": "Perairan Situbondo Bagian Barat",
+   "slug": null
+  },
+  "port": {
+   "code": "XO021",
+   "name": "Pelabuhan Perikanan Paiton",
+   "lon": 113.52739053726,
+   "lat": -7.64200413523,
+   "distance_km": 17.2
+  },
+  "status": "LAYAK",
+  "score": 82.3,
+  "safety_score": 56.0,
+  "habitat_score": 90.4,
+  "access_score": 78.5,
+  "chlorophyll_mg_m3": 0.3813,
+  "sst_c": 31.23,
+  "likely_fish": [
+   {
+    "id": "layang_deles",
+    "name": "Layang Deles",
+    "latin": "Decapterus macrosoma",
+    "badge": "common",
+    "likelihood": 89,
+    "habitat": "Pelagis Kecil",
+    "depth": "10–80 m",
+    "season": "Sepanjang tahun",
+    "technique": "Purse Seine"
+   },
+   {
+    "id": "kakap_merah",
+    "name": "Kakap Merah",
+    "latin": "Lutjanus campechanus",
+    "badge": "rare",
+    "likelihood": 48,
+    "habitat": "Demersal Karang",
+    "depth": "15–80 m",
+    "season": "Okt–Jan",
+    "technique": "Handline Dalam"
+   },
+   {
+    "id": "gt_giant_trevally",
+    "name": "GT (Bubara)",
+    "latin": "Caranx ignobilis",
+    "badge": "common",
+    "likelihood": 34,
+    "habitat": "Pelagis Karang",
+    "depth": "10–188 m",
+    "season": "Sepanjang tahun",
+    "technique": "Popping / Trolling / Pancing Ulur"
+   }
+  ],
+  "window": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "window_bmkg": {
+   "max_wave_m": 0.8,
+   "mean_wave_m": 0.3025641025641026,
+   "max_wind_kn": 6,
+   "max_gust_kn": 16,
+   "samples": 39
+  },
+  "currents": {
+   "surface": {
+    "speed_kn": 0.42,
+    "dir_deg": 278.0,
+    "depth_m": 0.0
+   },
+   "bottom": {
+    "speed_kn": 0.07,
+    "dir_deg": 246.0,
+    "depth_m": 45.0
+   }
+  },
+  "window_openmeteo": {
+   "max_wave_m": null,
+   "max_wind_kn": null,
+   "max_gust_kn": null,
+   "samples": 0
+  },
+  "window_openmeteo_source": {
+   "type": "none"
+  }
+ }
+]

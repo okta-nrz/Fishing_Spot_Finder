@@ -1,0 +1,38 @@
+{
+ "run_id": "run-nasional-subset-01",
+ "attempt": 1,
+ "status": "PASS",
+ "data_or_artifacts": {
+  "spots": 61,
+  "layers": {
+   "spots": 61,
+   "contours": 407,
+   "reefs": 451,
+   "ports": 676,
+   "areas": 102
+  },
+  "rejected": [
+   {
+    "id": "ref-M.15",
+    "reason": "di luar bbox wilayah"
+   },
+   {
+    "id": "ref-M.03",
+    "reason": "di luar bbox wilayah"
+   },
+   {
+    "id": "ref-M.01",
+    "reason": "di luar bbox wilayah"
+   },
+   {
+    "id": "gebco-98.387-5.990",
+    "reason": "di luar polygon perairan BMKG"
+   },
+   {
+    "id": "osm-node-12224048421",
+    "reason": "di luar polygon perairan BMKG"
+   }
+  ]
+ },
+ "notes": "wilayah diproses: 5 kelompok BMKG; p-a: grid 0.0639° (bbox luas, dibatasi 4000 titik); p-aa: grid 0.078° (bbox luas, dibatasi 4000 titik); p-i: grid 0.0317° (bbox luas, dibatasi 4000 titik); p-o: grid 0.0764° (bbox luas, dibatasi 4000 titik); prakiraan BMKG tambahan: 6 area"
+}
